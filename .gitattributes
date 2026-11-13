@@ -1,0 +1,13 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf whitespace=-blank-at-eol,-blank-at-eof
+*.ps1 text eol=crlf
+*.cmd text eol=crlf

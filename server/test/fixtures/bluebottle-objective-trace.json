@@ -1,0 +1,1076 @@
+[
+  {
+    "receivedAt": "2026-11-13T17:42:23.667Z",
+    "gameTime": 1037.5016,
+    "paused": true,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1312.5206,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "GRUB",
+      "timeDestroy": 0,
+      "timeAlive": 480,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": []
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:45:16.465Z",
+    "gameTime": 1180.0321,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1312.5206,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1180.0321,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": []
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:47:42.534Z",
+    "gameTime": 1326.1005,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1180.0321,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:42.316Z",
+    "gameTime": 1445.8833,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 850,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:46.380Z",
+    "gameTime": 1449.9493,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 850.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:50.447Z",
+    "gameTime": 1454.0128,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 850.0078,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:52.486Z",
+    "gameTime": 1456.0533,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 890.0078,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:54.526Z",
+    "gameTime": 1458.0908,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 879.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:56.542Z",
+    "gameTime": 1460.1094,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 879.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:49:58.557Z",
+    "gameTime": 1462.1261,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 879.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:00.577Z",
+    "gameTime": 1464.1447,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 903.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:02.600Z",
+    "gameTime": 1466.1688,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 824.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:04.630Z",
+    "gameTime": 1468.1963,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 828.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:06.656Z",
+    "gameTime": 1470.2233,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 838.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:08.691Z",
+    "gameTime": 1472.2599,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 857.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:10.712Z",
+    "gameTime": 1474.2798,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 845.0117,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:12.766Z",
+    "gameTime": 1476.3314,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 753.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:14.788Z",
+    "gameTime": 1478.3552,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 768.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:16.817Z",
+    "gameTime": 1480.3864,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 710.0039,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:20.865Z",
+    "gameTime": 1484.4349,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 714.9961,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:22.897Z",
+    "gameTime": 1486.4651,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 734.9961,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:24.914Z",
+    "gameTime": 1488.4828,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 708.9961,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:26.940Z",
+    "gameTime": 1490.5085,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 722.9922,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:28.466Z",
+    "gameTime": 1492.033,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1805.1222,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ],
+        "baronPowerPlay": {
+          "gold": 722.9883,
+          "kills": 0,
+          "deaths": 0,
+          "timeStart": 1445.0553,
+          "timeEnd": 1625.0645
+        }
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:31.125Z",
+    "gameTime": 920.1579,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_HEXTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "HERALD",
+      "timeDestroy": 0,
+      "timeAlive": 900,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:50:59.031Z",
+    "gameTime": 948.06384,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_HEXTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1625.8497,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1200,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:52:03.968Z",
+    "gameTime": 1013.00116,
+    "paused": false,
+    "dragon": {
+      "type": "UNDEFINED",
+      "timeDestroy": 0,
+      "timeAlive": 1312.4973,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1200,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech",
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:52:06.001Z",
+    "gameTime": 1015.034,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1312.4973,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1200,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech",
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  },
+  {
+    "receivedAt": "2026-11-13T17:52:36.515Z",
+    "gameTime": 1045.5441,
+    "paused": false,
+    "dragon": {
+      "type": "DRAGON_CHEMTECH",
+      "timeDestroy": 0,
+      "timeAlive": 1312.4973,
+      "mapSide": "DragonPit"
+    },
+    "baron": {
+      "type": "BARON",
+      "timeDestroy": 0,
+      "timeAlive": 1200,
+      "mapSide": "BaronPit"
+    },
+    "teams": [
+      {
+        "grubs": 3,
+        "dragons": [
+          "hextech",
+          "hextech"
+        ]
+      },
+      {
+        "grubs": 0,
+        "dragons": [
+          "chemtech"
+        ]
+      }
+    ],
+    "inhibitors": []
+  }
+]

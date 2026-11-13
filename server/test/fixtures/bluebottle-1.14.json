@@ -1,0 +1,4486 @@
+{
+  "connected": true,
+  "gameState": 3,
+  "paused": true,
+  "receivedAt": "2026-11-13T16:53:10.206Z",
+  "stale": false,
+  "snapshot": {
+    "schema": "rift-bluebottle-relay@1",
+    "source": "bluebottle",
+    "receivedAt": "2026-11-13T16:53:10.206Z",
+    "state": {
+      "gameTime": 1730.4698,
+      "utcTime": 1794588789699,
+      "playbackSpeed": 1,
+      "isTestingEnvironment": false,
+      "gameVersion": "16.22.0",
+      "gameStatus": 3,
+      "scoreboard": {
+        "teams": [
+          {
+            "teamName": "Blue",
+            "teamTag": "BLUE",
+            "teamIconUrl": "",
+            "primaryColor": "",
+            "secondaryColor": "",
+            "tertiaryColor": "",
+            "seriesScore": {
+              "wins": 0,
+              "losses": 1
+            },
+            "totalScore": {
+              "wins": 0,
+              "losses": 0
+            },
+            "infoText": "",
+            "gold": 59118.61,
+            "kills": 33,
+            "towers": 4,
+            "towerPlates": 22,
+            "grubs": 0,
+            "dragons": []
+          },
+          {
+            "teamName": "Red",
+            "teamTag": "RED",
+            "teamIconUrl": "",
+            "primaryColor": "",
+            "secondaryColor": "",
+            "tertiaryColor": "",
+            "seriesScore": {
+              "wins": 0,
+              "losses": 1
+            },
+            "totalScore": {
+              "wins": 0,
+              "losses": 0
+            },
+            "infoText": "",
+            "gold": 55697.418,
+            "kills": 23,
+            "towers": 3,
+            "towerPlates": 19,
+            "grubs": 3,
+            "dragons": []
+          }
+        ],
+        "gameTime": 1730.4698,
+        "bestOf": 1
+      },
+      "tabs": {
+        "Order": {
+          "id": 1,
+          "players": [
+            {
+              "playerName": "Player1",
+              "playerHashtag": "TEST",
+              "displayName": "Player1",
+              "championAssets": {
+                "id": 23,
+                "alias": "Tryndamere",
+                "name": "Tryndamere",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/f9/f9a1558368ff875e23359bda641ffa4556ebea7ad82c3065aa60391ba1a7a71a.jpg",
+                "loadingImg": "cache/game/46/46b6e4f4dc66c027bb86f9ea507a33dc60588fc54a0bed3af70f000e21289340.jpg",
+                "squareImg": "cache/game/e7/e715ed3a7eb5f3a0dcfb6da2a9c8ae05d9c197ef514f959d5a94bff38d4dff48.png",
+                "tileImg": "cache/game/e7/e715ed3a7eb5f3a0dcfb6da2a9c8ae05d9c197ef514f959d5a94bff38d4dff48.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "TryndamereQ",
+                  "displayName": "TryndamereQ",
+                  "slot": "Q",
+                  "totalCooldown": 10.434783,
+                  "readyAt": 1570.8789,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TryndamereQ",
+                    "iconAsset": "cache/game/d7/d7f062f5087dfe988fbe1d131c53ac3340c5e3b056d02a4e2b50f1fa8415bf6b.png",
+                    "iconName": "d7f062f5087dfe988fbe1d131c53ac3340c5e3b056d02a4e2b50f1fa8415bf6b.png",
+                    "nativeBinHash": 169371777
+                  }
+                },
+                {
+                  "identifier": "TryndamereW",
+                  "displayName": "TryndamereW",
+                  "slot": "W",
+                  "totalCooldown": 12.173914,
+                  "readyAt": 1597.6761,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TryndamereW",
+                    "iconAsset": "cache/game/29/295aef3e2952e6e1d42b52c82d620c00df5f2d2053dfcf9bf420f38753582e50.png",
+                    "iconName": "295aef3e2952e6e1d42b52c82d620c00df5f2d2053dfcf9bf420f38753582e50.png",
+                    "nativeBinHash": 169371783
+                  }
+                },
+                {
+                  "identifier": "TryndamereE",
+                  "displayName": "TryndamereE",
+                  "slot": "E",
+                  "totalCooldown": -0.75,
+                  "readyAt": 1727.786,
+                  "level": 4,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TryndamereE",
+                    "iconAsset": "cache/game/53/535f78875c7a5c1b6c4566f2177570a849a7736d46dcc85ca5e825d06747daac.png",
+                    "iconName": "535f78875c7a5c1b6c4566f2177570a849a7736d46dcc85ca5e825d06747daac.png",
+                    "nativeBinHash": 169371893
+                  }
+                },
+                {
+                  "identifier": "UndyingRage",
+                  "displayName": "UndyingRage",
+                  "slot": "R",
+                  "totalCooldown": 86.95653,
+                  "readyAt": 1588.2657,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "UndyingRage",
+                    "iconAsset": "cache/game/27/27f42385fd5e7143ef482c9006edcff93d0c6177d80f3662ec2245ef5251d864.png",
+                    "iconName": "27f42385fd5e7143ef482c9006edcff93d0c6177d80f3662ec2245ef5251d864.png",
+                    "nativeBinHash": 3328981
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "D",
+                  "totalCooldown": 300,
+                  "readyAt": 1888.4279,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerDot",
+                  "displayName": "SummonerDot",
+                  "slot": "F",
+                  "totalCooldown": 180,
+                  "readyAt": 1738.1691,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "279c2ad940f3b5a33cd6f08b1718cdfe73e2c3ea3117f3361fd02df6f26fdd13",
+                  "id": 9923,
+                  "name": "Hail of Blades",
+                  "iconPath": "cache/game/27/279c2ad940f3b5a33cd6f08b1718cdfe73e2c3ea3117f3361fd02df6f26fdd13.png"
+                },
+                {
+                  "iconHash": "2fc29e67ce07d5bbf17824714c01b0cc8cf058d597cb79bfa03c4c08ce039afe",
+                  "id": 8143,
+                  "name": "Sudden Impact",
+                  "iconPath": "cache/game/2f/2fc29e67ce07d5bbf17824714c01b0cc8cf058d597cb79bfa03c4c08ce039afe.png"
+                },
+                {
+                  "iconHash": "86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20",
+                  "id": 8140,
+                  "name": "Grisly Mementos",
+                  "iconPath": "cache/game/86/86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20.png"
+                },
+                {
+                  "iconHash": "8def01263d23ea7f7601eaa0bfa0f56a83247c9dd94d1b57b3805299b076a482",
+                  "id": 8135,
+                  "name": "Treasure Hunter",
+                  "iconPath": "cache/game/8d/8def01263d23ea7f7601eaa0bfa0f56a83247c9dd94d1b57b3805299b076a482.png"
+                },
+                {
+                  "iconHash": "c80a20a544645f99aa95c488a939221ce658e3d9486632b1f5aceb10d7ef4711",
+                  "id": 8299,
+                  "name": "Last Stand",
+                  "iconPath": "cache/game/c8/c80a20a544645f99aa95c488a939221ce658e3d9486632b1f5aceb10d7ef4711.png"
+                },
+                {
+                  "iconHash": "a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62",
+                  "id": 9104,
+                  "name": "Legend: Alacrity",
+                  "iconPath": "cache/game/a9/a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62.png"
+                }
+              ],
+              "health": {
+                "current": 2444.3396,
+                "max": 2458.7603,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "battlefury",
+                "current": 100,
+                "max": 100
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 17,
+              "experience": {
+                "previousLevel": 16480,
+                "current": 17244.473,
+                "nextLevel": 18360
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player2",
+              "playerHashtag": "TEST",
+              "displayName": "Player2",
+              "championAssets": {
+                "id": 28,
+                "alias": "Evelynn",
+                "name": "Evelynn",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/bb/bbcfea1c083aaa97870f25b9288bcc090ad11fc2b60a091e5a8d9817100f230e.jpg",
+                "loadingImg": "cache/game/90/907b5db163a7244e3e74d35c0db084cb8eca94da1fa398a400c3332f864416fb.jpg",
+                "squareImg": "cache/game/7b/7b09f45c7350fe57217f6833fb97427ea6cc8312b902f7fb8bbbf2a6d5c2f506.png",
+                "tileImg": "cache/game/7b/7b09f45c7350fe57217f6833fb97427ea6cc8312b902f7fb8bbbf2a6d5c2f506.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "EvelynnQ",
+                  "displayName": "EvelynnQ",
+                  "slot": "Q",
+                  "totalCooldown": 3.6363635,
+                  "readyAt": 1720.2152,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EvelynnQ",
+                    "iconAsset": "cache/game/52/52c0c777094884a74083d03aed0f7ac1dfcb7048322a56619752306e18362c9a.png",
+                    "iconName": "52c0c777094884a74083d03aed0f7ac1dfcb7048322a56619752306e18362c9a.png",
+                    "nativeBinHash": 214172561
+                  }
+                },
+                {
+                  "identifier": "EvelynnW",
+                  "displayName": "EvelynnW",
+                  "slot": "W",
+                  "totalCooldown": 10,
+                  "readyAt": 1568.2683,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EvelynnW",
+                    "iconAsset": "cache/game/b0/b0ab3826cb48787314b3bb49ca8c9103dead087ff950e2baf9beb520b80eface.png",
+                    "iconName": "b0ab3826cb48787314b3bb49ca8c9103dead087ff950e2baf9beb520b80eface.png",
+                    "nativeBinHash": 214172567
+                  }
+                },
+                {
+                  "identifier": "EvelynnE2",
+                  "displayName": "EvelynnE2",
+                  "slot": "E",
+                  "totalCooldown": 0,
+                  "readyAt": 1727.6825,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": true,
+                  "assets": {
+                    "spellName": "EvelynnE2",
+                    "iconAsset": "cache/game/2f/2fe159c49bb8261f690912b49c4fc43f5a86548f544aec57ce787ad9b5c0e9b9.png",
+                    "iconName": "2fe159c49bb8261f690912b49c4fc43f5a86548f544aec57ce787ad9b5c0e9b9.png",
+                    "nativeBinHash": 205535298
+                  }
+                },
+                {
+                  "identifier": "EvelynnR",
+                  "displayName": "EvelynnR",
+                  "slot": "R",
+                  "totalCooldown": 76.92308,
+                  "readyAt": 1636.7852,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EvelynnR",
+                    "iconAsset": "cache/game/13/139ded152c79bc6684e1735b971f924a187b6c6794acf67c645d13fbff799f73.png",
+                    "iconName": "139ded152c79bc6684e1735b971f924a187b6c6794acf67c645d13fbff799f73.png",
+                    "nativeBinHash": 214172562
+                  }
+                },
+                {
+                  "identifier": "SummonerSmiteAvatarUtility",
+                  "displayName": "SummonerSmiteAvatarUtility",
+                  "slot": "D",
+                  "totalCooldown": 15,
+                  "readyAt": 1294.299,
+                  "level": 1,
+                  "charges": 2,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "F",
+                  "totalCooldown": 300,
+                  "readyAt": 2020.3507,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "6e900ec70646a691dd71806938cfcef5d55c2a59fe1acca68475ca35c73636d3",
+                  "id": 8112,
+                  "name": "Electrocute",
+                  "iconPath": "cache/game/6e/6e900ec70646a691dd71806938cfcef5d55c2a59fe1acca68475ca35c73636d3.png"
+                },
+                {
+                  "iconHash": "2fc29e67ce07d5bbf17824714c01b0cc8cf058d597cb79bfa03c4c08ce039afe",
+                  "id": 8143,
+                  "name": "Sudden Impact",
+                  "iconPath": "cache/game/2f/2fc29e67ce07d5bbf17824714c01b0cc8cf058d597cb79bfa03c4c08ce039afe.png"
+                },
+                {
+                  "iconHash": "86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20",
+                  "id": 8140,
+                  "name": "Grisly Mementos",
+                  "iconPath": "cache/game/86/86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20.png"
+                },
+                {
+                  "iconHash": "22dc1799cc07e5c62b221614963eb0aa6bd80f4521026279e6514e181d3899b9",
+                  "id": 8105,
+                  "name": "Relentless Hunter",
+                  "iconPath": "cache/game/22/22dc1799cc07e5c62b221614963eb0aa6bd80f4521026279e6514e181d3899b9.png"
+                },
+                {
+                  "iconHash": "9a5d5939216069427bcc33dcfe3879be8563c9a2ae6c40b248717520dd06f324",
+                  "id": 8233,
+                  "name": "Absolute Focus",
+                  "iconPath": "cache/game/9a/9a5d5939216069427bcc33dcfe3879be8563c9a2ae6c40b248717520dd06f324.png"
+                },
+                {
+                  "iconHash": "71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939",
+                  "id": 8236,
+                  "name": "Gathering Storm",
+                  "iconPath": "cache/game/71/71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939.png"
+                }
+              ],
+              "health": {
+                "current": 2243.5276,
+                "max": 2320.5503,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 876.93384,
+                "max": 922.9501
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 16,
+              "experience": {
+                "previousLevel": 14700,
+                "current": 14822.953,
+                "nextLevel": 16480
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player3",
+              "playerHashtag": "TEST",
+              "displayName": "Player3",
+              "championAssets": {
+                "id": 777,
+                "alias": "Yone",
+                "name": "Yone",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/42/4228de8d31b3930e27e80b48798ce55c98b8611e5154331bb4d7d18851ae56bb.jpg",
+                "loadingImg": "cache/game/9b/9badc1accf28e330bf33de5af960d9a63cfe6741bb27bb4bd5767936f1682b69.jpg",
+                "squareImg": "cache/game/cc/cc02f91c39f7336562fb8fa5792eeaeeb1540517a54e7713f7c70732add51c6d.png",
+                "tileImg": "cache/game/cc/cc02f91c39f7336562fb8fa5792eeaeeb1540517a54e7713f7c70732add51c6d.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "YoneQ",
+                  "displayName": "YoneQ",
+                  "slot": "Q",
+                  "totalCooldown": 1.1328125,
+                  "readyAt": 1716.4707,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YoneQ",
+                    "iconAsset": "cache/game/d3/d38c363a9a4655d3f14779b569f0f9cc562d85534538d40114de780c7948a965.png",
+                    "iconName": "d38c363a9a4655d3f14779b569f0f9cc562d85534538d40114de780c7948a965.png",
+                    "nativeBinHash": 8414401
+                  }
+                },
+                {
+                  "identifier": "YoneW",
+                  "displayName": "YoneW",
+                  "slot": "W",
+                  "totalCooldown": 6.0001197,
+                  "readyAt": 1718.0641,
+                  "level": 4,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YoneW",
+                    "iconAsset": "cache/game/ea/ea443327b59dfaf993eb8f2ee8a7635824e1793cbc97fe48eb2faee4fd093cc9.png",
+                    "iconName": "ea443327b59dfaf993eb8f2ee8a7635824e1793cbc97fe48eb2faee4fd093cc9.png",
+                    "nativeBinHash": 8414407
+                  }
+                },
+                {
+                  "identifier": "YoneE",
+                  "displayName": "YoneE",
+                  "slot": "E",
+                  "totalCooldown": 10,
+                  "readyAt": 1717.467,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YoneE",
+                    "iconAsset": "cache/game/18/1864bea3b32879c6e8308c4791241317152f165634ccf2718418df161a2cedf6.png",
+                    "iconName": "1864bea3b32879c6e8308c4791241317152f165634ccf2718418df161a2cedf6.png",
+                    "nativeBinHash": 8414389
+                  }
+                },
+                {
+                  "identifier": "YoneR",
+                  "displayName": "YoneR",
+                  "slot": "R",
+                  "totalCooldown": 80,
+                  "readyAt": 1693.4327,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YoneR",
+                    "iconAsset": "cache/game/b0/b08c639293d69e995febadc10957a0e72c729ba5df63f6510dc31622d81be1dd.png",
+                    "iconName": "b08c639293d69e995febadc10957a0e72c729ba5df63f6510dc31622d81be1dd.png",
+                    "nativeBinHash": 8414402
+                  }
+                },
+                {
+                  "identifier": "SummonerDot",
+                  "displayName": "SummonerDot",
+                  "slot": "D",
+                  "totalCooldown": 180,
+                  "readyAt": 1794.1959,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "F",
+                  "totalCooldown": 300,
+                  "readyAt": 1920.6066,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90",
+                  "id": 8008,
+                  "name": "Lethal Tempo",
+                  "iconPath": "cache/game/e6/e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90.png"
+                },
+                {
+                  "iconHash": "2e172ffa8bfb07551dfd61ab076087623d11b0d47791f4babd783dc586e257a7",
+                  "id": 9101,
+                  "name": "Absorb Life",
+                  "iconPath": "cache/game/2e/2e172ffa8bfb07551dfd61ab076087623d11b0d47791f4babd783dc586e257a7.png"
+                },
+                {
+                  "iconHash": "a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62",
+                  "id": 9104,
+                  "name": "Legend: Alacrity",
+                  "iconPath": "cache/game/a9/a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62.png"
+                },
+                {
+                  "iconHash": "c80a20a544645f99aa95c488a939221ce658e3d9486632b1f5aceb10d7ef4711",
+                  "id": 8299,
+                  "name": "Last Stand",
+                  "iconPath": "cache/game/c8/c80a20a544645f99aa95c488a939221ce658e3d9486632b1f5aceb10d7ef4711.png"
+                },
+                {
+                  "iconHash": "9d31e45e21bd99d6fdb62ea6b13581f27641a1bfe761f9bfea7d5582529585dd",
+                  "id": 8451,
+                  "name": "Overgrowth",
+                  "iconPath": "cache/game/9d/9d31e45e21bd99d6fdb62ea6b13581f27641a1bfe761f9bfea7d5582529585dd.png"
+                },
+                {
+                  "iconHash": "5395ee0d28a2a5a40895db8904447e16558e49c2c687a2d87fb3aaf8ebb09590",
+                  "id": 8444,
+                  "name": "Second Wind",
+                  "iconPath": "cache/game/53/5395ee0d28a2a5a40895db8904447e16558e49c2c687a2d87fb3aaf8ebb09590.png"
+                }
+              ],
+              "health": {
+                "current": 2653.326,
+                "max": 2653.326,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "wind",
+                "current": 0,
+                "max": 500
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 17,
+              "experience": {
+                "previousLevel": 16480,
+                "current": 16751.152,
+                "nextLevel": 18360
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player4",
+              "playerHashtag": "TEST",
+              "displayName": "Player4",
+              "championAssets": {
+                "id": 804,
+                "alias": "Yunara",
+                "name": "Yunara",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/f5/f52bfc15c3052a0761a4c2b516a07b3ca7c7a9e453ba1322451f8b7917fd2915.jpg",
+                "loadingImg": "cache/game/89/89a0e3cfa65f8d299ff4d68a8175661c65b36976c2abeb265b287bf08692614b.jpg",
+                "squareImg": "cache/game/15/1502b9641f838af84749a8b10db447942fa8f1661c1fc9c3d43330489427a9d5.png",
+                "tileImg": "cache/game/15/1502b9641f838af84749a8b10db447942fa8f1661c1fc9c3d43330489427a9d5.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "YunaraQ",
+                  "displayName": "YunaraQ",
+                  "slot": "Q",
+                  "totalCooldown": 0,
+                  "readyAt": 480.23755,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YunaraQ",
+                    "iconAsset": "cache/game/48/48148665a8b8ae314d8133ae5e6fac11349af11169bbcf64f6e0ebc3b9bcb8b7.png",
+                    "iconName": "48148665a8b8ae314d8133ae5e6fac11349af11169bbcf64f6e0ebc3b9bcb8b7.png",
+                    "nativeBinHash": 12879873
+                  }
+                },
+                {
+                  "identifier": "YunaraW",
+                  "displayName": "YunaraW",
+                  "slot": "W",
+                  "totalCooldown": 8.333333,
+                  "readyAt": 1714.5692,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YunaraW",
+                    "iconAsset": "cache/game/c0/c0bae34ac39d32cd1d17b6cd54ef7f551458378ac66e7f2e3aa9f357f2fdc6ae.png",
+                    "iconName": "c0bae34ac39d32cd1d17b6cd54ef7f551458378ac66e7f2e3aa9f357f2fdc6ae.png",
+                    "nativeBinHash": 12879879
+                  }
+                },
+                {
+                  "identifier": "YunaraE",
+                  "displayName": "YunaraE",
+                  "slot": "E",
+                  "totalCooldown": 7.5,
+                  "readyAt": 1724.0094,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YunaraE",
+                    "iconAsset": "cache/game/9b/9bc3ed64b80245b399d2eddf9dc1f0d7044b6d0988356e3e8962be21f987ad61.png",
+                    "iconName": "9bc3ed64b80245b399d2eddf9dc1f0d7044b6d0988356e3e8962be21f987ad61.png",
+                    "nativeBinHash": 12880117
+                  }
+                },
+                {
+                  "identifier": "YunaraR",
+                  "displayName": "YunaraR",
+                  "slot": "R",
+                  "totalCooldown": 69.230774,
+                  "readyAt": 1768.3401,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "YunaraR",
+                    "iconAsset": "cache/game/b4/b4df93be654d5d5533d2a70c4a3962c5a3325c16877746047563a82d3ad16eb7.png",
+                    "iconName": "b4df93be654d5d5533d2a70c4a3962c5a3325c16877746047563a82d3ad16eb7.png",
+                    "nativeBinHash": 12879874
+                  }
+                },
+                {
+                  "identifier": "SummonerBarrier",
+                  "displayName": "SummonerBarrier",
+                  "slot": "D",
+                  "totalCooldown": 180,
+                  "readyAt": 1289.8602,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "SummonerBarrier",
+                    "iconAsset": "cache/game/a0/a0cf7b08cdd6d852d325bc9124e05f0e2c55aac340e50665c385755dfa86fbc0.png",
+                    "iconName": "a0cf7b08cdd6d852d325bc9124e05f0e2c55aac340e50665c385755dfa86fbc0.png",
+                    "nativeBinHash": 214940034
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "F",
+                  "totalCooldown": 300,
+                  "readyAt": 1278.0522,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90",
+                  "id": 8008,
+                  "name": "Lethal Tempo",
+                  "iconPath": "cache/game/e6/e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90.png"
+                },
+                {
+                  "iconHash": "75d54c361b70cebcc62b1a5447d729fa12879e449d52b5bf2fe83be291cbbfa2",
+                  "id": 9111,
+                  "name": "Triumph",
+                  "iconPath": "cache/game/75/75d54c361b70cebcc62b1a5447d729fa12879e449d52b5bf2fe83be291cbbfa2.png"
+                },
+                {
+                  "iconHash": "a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62",
+                  "id": 9104,
+                  "name": "Legend: Alacrity",
+                  "iconPath": "cache/game/a9/a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62.png"
+                },
+                {
+                  "iconHash": "8539600426b04cb518cdfadaf4db207f37223e27b943d916a08789851539dd8b",
+                  "id": 8017,
+                  "name": "Cut Down",
+                  "iconPath": "cache/game/85/8539600426b04cb518cdfadaf4db207f37223e27b943d916a08789851539dd8b.png"
+                },
+                {
+                  "iconHash": "9a5d5939216069427bcc33dcfe3879be8563c9a2ae6c40b248717520dd06f324",
+                  "id": 8233,
+                  "name": "Absolute Focus",
+                  "iconPath": "cache/game/9a/9a5d5939216069427bcc33dcfe3879be8563c9a2ae6c40b248717520dd06f324.png"
+                },
+                {
+                  "iconHash": "71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939",
+                  "id": 8236,
+                  "name": "Gathering Storm",
+                  "iconPath": "cache/game/71/71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939.png"
+                }
+              ],
+              "health": {
+                "current": 1753.3335,
+                "max": 2114.1501,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 871.92505,
+                "max": 871.92505
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 15,
+              "experience": {
+                "previousLevel": 13020,
+                "current": 13387.663,
+                "nextLevel": 14700
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player5",
+              "playerHashtag": "TEST",
+              "displayName": "Player5",
+              "championAssets": {
+                "id": 117,
+                "alias": "Lulu",
+                "name": "Lulu",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/0f/0fa34d37da9d6a97a2f9c095716dfa1b4c8b98ecdb9369c3bebe1e1847000a1d.jpg",
+                "loadingImg": "cache/game/46/462c3f7af9a114f232164ad32a14b172fe4f37e96a96d2c0c16928c4447e8b96.jpg",
+                "squareImg": "cache/game/ca/ca22c4a042d66085ef7794c8b351b57880739be454aa4128fbdd7506c02d1a50.png",
+                "tileImg": "cache/game/ca/ca22c4a042d66085ef7794c8b351b57880739be454aa4128fbdd7506c02d1a50.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "LuluQ",
+                  "displayName": "LuluQ",
+                  "slot": "Q",
+                  "totalCooldown": 4.5751634,
+                  "readyAt": 1716.2305,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "LuluQ",
+                    "iconAsset": "cache/game/da/da481f7e16850bd0576c116b14908d6df40ab8629b64e70306c24f76870218a0.png",
+                    "iconName": "da481f7e16850bd0576c116b14908d6df40ab8629b64e70306c24f76870218a0.png",
+                    "nativeBinHash": 7586753
+                  }
+                },
+                {
+                  "identifier": "LuluW",
+                  "displayName": "LuluW",
+                  "slot": "W",
+                  "totalCooldown": 11.764707,
+                  "readyAt": 1731.0125,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "LuluW",
+                    "iconAsset": "cache/game/0c/0ca4a562050409930414ecb5a6a9b6455043bc25a1a05a561bf24eb4f57c0e2e.png",
+                    "iconName": "0ca4a562050409930414ecb5a6a9b6455043bc25a1a05a561bf24eb4f57c0e2e.png",
+                    "nativeBinHash": 7586759
+                  }
+                },
+                {
+                  "identifier": "LuluE",
+                  "displayName": "LuluE",
+                  "slot": "E",
+                  "totalCooldown": 5.2287583,
+                  "readyAt": 1716.2025,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "LuluE",
+                    "iconAsset": "cache/game/1e/1e95226d93737d631f2988f1cbc517c7d6297498e8962b5ee102090073562c1d.png",
+                    "iconName": "1e95226d93737d631f2988f1cbc517c7d6297498e8962b5ee102090073562c1d.png",
+                    "nativeBinHash": 7586741
+                  }
+                },
+                {
+                  "identifier": "LuluR",
+                  "displayName": "LuluR",
+                  "slot": "R",
+                  "totalCooldown": 65.35948,
+                  "readyAt": 1657.1666,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "LuluR",
+                    "iconAsset": "cache/game/e3/e384b427b8c8d1e9ba27a7f94978346f4a5198cb5de4b905a7e39644bcca6e7d.png",
+                    "iconName": "e384b427b8c8d1e9ba27a7f94978346f4a5198cb5de4b905a7e39644bcca6e7d.png",
+                    "nativeBinHash": 7586754
+                  }
+                },
+                {
+                  "identifier": "SummonerHeal",
+                  "displayName": "SummonerHeal",
+                  "slot": "D",
+                  "totalCooldown": 240,
+                  "readyAt": 1848.3113,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "F",
+                  "totalCooldown": 300,
+                  "readyAt": 1909.0793,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "89fd9b48da8848cea8524976af25e46d7c76fed6323b1a43f486368ba9fda2a9",
+                  "id": 8214,
+                  "name": "Summon Aery",
+                  "iconPath": "cache/game/89/89fd9b48da8848cea8524976af25e46d7c76fed6323b1a43f486368ba9fda2a9.png"
+                },
+                {
+                  "iconHash": "de2144f32ec12ef688405eabffb7d9b59ac6b0b8e14e46bb57cdd1d6b6af638d",
+                  "id": 8226,
+                  "name": "Manaflow Band",
+                  "iconPath": "cache/game/de/de2144f32ec12ef688405eabffb7d9b59ac6b0b8e14e46bb57cdd1d6b6af638d.png"
+                },
+                {
+                  "iconHash": "ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293",
+                  "id": 8210,
+                  "name": "Transcendence",
+                  "iconPath": "cache/game/ff/ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293.png"
+                },
+                {
+                  "iconHash": "dde12ae30ce293999142d8ee205f3611d2726741f7b05563257e0030eea37dc4",
+                  "id": 8237,
+                  "name": "Scorch",
+                  "iconPath": "cache/game/dd/dde12ae30ce293999142d8ee205f3611d2726741f7b05563257e0030eea37dc4.png"
+                },
+                {
+                  "iconHash": "eeb104e95034ae3ba2e8d0b9f89bbe80e2a7a40bfbb6650bcdc9b3f9f083f2f6",
+                  "id": 8453,
+                  "name": "Revitalize",
+                  "iconPath": "cache/game/ee/eeb104e95034ae3ba2e8d0b9f89bbe80e2a7a40bfbb6650bcdc9b3f9f083f2f6.png"
+                },
+                {
+                  "iconHash": "90e9d37bf2d67d78f8ebe1d295f37d365b053480d4cabff69c024ba18649093e",
+                  "id": 8473,
+                  "name": "Bone Plating",
+                  "iconPath": "cache/game/90/90e9d37bf2d67d78f8ebe1d295f37d365b053480d4cabff69c024ba18649093e.png"
+                }
+              ],
+              "health": {
+                "current": 1465.2516,
+                "max": 2237.4001,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 1160.147,
+                "max": 1202.25
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 13,
+              "experience": {
+                "previousLevel": 9960,
+                "current": 10642.002,
+                "nextLevel": 11440
+              },
+              "respawnAt": 0
+            }
+          ]
+        },
+        "Chaos": {
+          "id": 2,
+          "players": [
+            {
+              "playerName": "Player6",
+              "playerHashtag": "TEST",
+              "displayName": "Player6",
+              "championAssets": {
+                "id": 164,
+                "alias": "Camille",
+                "name": "Camille",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/f6/f6e1f6bb9698066bcafa532632f0a1a77cbf86ee6c1dc0bb9fa027514cda424c.jpg",
+                "loadingImg": "cache/game/ec/ec9f2926fa2c18edcfe303c7eac625f8467134d19ede7868c56adaa6808b0bce.jpg",
+                "squareImg": "cache/game/54/54bfa2dc66fc3885279d4546a4d9651f3a16bd4e4474ceaf2e319bf7f673138a.png",
+                "tileImg": "cache/game/54/54bfa2dc66fc3885279d4546a4d9651f3a16bd4e4474ceaf2e319bf7f673138a.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "CamilleQ",
+                  "displayName": "CamilleQ",
+                  "slot": "Q",
+                  "totalCooldown": 3.3333335,
+                  "readyAt": 1718.6681,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "CamilleQ",
+                    "iconAsset": "cache/game/e5/e5654fd6d1a3c59aa51412e19a3474ea0caee09c61e93449c919f238a2362c1c.png",
+                    "iconName": "e5654fd6d1a3c59aa51412e19a3474ea0caee09c61e93449c919f238a2362c1c.png",
+                    "nativeBinHash": 138425425
+                  }
+                },
+                {
+                  "identifier": "CamilleW",
+                  "displayName": "CamilleW",
+                  "slot": "W",
+                  "totalCooldown": 7.5862064,
+                  "readyAt": 1662.0056,
+                  "level": 4,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "CamilleW",
+                    "iconAsset": "cache/game/06/0672f160ff177c7929657ad9a04d9d58f87852f9dd076b4801cc41ac51168466.png",
+                    "iconName": "0672f160ff177c7929657ad9a04d9d58f87852f9dd076b4801cc41ac51168466.png",
+                    "nativeBinHash": 138425431
+                  }
+                },
+                {
+                  "identifier": "CamilleE",
+                  "displayName": "CamilleE",
+                  "slot": "E",
+                  "totalCooldown": 7.875105,
+                  "readyAt": 1679.8796,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "CamilleE",
+                    "iconAsset": "cache/game/26/2658ee3fd44de3e4a108265248cafb7abc1a16f03c277c50b88b2332cb856af4.png",
+                    "iconName": "2658ee3fd44de3e4a108265248cafb7abc1a16f03c277c50b88b2332cb856af4.png",
+                    "nativeBinHash": 138425381
+                  }
+                },
+                {
+                  "identifier": "CamilleR",
+                  "displayName": "CamilleR",
+                  "slot": "R",
+                  "totalCooldown": 66.666664,
+                  "readyAt": 1623.9058,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "CamilleR",
+                    "iconAsset": "cache/game/8d/8da4657ed8941eef773ba55d6af5a2e282954fe5c74c36f337b9cf6fa3222390.png",
+                    "iconName": "8da4657ed8941eef773ba55d6af5a2e282954fe5c74c36f337b9cf6fa3222390.png",
+                    "nativeBinHash": 138425426
+                  }
+                },
+                {
+                  "identifier": "S12_SummonerTeleportUpgrade",
+                  "displayName": "S12_SummonerTeleportUpgrade",
+                  "slot": "D",
+                  "totalCooldown": 210,
+                  "readyAt": 1828.8729,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "F",
+                  "totalCooldown": 300,
+                  "readyAt": 1677.1326,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "d419555c07c18276a319e9fe580e10290db3c9bcd112148d579ddc039cdc6315",
+                  "id": 8437,
+                  "name": "Grasp of the Undying",
+                  "iconPath": "cache/game/d4/d419555c07c18276a319e9fe580e10290db3c9bcd112148d579ddc039cdc6315.png"
+                },
+                {
+                  "iconHash": "1100a37f9f068262949181539af8ec552a4b16cfa6548118636e55fd7fbbbd2a",
+                  "id": 8401,
+                  "name": "Shield Bash",
+                  "iconPath": "cache/game/11/1100a37f9f068262949181539af8ec552a4b16cfa6548118636e55fd7fbbbd2a.png"
+                },
+                {
+                  "iconHash": "90e9d37bf2d67d78f8ebe1d295f37d365b053480d4cabff69c024ba18649093e",
+                  "id": 8473,
+                  "name": "Bone Plating",
+                  "iconPath": "cache/game/90/90e9d37bf2d67d78f8ebe1d295f37d365b053480d4cabff69c024ba18649093e.png"
+                },
+                {
+                  "iconHash": "eeb104e95034ae3ba2e8d0b9f89bbe80e2a7a40bfbb6650bcdc9b3f9f083f2f6",
+                  "id": 8453,
+                  "name": "Revitalize",
+                  "iconPath": "cache/game/ee/eeb104e95034ae3ba2e8d0b9f89bbe80e2a7a40bfbb6650bcdc9b3f9f083f2f6.png"
+                },
+                {
+                  "iconHash": "4f4c70536a85455ac082b4d9b89643c670c0a083c52f8c68072b20332992ab19",
+                  "id": 8345,
+                  "name": "Biscuit Delivery",
+                  "iconPath": "cache/game/4f/4f4c70536a85455ac082b4d9b89643c670c0a083c52f8c68072b20332992ab19.png"
+                },
+                {
+                  "iconHash": "b80bf9bab38d6cb2a8d04fa7d409f402b3ea6a2313394e0f846f8dc464b1a218",
+                  "id": 8304,
+                  "name": "Magical Footwear",
+                  "iconPath": "cache/game/b8/b80bf9bab38d6cb2a8d04fa7d409f402b3ea6a2313394e0f846f8dc464b1a218.png"
+                }
+              ],
+              "health": {
+                "current": 3074.2803,
+                "max": 3074.2803,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 1192.4401,
+                "max": 1192.4401
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 17,
+              "experience": {
+                "previousLevel": 16480,
+                "current": 16689.12,
+                "nextLevel": 18360
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player7",
+              "playerHashtag": "TEST",
+              "displayName": "Player7",
+              "championAssets": {
+                "id": 9,
+                "alias": "FiddleSticks",
+                "name": "Fiddlesticks",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/e1/e15be9714a259cfda89a6ac4b80694175d88829c49abcb983f39dd0dd23e1605.jpg",
+                "loadingImg": "cache/game/e3/e30cc8a334d32f154888bf7582e6890c33e2f64869c0e0ca64d3a91d0580f32e.jpg",
+                "squareImg": "cache/game/68/681544df2412f89a96052e835abe3327cfdd73801868aad20d07576a8157cc32.png",
+                "tileImg": "cache/game/68/681544df2412f89a96052e835abe3327cfdd73801868aad20d07576a8157cc32.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "FiddleSticksQ",
+                  "displayName": "FiddleSticksQ",
+                  "slot": "Q",
+                  "totalCooldown": 10.833333,
+                  "readyAt": 1719.9897,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "FiddleSticksQ",
+                    "iconAsset": "cache/game/5b/5b8528ea23d8e0eaf0f690da8a170ab441eda5698d75f462ca66d1c83740b372.png",
+                    "iconName": "5b8528ea23d8e0eaf0f690da8a170ab441eda5698d75f462ca66d1c83740b372.png",
+                    "nativeBinHash": 106246145
+                  }
+                },
+                {
+                  "identifier": "FiddleSticksW",
+                  "displayName": "FiddleSticksW",
+                  "slot": "W",
+                  "totalCooldown": 6.6666665,
+                  "readyAt": 1719.4398,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "FiddleSticksW",
+                    "iconAsset": "cache/game/b9/b98780984ebc9391bc2fc60458d8f2ccc14f0c32bd4ccad35052c5e17509c6e3.png",
+                    "iconName": "b98780984ebc9391bc2fc60458d8f2ccc14f0c32bd4ccad35052c5e17509c6e3.png",
+                    "nativeBinHash": 106246151
+                  }
+                },
+                {
+                  "identifier": "FiddleSticksE",
+                  "displayName": "FiddleSticksE",
+                  "slot": "E",
+                  "totalCooldown": 7.5,
+                  "readyAt": 1715.6412,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "FiddleSticksE",
+                    "iconAsset": "cache/game/5b/5b1ab5f05f9ec10b7f3fabb8671fcaa4f652e7a1b197e2fed2964c1fc33e889e.png",
+                    "iconName": "5b1ab5f05f9ec10b7f3fabb8671fcaa4f652e7a1b197e2fed2964c1fc33e889e.png",
+                    "nativeBinHash": 106246197
+                  }
+                },
+                {
+                  "identifier": "FiddleSticksR",
+                  "displayName": "FiddleSticksR",
+                  "slot": "R",
+                  "totalCooldown": 64.327484,
+                  "readyAt": 1648.6075,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "FiddleSticksR",
+                    "iconAsset": "cache/game/38/389e749bcab59859d06700d7aa65feb0e37cc9fe04a0cd6266c4ae0004d1b65b.png",
+                    "iconName": "389e749bcab59859d06700d7aa65feb0e37cc9fe04a0cd6266c4ae0004d1b65b.png",
+                    "nativeBinHash": 106246146
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "D",
+                  "totalCooldown": 254.23727,
+                  "readyAt": 1972.5834,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerSmiteAvatarOffensive",
+                  "displayName": "SummonerSmiteAvatarOffensive",
+                  "slot": "F",
+                  "totalCooldown": 15,
+                  "readyAt": 1607.1691,
+                  "level": 1,
+                  "charges": 2,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "bf3a0943bf6af128ce579463862cebca81e97d948b5b92afb9d1427a2fabc1fa",
+                  "id": 8128,
+                  "name": "Dark Harvest",
+                  "iconPath": "cache/game/bf/bf3a0943bf6af128ce579463862cebca81e97d948b5b92afb9d1427a2fabc1fa.png"
+                },
+                {
+                  "iconHash": "f39d286e4256d3c13259600a044f1ee242b4febb05675e786a5145fa14c38974",
+                  "id": 8126,
+                  "name": "Cheap Shot",
+                  "iconPath": "cache/game/f3/f39d286e4256d3c13259600a044f1ee242b4febb05675e786a5145fa14c38974.png"
+                },
+                {
+                  "iconHash": "86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20",
+                  "id": 8140,
+                  "name": "Grisly Mementos",
+                  "iconPath": "cache/game/86/86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20.png"
+                },
+                {
+                  "iconHash": "208f95819b2aa65d1f2a8aa38498b13d495464f1ed622e7ce39c3709d7ac63be",
+                  "id": 8106,
+                  "name": "Ultimate Hunter",
+                  "iconPath": "cache/game/20/208f95819b2aa65d1f2a8aa38498b13d495464f1ed622e7ce39c3709d7ac63be.png"
+                },
+                {
+                  "iconHash": "f2451db21e9a1b8acfb7c7f58eeb17edb7286be451f26766e5fdbdfc898ad1d9",
+                  "id": 8321,
+                  "name": "Cash Back",
+                  "iconPath": "cache/game/f2/f2451db21e9a1b8acfb7c7f58eeb17edb7286be451f26766e5fdbdfc898ad1d9.png"
+                },
+                {
+                  "iconHash": "c95f312f1c4d1293b9d60db0ac8d1a31895d9a9c8add7fd9a9de6c7825eee0ef",
+                  "id": 8347,
+                  "name": "Cosmic Insight",
+                  "iconPath": "cache/game/c9/c95f312f1c4d1293b9d60db0ac8d1a31895d9a9c8add7fd9a9de6c7825eee0ef.png"
+                }
+              ],
+              "health": {
+                "current": 0,
+                "max": 2206.09,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 1251.8641,
+                "max": 1471.42
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 15,
+              "experience": {
+                "previousLevel": 13020,
+                "current": 13338.927,
+                "nextLevel": 14700
+              },
+              "respawnAt": 1771.2844
+            },
+            {
+              "playerName": "Player8",
+              "playerHashtag": "TEST",
+              "displayName": "Player8",
+              "championAssets": {
+                "id": 91,
+                "alias": "Talon",
+                "name": "Talon",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/16/16c72ecec0e106f0247b45ab2ce255909e56cb1769ad88244214acd45c13f3a7.jpg",
+                "loadingImg": "cache/game/fd/fd28ff1fa3ae0db028b6ecf9af85689ff3064664b49944d72d8779d5eee05857.jpg",
+                "squareImg": "cache/game/fc/fc05e5ae6e6d4705a9db3a842fdbce11f429bf333b278f8183caef1d669919d9.png",
+                "tileImg": "cache/game/fc/fc05e5ae6e6d4705a9db3a842fdbce11f429bf333b278f8183caef1d669919d9.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "TalonQ",
+                  "displayName": "TalonQ",
+                  "slot": "Q",
+                  "totalCooldown": 3.4482758,
+                  "readyAt": 1731.9843,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TalonQ",
+                    "iconAsset": "cache/game/07/07ebd8f32a6344487fc690256bc4e01f427f6806e0d2c015f5801e24149c5d9b.png",
+                    "iconName": "07ebd8f32a6344487fc690256bc4e01f427f6806e0d2c015f5801e24149c5d9b.png",
+                    "nativeBinHash": 128464465
+                  }
+                },
+                {
+                  "identifier": "TalonW",
+                  "displayName": "TalonW",
+                  "slot": "W",
+                  "totalCooldown": 4.0229883,
+                  "readyAt": 1733.6558,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TalonW",
+                    "iconAsset": "cache/game/07/07b28e72701c4b4383bf3d94e949c4d2fa3c2f4b3cefb5f42b9aad4f996157dc.png",
+                    "iconName": "07b28e72701c4b4383bf3d94e949c4d2fa3c2f4b3cefb5f42b9aad4f996157dc.png",
+                    "nativeBinHash": 128464471
+                  }
+                },
+                {
+                  "identifier": "TalonE",
+                  "displayName": "TalonE",
+                  "slot": "E",
+                  "totalCooldown": 1.1560694,
+                  "readyAt": 1613.2407,
+                  "level": 3,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TalonE",
+                    "iconAsset": "cache/game/6c/6c291fab025197dae6d52c87931c8ae360ff2f8b342f63b30834ba91b31530c4.png",
+                    "iconName": "6c291fab025197dae6d52c87931c8ae360ff2f8b342f63b30834ba91b31530c4.png",
+                    "nativeBinHash": 128464453
+                  }
+                },
+                {
+                  "identifier": "TalonR",
+                  "displayName": "TalonR",
+                  "slot": "R",
+                  "totalCooldown": 46.242775,
+                  "readyAt": 1652.2474,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "TalonR",
+                    "iconAsset": "cache/game/44/447743d930770b5aea33434da177b15a53744ae714a4d86a4f9f050297ddd611.png",
+                    "iconName": "447743d930770b5aea33434da177b15a53744ae714a4d86a4f9f050297ddd611.png",
+                    "nativeBinHash": 128464466
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "D",
+                  "totalCooldown": 2.08313,
+                  "readyAt": 1662.3973,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerDot",
+                  "displayName": "SummonerDot",
+                  "slot": "F",
+                  "totalCooldown": 150,
+                  "readyAt": 1615.2324,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "42af8143c90fd7d5568a762829a6e406b33ec84e8a9de681124cf8d4b1acf68b",
+                  "id": 8230,
+                  "name": "Stormraider's Surge",
+                  "iconPath": "cache/game/42/42af8143c90fd7d5568a762829a6e406b33ec84e8a9de681124cf8d4b1acf68b.png"
+                },
+                {
+                  "iconHash": "5cd5b64e4e75a865bedf6260eb9a64be84cde34b570c0cb075f4241a2a565727",
+                  "id": 8275,
+                  "name": "Nimbus Cloak",
+                  "iconPath": "cache/game/5c/5cd5b64e4e75a865bedf6260eb9a64be84cde34b570c0cb075f4241a2a565727.png"
+                },
+                {
+                  "iconHash": "ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293",
+                  "id": 8210,
+                  "name": "Transcendence",
+                  "iconPath": "cache/game/ff/ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293.png"
+                },
+                {
+                  "iconHash": "71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939",
+                  "id": 8236,
+                  "name": "Gathering Storm",
+                  "iconPath": "cache/game/71/71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939.png"
+                },
+                {
+                  "iconHash": "0c23f4ed12284097be7e40272dee1fb82d59eead8defc21ba16578fb1d6dbafb",
+                  "id": 8316,
+                  "name": "Jack Of All Trades",
+                  "iconPath": "cache/game/0c/0c23f4ed12284097be7e40272dee1fb82d59eead8defc21ba16578fb1d6dbafb.png"
+                },
+                {
+                  "iconHash": "67ffb6f6ea4ab64526c7ba4e5410a52e4b662a47ccff566d4a1b78b69abba51f",
+                  "id": 8306,
+                  "name": "Hextech Flashtraption",
+                  "iconPath": "cache/game/67/67ffb6f6ea4ab64526c7ba4e5410a52e4b662a47ccff566d4a1b78b69abba51f.png"
+                }
+              ],
+              "health": {
+                "current": 2309.5957,
+                "max": 2318.8853,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 683.7882,
+                "max": 890.80505
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 15,
+              "experience": {
+                "previousLevel": 13020,
+                "current": 14687.329,
+                "nextLevel": 14700
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player9",
+              "playerHashtag": "TEST",
+              "displayName": "Player9",
+              "championAssets": {
+                "id": 81,
+                "alias": "Ezreal",
+                "name": "Ezreal",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/44/447e6acac61e08312324c4c07c59cb9352bfe9637af60807697d62ee6fe9d33c.jpg",
+                "loadingImg": "cache/game/73/73655310f04047882dd9e145af065ef3994d14525c05d5d4cf2ff45f3c0ea77c.jpg",
+                "squareImg": "cache/game/67/676467c4362b8745a27db93a44619179820add83be95583d7b2adcfcb4eb7e35.png",
+                "tileImg": "cache/game/67/676467c4362b8745a27db93a44619179820add83be95583d7b2adcfcb4eb7e35.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "EzrealQ",
+                  "displayName": "EzrealQ",
+                  "slot": "Q",
+                  "totalCooldown": 3.1034482,
+                  "readyAt": 1727.3,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EzrealQ",
+                    "iconAsset": "cache/game/9b/9b2e37d8501309304746b2b5a9c96a72e1a6567414af98f93d42713752c73b9a.png",
+                    "iconName": "9b2e37d8501309304746b2b5a9c96a72e1a6567414af98f93d42713752c73b9a.png",
+                    "nativeBinHash": 219723857
+                  }
+                },
+                {
+                  "identifier": "EzrealW",
+                  "displayName": "EzrealW",
+                  "slot": "W",
+                  "totalCooldown": 5.517241,
+                  "readyAt": 1707.1088,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EzrealW",
+                    "iconAsset": "cache/game/86/8660264cbf479e57856227bd0309ff449b2aa585a5b2de371875a95f34652fab.png",
+                    "iconName": "8660264cbf479e57856227bd0309ff449b2aa585a5b2de371875a95f34652fab.png",
+                    "nativeBinHash": 219723863
+                  }
+                },
+                {
+                  "identifier": "EzrealE",
+                  "displayName": "EzrealE",
+                  "slot": "E",
+                  "totalCooldown": 9.655171,
+                  "readyAt": 1716.1558,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EzrealE",
+                    "iconAsset": "cache/game/e9/e97c7f2f3a63cb651faff7831057d7279f7e142f5a01dce6f5b1237416de3e46.png",
+                    "iconName": "e97c7f2f3a63cb651faff7831057d7279f7e142f5a01dce6f5b1237416de3e46.png",
+                    "nativeBinHash": 219723845
+                  }
+                },
+                {
+                  "identifier": "EzrealR",
+                  "displayName": "EzrealR",
+                  "slot": "R",
+                  "totalCooldown": 72.41379,
+                  "readyAt": 1648.1737,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "EzrealR",
+                    "iconAsset": "cache/game/b4/b4d6635ff1d5609606162a8b44b2494393d48a61d1c6dedfea57d7d16d33647c.png",
+                    "iconName": "b4d6635ff1d5609606162a8b44b2494393d48a61d1c6dedfea57d7d16d33647c.png",
+                    "nativeBinHash": 219723858
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "D",
+                  "totalCooldown": 272.72726,
+                  "readyAt": 1900.0836,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerBarrier",
+                  "displayName": "SummonerBarrier",
+                  "slot": "F",
+                  "totalCooldown": 163.63635,
+                  "readyAt": 1356.9662,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "SummonerBarrier",
+                    "iconAsset": "cache/game/a0/a0cf7b08cdd6d852d325bc9124e05f0e2c55aac340e50665c385755dfa86fbc0.png",
+                    "iconName": "a0cf7b08cdd6d852d325bc9124e05f0e2c55aac340e50665c385755dfa86fbc0.png",
+                    "nativeBinHash": 214940034
+                  }
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90",
+                  "id": 8008,
+                  "name": "Lethal Tempo",
+                  "iconPath": "cache/game/e6/e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90.png"
+                },
+                {
+                  "iconHash": "7fddaa3fb9f5261613779957a08b3dc1f957ebddc28d47c85c1d4a38be150b98",
+                  "id": 8009,
+                  "name": "Presence of Mind",
+                  "iconPath": "cache/game/7f/7fddaa3fb9f5261613779957a08b3dc1f957ebddc28d47c85c1d4a38be150b98.png"
+                },
+                {
+                  "iconHash": "cb34a410310c5e71b2cac2d41f4b1e0bf3e3e363e0d4be1ef0d9f91d971fb099",
+                  "id": 9103,
+                  "name": "Legend: Bloodline",
+                  "iconPath": "cache/game/cb/cb34a410310c5e71b2cac2d41f4b1e0bf3e3e363e0d4be1ef0d9f91d971fb099.png"
+                },
+                {
+                  "iconHash": "941db8d8b5e93b81c6f5ec8da2e23baee933cb6a61ecbe5847b1fa26ed05f436",
+                  "id": 8014,
+                  "name": "Coup de Grace",
+                  "iconPath": "cache/game/94/941db8d8b5e93b81c6f5ec8da2e23baee933cb6a61ecbe5847b1fa26ed05f436.png"
+                },
+                {
+                  "iconHash": "b80bf9bab38d6cb2a8d04fa7d409f402b3ea6a2313394e0f846f8dc464b1a218",
+                  "id": 8304,
+                  "name": "Magical Footwear",
+                  "iconPath": "cache/game/b8/b80bf9bab38d6cb2a8d04fa7d409f402b3ea6a2313394e0f846f8dc464b1a218.png"
+                },
+                {
+                  "iconHash": "4f4c70536a85455ac082b4d9b89643c670c0a083c52f8c68072b20332992ab19",
+                  "id": 8345,
+                  "name": "Biscuit Delivery",
+                  "iconPath": "cache/game/4f/4f4c70536a85455ac082b4d9b89643c670c0a083c52f8c68072b20332992ab19.png"
+                }
+              ],
+              "health": {
+                "current": 2728.7812,
+                "max": 2731.1802,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 1777.9359,
+                "max": 2221.3
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 14,
+              "experience": {
+                "previousLevel": 11440,
+                "current": 12635.686,
+                "nextLevel": 13020
+              },
+              "respawnAt": 0
+            },
+            {
+              "playerName": "Player10",
+              "playerHashtag": "TEST",
+              "displayName": "Player10",
+              "championAssets": {
+                "id": 161,
+                "alias": "Velkoz",
+                "name": "Vel'Koz",
+                "splashCenteredImg": "",
+                "splashImg": "cache/game/9d/9df27202fa3618f1e3a69b0613a696558c73792e85c7fb135bda6278684c6bf0.jpg",
+                "loadingImg": "cache/game/18/18780b71afa9fafef6776f9bd91bb4eb649e8998e24730cf35323a0749561231.jpg",
+                "squareImg": "cache/game/26/263e174bec40da4a00656390621f4bb7e81677c39527ed98ad63ed12c52308ee.png",
+                "tileImg": "cache/game/26/263e174bec40da4a00656390621f4bb7e81677c39527ed98ad63ed12c52308ee.png"
+              },
+              "abilities": [
+                {
+                  "identifier": "VelkozQ",
+                  "displayName": "VelkozQ",
+                  "slot": "Q",
+                  "totalCooldown": 4.293162,
+                  "readyAt": 1701.0277,
+                  "level": 5,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "VelkozQ",
+                    "iconAsset": "cache/game/5a/5af562044aa9bcd55256865c00b48d19853d7a1cf9f09c837eab51e904fc52a7.png",
+                    "iconName": "5af562044aa9bcd55256865c00b48d19853d7a1cf9f09c837eab51e904fc52a7.png",
+                    "nativeBinHash": 214116193
+                  }
+                },
+                {
+                  "identifier": "VelkozW",
+                  "displayName": "VelkozW",
+                  "slot": "W",
+                  "totalCooldown": 1.5,
+                  "readyAt": 1699.5089,
+                  "level": 4,
+                  "charges": 2,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "VelkozW",
+                    "iconAsset": "cache/game/33/334ad5770bb8f67cae10b3f89492223bf8dbfab6f377a5cb428b4b87ab7be596.png",
+                    "iconName": "334ad5770bb8f67cae10b3f89492223bf8dbfab6f377a5cb428b4b87ab7be596.png",
+                    "nativeBinHash": 214116199
+                  }
+                },
+                {
+                  "identifier": "VelkozE",
+                  "displayName": "VelkozE",
+                  "slot": "E",
+                  "totalCooldown": 8.275862,
+                  "readyAt": 1706.1995,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "VelkozE",
+                    "iconAsset": "cache/game/89/89e9d4c9eee4811e0f49cc6c9ae1e7e097a128521d6f362bededff754d06e52d.png",
+                    "iconName": "89e9d4c9eee4811e0f49cc6c9ae1e7e097a128521d6f362bededff754d06e52d.png",
+                    "nativeBinHash": 214116213
+                  }
+                },
+                {
+                  "identifier": "VelkozR",
+                  "displayName": "VelkozR",
+                  "slot": "R",
+                  "totalCooldown": 51.136364,
+                  "readyAt": 1752.2229,
+                  "level": 2,
+                  "charges": 0,
+                  "isToggled": false,
+                  "assets": {
+                    "spellName": "VelkozR",
+                    "iconAsset": "cache/game/b7/b73bd245fc339cfc42c4a0eac87ad5a959e37b20d2776c6c02ca513bff2b417d.png",
+                    "iconName": "b73bd245fc339cfc42c4a0eac87ad5a959e37b20d2776c6c02ca513bff2b417d.png",
+                    "nativeBinHash": 214116194
+                  }
+                },
+                {
+                  "identifier": "SummonerFlash",
+                  "displayName": "SummonerFlash",
+                  "slot": "D",
+                  "totalCooldown": 300,
+                  "readyAt": 1751.7385,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                },
+                {
+                  "identifier": "SummonerHeal",
+                  "displayName": "SummonerHeal",
+                  "slot": "F",
+                  "totalCooldown": 240,
+                  "readyAt": 1940.419,
+                  "level": 1,
+                  "charges": 0,
+                  "isToggled": false
+                }
+              ],
+              "perks": [
+                {
+                  "iconHash": "24443adb6051ff8c548a7fd530bdedf1e7e64d6e8f2f7f0d1356f1b3d3235097",
+                  "id": 8229,
+                  "name": "Arcane Comet",
+                  "iconPath": "cache/game/24/24443adb6051ff8c548a7fd530bdedf1e7e64d6e8f2f7f0d1356f1b3d3235097.png"
+                },
+                {
+                  "iconHash": "de2144f32ec12ef688405eabffb7d9b59ac6b0b8e14e46bb57cdd1d6b6af638d",
+                  "id": 8226,
+                  "name": "Manaflow Band",
+                  "iconPath": "cache/game/de/de2144f32ec12ef688405eabffb7d9b59ac6b0b8e14e46bb57cdd1d6b6af638d.png"
+                },
+                {
+                  "iconHash": "ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293",
+                  "id": 8210,
+                  "name": "Transcendence",
+                  "iconPath": "cache/game/ff/ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293.png"
+                },
+                {
+                  "iconHash": "dde12ae30ce293999142d8ee205f3611d2726741f7b05563257e0030eea37dc4",
+                  "id": 8237,
+                  "name": "Scorch",
+                  "iconPath": "cache/game/dd/dde12ae30ce293999142d8ee205f3611d2726741f7b05563257e0030eea37dc4.png"
+                },
+                {
+                  "iconHash": "f39d286e4256d3c13259600a044f1ee242b4febb05675e786a5145fa14c38974",
+                  "id": 8126,
+                  "name": "Cheap Shot",
+                  "iconPath": "cache/game/f3/f39d286e4256d3c13259600a044f1ee242b4febb05675e786a5145fa14c38974.png"
+                },
+                {
+                  "iconHash": "208f95819b2aa65d1f2a8aa38498b13d495464f1ed622e7ce39c3709d7ac63be",
+                  "id": 8106,
+                  "name": "Ultimate Hunter",
+                  "iconPath": "cache/game/20/208f95819b2aa65d1f2a8aa38498b13d495464f1ed622e7ce39c3709d7ac63be.png"
+                }
+              ],
+              "health": {
+                "current": 0,
+                "max": 2214.19,
+                "shield": 0,
+                "physicalShield": 0,
+                "magicalShield": 0
+              },
+              "resource": {
+                "type": "mana",
+                "current": 1402.1233,
+                "max": 1525.745
+              },
+              "hasBaron": false,
+              "hasElder": false,
+              "level": 12,
+              "experience": {
+                "previousLevel": 8580,
+                "current": 9274.472,
+                "nextLevel": 9960
+              },
+              "respawnAt": 1743.2797
+            }
+          ]
+        }
+      },
+      "scoreboardBottom": {
+        "gameTime": 1730.4698,
+        "teams": [
+          {
+            "id": "1",
+            "name": "Blue",
+            "tag": "BLUE",
+            "players": [
+              {
+                "champion": {
+                  "id": 23,
+                  "alias": "Tryndamere",
+                  "name": "Tryndamere",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/f9/f9a1558368ff875e23359bda641ffa4556ebea7ad82c3065aa60391ba1a7a71a.jpg",
+                  "loadingImg": "cache/game/46/46b6e4f4dc66c027bb86f9ea507a33dc60588fc54a0bed3af70f000e21289340.jpg",
+                  "squareImg": "cache/game/e7/e715ed3a7eb5f3a0dcfb6da2a9c8ae05d9c197ef514f959d5a94bff38d4dff48.png",
+                  "tileImg": "cache/game/e7/e715ed3a7eb5f3a0dcfb6da2a9c8ae05d9c197ef514f959d5a94bff38d4dff48.png"
+                },
+                "name": "Player1#TEST",
+                "displayName": "Player1",
+                "kills": 4,
+                "deaths": 7,
+                "assists": 9,
+                "level": 17,
+                "gold": 965.4233,
+                "totalGold": 11340.095,
+                "creepScore": 194,
+                "visionScore": 24.362276,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 3074,
+                    "slot": 0,
+                    "displayName": "Ravenous Hydra",
+                    "assetUrl": "cache/game/f0/f0ef39de611e6183590bdc39821f084906883924f769d44e54e850f9ecf969e7.png",
+                    "assetHash": 9229676132526645000,
+                    "cost": 3300,
+                    "count": 1,
+                    "combineCost": 150,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3006,
+                    "slot": 1,
+                    "displayName": "Berserker's Greaves",
+                    "assetUrl": "cache/game/81/81089b0f6e9514f812189ee9b664e44045933c812ef3a62c0732cc2655397264.png",
+                    "assetHash": 4722961912750076000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 300,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3046,
+                    "slot": 2,
+                    "displayName": "Phantom Dancer",
+                    "assetUrl": "cache/game/57/57855bf33e4dcda6412d8976aa3c033d0561212356159c29d5e5bb71f157bdd4.png",
+                    "assetHash": 10142821627791006000,
+                    "cost": 2650,
+                    "count": 1,
+                    "combineCost": 950,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3033,
+                    "slot": 3,
+                    "displayName": "Mortal Reminder",
+                    "assetUrl": "cache/game/c7/c7fd35cb42b1c2b4b242730ec662b75594e807a93255e8399f1f4b447d3a3a1c.png",
+                    "assetHash": 10618878325384516000,
+                    "cost": 3000,
+                    "count": 1,
+                    "combineCost": 150,
+                    "stats": [
+                      0,
+                      329.68738,
+                      37.624756,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1735.5293,
+                    "maxCooldown": 10,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3340,
+                    "slot": 6,
+                    "displayName": "Stealth Ward",
+                    "assetUrl": "cache/game/a7/a7153d00ff55d5165ac8c6d113681582d0c2902330c44cb12141472415c1c722.png",
+                    "assetHash": 18370826185826360000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      3,
+                      114.882355,
+                      62.06213,
+                      2,
+                      3,
+                      23.612274,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1747.3052,
+                    "maxCooldown": 64.44151,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1220,
+                    "slot": 8,
+                    "displayName": "Unleashed Teleport (Top Lane Quest Reward)",
+                    "assetUrl": "cache/game/46/467e2d04b282442d90d1f57d76ab585263fdd0f57558cea528f5564804a50de7.png",
+                    "assetHash": 9760992264174170000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      8,
+                      15,
+                      390,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 390,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 28,
+                  "alias": "Evelynn",
+                  "name": "Evelynn",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/bb/bbcfea1c083aaa97870f25b9288bcc090ad11fc2b60a091e5a8d9817100f230e.jpg",
+                  "loadingImg": "cache/game/90/907b5db163a7244e3e74d35c0db084cb8eca94da1fa398a400c3332f864416fb.jpg",
+                  "squareImg": "cache/game/7b/7b09f45c7350fe57217f6833fb97427ea6cc8312b902f7fb8bbbf2a6d5c2f506.png",
+                  "tileImg": "cache/game/7b/7b09f45c7350fe57217f6833fb97427ea6cc8312b902f7fb8bbbf2a6d5c2f506.png"
+                },
+                "name": "Player2#TEST",
+                "displayName": "Player2",
+                "kills": 14,
+                "deaths": 4,
+                "assists": 6,
+                "level": 16,
+                "gold": 974.4128,
+                "totalGold": 13848.7705,
+                "creepScore": 183,
+                "visionScore": 33.066536,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 4645,
+                    "slot": 0,
+                    "displayName": "Shadowflame",
+                    "assetUrl": "cache/game/f0/f03fb411e12c597bfb88a747a00e9f47ae39019eee398833ee933c51f47fb597.png",
+                    "assetHash": 8444551156134283000,
+                    "cost": 3200,
+                    "count": 1,
+                    "combineCost": 900,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      238.69196,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3100,
+                    "slot": 1,
+                    "displayName": "Lich Bane",
+                    "assetUrl": "cache/game/74/740f8fa8fb9c8dafad517f13e5a70816335f461e06ba2c140d0811b433ee95ec.png",
+                    "assetHash": 15971130938454680000,
+                    "cost": 2900,
+                    "count": 1,
+                    "combineCost": 250,
+                    "stats": [
+                      2931.1912,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 1.5,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3041,
+                    "slot": 2,
+                    "displayName": "Mejai's Soulstealer",
+                    "assetUrl": "cache/game/78/7882be7f6e58f8cfc718eb54ac13a334718c5d2fb69a2d86e50dfc18245a1971.png",
+                    "assetHash": 15612778400740039000,
+                    "cost": 1500,
+                    "count": 1,
+                    "combineCost": 1150,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 17,
+                    "charges": 17
+                  },
+                  {
+                    "id": 3089,
+                    "slot": 3,
+                    "displayName": "Rabadon's Deathcap",
+                    "assetUrl": "cache/game/ad/ad77331bb9a325db9536f5614f3ca3516e24279406123f2892eb33ee419d369b.png",
+                    "assetHash": 8781892768160648000,
+                    "cost": 3500,
+                    "count": 1,
+                    "combineCost": 1100,
+                    "stats": [
+                      154.14706,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3020,
+                    "slot": 5,
+                    "displayName": "Sorcerer's Shoes",
+                    "assetUrl": "cache/game/02/0204f61a81aa9c3ef318dd27ed272e8c83e12009ce37a23d7c6193f9d991261b.png",
+                    "assetHash": 16077143472458195000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 800,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3364,
+                    "slot": 6,
+                    "displayName": "Oracle Lens",
+                    "assetUrl": "cache/game/e4/e4361d1e905557df0b4eebc224665f3fab43ac6106f4ec3536bd785d593b26ec.png",
+                    "assetHash": 8354473328191426000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      6,
+                      140.62154,
+                      0,
+                      52.997738,
+                      2,
+                      0,
+                      0,
+                      750,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1751.4181,
+                    "maxCooldown": 54.01584,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1209,
+                    "slot": 8,
+                    "displayName": "Jungle Quest Reward",
+                    "assetUrl": "cache/game/41/410ca7b6fc75d1467780aaf612f7b35e3c463d6ca0bd37e9fbf40acf22db9848.png",
+                    "assetHash": 1680207860062891500,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 777,
+                  "alias": "Yone",
+                  "name": "Yone",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/42/4228de8d31b3930e27e80b48798ce55c98b8611e5154331bb4d7d18851ae56bb.jpg",
+                  "loadingImg": "cache/game/9b/9badc1accf28e330bf33de5af960d9a63cfe6741bb27bb4bd5767936f1682b69.jpg",
+                  "squareImg": "cache/game/cc/cc02f91c39f7336562fb8fa5792eeaeeb1540517a54e7713f7c70732add51c6d.png",
+                  "tileImg": "cache/game/cc/cc02f91c39f7336562fb8fa5792eeaeeb1540517a54e7713f7c70732add51c6d.png"
+                },
+                "name": "Player3#TEST",
+                "displayName": "Player3",
+                "kills": 8,
+                "deaths": 2,
+                "assists": 5,
+                "level": 17,
+                "gold": 836.8812,
+                "totalGold": 12116.435,
+                "creepScore": 244,
+                "visionScore": 13.679636,
+                "shutdown": 323.64975,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 1086,
+                    "slot": 0,
+                    "displayName": "Doran's Bow",
+                    "assetUrl": "cache/game/f5/f5d7b162b3c5b81da3b0edec560b1f84583ad894b81ebb836aa3b8c9670d8671.png",
+                    "assetHash": 18057862795777219000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3172,
+                    "slot": 1,
+                    "displayName": "Gunmetal Greaves",
+                    "assetUrl": "cache/game/b4/b4d8ed0b2c4d46a12dcb6d7fa65b9dd046aa17dc318ba82eab227d373e949ef8.png",
+                    "assetHash": 13907774264517376000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3153,
+                    "slot": 2,
+                    "displayName": "Blade of The Ruined King",
+                    "assetUrl": "cache/game/62/626dbfdca488a6e42602dd6e8a28e9b65b26992a6cdc805f0d6c1ab0de3b7627.png",
+                    "assetHash": 13882411660785904000,
+                    "cost": 3200,
+                    "count": 1,
+                    "combineCost": 725,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      3707.2502,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 16,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 6673,
+                    "slot": 3,
+                    "displayName": "Immortal Shieldbow",
+                    "assetUrl": "cache/game/d3/d35f6fe229db6ed47fcb29bb5d84ade96fac8695a5b2e81340a55eae7440ccb6.png",
+                    "assetHash": 5772854969507405000,
+                    "cost": 3000,
+                    "count": 1,
+                    "combineCost": 825,
+                    "stats": [
+                      0,
+                      0,
+                      459.68848,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 90,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3031,
+                    "slot": 4,
+                    "displayName": "Infinity Edge",
+                    "assetUrl": "cache/game/39/39382e1bef39a48d14e6d37e52e9d02068df9153ca60c2bcca033dd276fae5df.png",
+                    "assetHash": 5554756690829681000,
+                    "cost": 3500,
+                    "count": 1,
+                    "combineCost": 725,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3340,
+                    "slot": 6,
+                    "displayName": "Stealth Ward",
+                    "assetUrl": "cache/game/a7/a7153d00ff55d5165ac8c6d113681582d0c2902330c44cb12141472415c1c722.png",
+                    "assetHash": 18370826185826360000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      2,
+                      3,
+                      114.882355,
+                      110.47059,
+                      2,
+                      3,
+                      13.679637,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1830.6505,
+                    "maxCooldown": 111.882355,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1206,
+                    "slot": 8,
+                    "displayName": "Mid Lane Quest Reward",
+                    "assetUrl": "cache/game/eb/eb553a3b9e7b00d97f24c911df7dbf36251456ee0481bfa66ac01fd318eada79.png",
+                    "assetHash": 9210000941742503000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      14.591999,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 804,
+                  "alias": "Yunara",
+                  "name": "Yunara",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/f5/f52bfc15c3052a0761a4c2b516a07b3ca7c7a9e453ba1322451f8b7917fd2915.jpg",
+                  "loadingImg": "cache/game/89/89a0e3cfa65f8d299ff4d68a8175661c65b36976c2abeb265b287bf08692614b.jpg",
+                  "squareImg": "cache/game/15/1502b9641f838af84749a8b10db447942fa8f1661c1fc9c3d43330489427a9d5.png",
+                  "tileImg": "cache/game/15/1502b9641f838af84749a8b10db447942fa8f1661c1fc9c3d43330489427a9d5.png"
+                },
+                "name": "Player4#TEST",
+                "displayName": "Player4",
+                "kills": 5,
+                "deaths": 4,
+                "assists": 5,
+                "level": 15,
+                "gold": 1900.6155,
+                "totalGold": 13050.127,
+                "creepScore": 259,
+                "visionScore": 27.008932,
+                "shutdown": 129.25644,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 3031,
+                    "slot": 0,
+                    "displayName": "Infinity Edge",
+                    "assetUrl": "cache/game/39/39382e1bef39a48d14e6d37e52e9d02068df9153ca60c2bcca033dd276fae5df.png",
+                    "assetHash": 5554756690829681000,
+                    "cost": 3500,
+                    "count": 1,
+                    "combineCost": 725,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3032,
+                    "slot": 1,
+                    "displayName": "Yun Tal Wildarrows",
+                    "assetUrl": "cache/game/8e/8e0db72081d1247978130897828c7b016ada70131b569af3701063619c237ff2.png",
+                    "assetHash": 16458082708464800000,
+                    "cost": 3000,
+                    "count": 1,
+                    "combineCost": 750,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1744.1093,
+                    "maxCooldown": 45,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2512,
+                    "slot": 2,
+                    "displayName": "Fiendhunter Bolts",
+                    "assetUrl": "cache/game/fa/fa073bdf352e9a74fc4449c6fa5e217e3940806e012a427a890e1c495177424b.png",
+                    "assetHash": 16873539808065380000,
+                    "cost": 2650,
+                    "count": 1,
+                    "combineCost": 850,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1086,
+                    "slot": 4,
+                    "displayName": "Doran's Bow",
+                    "assetUrl": "cache/game/f5/f5d7b162b3c5b81da3b0edec560b1f84583ad894b81ebb836aa3b8c9670d8671.png",
+                    "assetHash": 18057862795777219000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3363,
+                    "slot": 6,
+                    "displayName": "Farsight Alteration",
+                    "assetUrl": "cache/game/b6/b6a5c5c4734269116b9325dff2aab9ef9b711f85d815883b69494471911e35e3.png",
+                    "assetHash": 15707610657529758000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      159.5294,
+                      115.88824,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1738.8069,
+                    "maxCooldown": 119.96471,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3008,
+                    "slot": 8,
+                    "displayName": "Gluttonous Greaves",
+                    "assetUrl": "cache/game/95/9520289a5d32503267c53ffccd85f4f1c1ef682986d755706d58cafd817ef8f5.png",
+                    "assetHash": 3217413646686534000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 800,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 6,
+                    "charges": 6
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 117,
+                  "alias": "Lulu",
+                  "name": "Lulu",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/0f/0fa34d37da9d6a97a2f9c095716dfa1b4c8b98ecdb9369c3bebe1e1847000a1d.jpg",
+                  "loadingImg": "cache/game/46/462c3f7af9a114f232164ad32a14b172fe4f37e96a96d2c0c16928c4447e8b96.jpg",
+                  "squareImg": "cache/game/ca/ca22c4a042d66085ef7794c8b351b57880739be454aa4128fbdd7506c02d1a50.png",
+                  "tileImg": "cache/game/ca/ca22c4a042d66085ef7794c8b351b57880739be454aa4128fbdd7506c02d1a50.png"
+                },
+                "name": "Player5#TEST",
+                "displayName": "Player5",
+                "kills": 2,
+                "deaths": 6,
+                "assists": 18,
+                "level": 13,
+                "gold": 1157.8866,
+                "totalGold": 8763.182,
+                "creepScore": 23,
+                "visionScore": 71.89996,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 3869,
+                    "slot": 0,
+                    "displayName": "Celestial Opposition",
+                    "assetUrl": "cache/game/d2/d2453a8c4b88a7cc0cf7af1afcf55779c8980a367d9eddc4ad04296665db041d.png",
+                    "assetHash": 12058365126213210000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      2,
+                      0,
+                      1449,
+                      0,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0.5,
+                    "stacks": 2,
+                    "charges": 2
+                  },
+                  {
+                    "id": 3107,
+                    "slot": 1,
+                    "displayName": "Redemption",
+                    "assetUrl": "cache/game/fb/fbc31dabb6edcb7f7a56ad06e6dbe807a3acd109e642dbd2a7bffe482567d4e7.png",
+                    "assetHash": 10757343931884038000,
+                    "cost": 2300,
+                    "count": 1,
+                    "combineCost": 850,
+                    "stats": [
+                      398.1029,
+                      226.98999,
+                      0,
+                      15.000001,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1791.0507,
+                    "maxCooldown": 90,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3190,
+                    "slot": 2,
+                    "displayName": "Locket of the Iron Solari",
+                    "assetUrl": "cache/game/c4/c4db34bc5eac5723f688b2830c45fe0a1c23249bb865a6782634639ae3fd9401.png",
+                    "assetHash": 13135170586851357000,
+                    "cost": 2200,
+                    "count": 1,
+                    "combineCost": 700,
+                    "stats": [
+                      0,
+                      615.0641,
+                      2236.442,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 90,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3067,
+                    "slot": 3,
+                    "displayName": "Kindlegem",
+                    "assetUrl": "cache/game/a0/a0f2d23087b2777dbfd91ca48193457aac4b05bc29de6a311479ef4cb223bfa7.png",
+                    "assetHash": 17647254357348198000,
+                    "cost": 800,
+                    "count": 1,
+                    "combineCost": 150,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1029,
+                    "slot": 4,
+                    "displayName": "Cloth Armor",
+                    "assetUrl": "cache/game/3b/3b89234b2be140f17b06a92297abdc54ce23e6034b6b80335d612fac3d20720d.png",
+                    "assetHash": 10730602122506473000,
+                    "cost": 300,
+                    "count": 1,
+                    "combineCost": 300,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3047,
+                    "slot": 5,
+                    "displayName": "Plated Steelcaps",
+                    "assetUrl": "cache/game/22/22bc8d6451e5a100d06dd80b1c97600e991db20a2f9fd1eb8da151afc23881a1.png",
+                    "assetHash": 16775817853940167000,
+                    "cost": 1200,
+                    "count": 1,
+                    "combineCost": 600,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3364,
+                    "slot": 6,
+                    "displayName": "Oracle Lens",
+                    "assetUrl": "cache/game/e4/e4361d1e905557df0b4eebc224665f3fab43ac6106f4ec3536bd785d593b26ec.png",
+                    "assetHash": 8354473328191426000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      3,
+                      136,
+                      0,
+                      110.2353,
+                      2,
+                      0,
+                      0,
+                      720,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1818.4747,
+                    "maxCooldown": 112,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2055,
+                    "slot": 8,
+                    "displayName": "Control Ward",
+                    "assetUrl": "cache/game/2a/2a6b005ac7fef2f8715b10e648c1a8b8dfaeac6e79e12e020fd2cca818e9348a.png",
+                    "assetHash": 4006560074341780500,
+                    "cost": 75,
+                    "count": 2,
+                    "combineCost": 75,
+                    "stats": [
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Red",
+            "tag": "RED",
+            "players": [
+              {
+                "champion": {
+                  "id": 164,
+                  "alias": "Camille",
+                  "name": "Camille",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/f6/f6e1f6bb9698066bcafa532632f0a1a77cbf86ee6c1dc0bb9fa027514cda424c.jpg",
+                  "loadingImg": "cache/game/ec/ec9f2926fa2c18edcfe303c7eac625f8467134d19ede7868c56adaa6808b0bce.jpg",
+                  "squareImg": "cache/game/54/54bfa2dc66fc3885279d4546a4d9651f3a16bd4e4474ceaf2e319bf7f673138a.png",
+                  "tileImg": "cache/game/54/54bfa2dc66fc3885279d4546a4d9651f3a16bd4e4474ceaf2e319bf7f673138a.png"
+                },
+                "name": "Player6#TEST",
+                "displayName": "Player6",
+                "kills": 6,
+                "deaths": 6,
+                "assists": 3,
+                "level": 17,
+                "gold": 668.80054,
+                "totalGold": 11966.304,
+                "creepScore": 221,
+                "visionScore": 23.232594,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 1054,
+                    "slot": 0,
+                    "displayName": "Doran's Shield",
+                    "assetUrl": "cache/game/95/9577bd9146db0dd09885144767e381ab9f40474014d07537e4cad75bde910198.png",
+                    "assetHash": 18037604266356277000,
+                    "cost": 450,
+                    "count": 1,
+                    "combineCost": 450,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3074,
+                    "slot": 1,
+                    "displayName": "Ravenous Hydra",
+                    "assetUrl": "cache/game/f0/f0ef39de611e6183590bdc39821f084906883924f769d44e54e850f9ecf969e7.png",
+                    "assetHash": 9229676132526645000,
+                    "cost": 3300,
+                    "count": 1,
+                    "combineCost": 150,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3156,
+                    "slot": 2,
+                    "displayName": "Maw of Malmortius",
+                    "assetUrl": "cache/game/54/54eb3c587ce27a2f864c9bc1f2884ab74283171a63f5246e6182518ec924a927.png",
+                    "assetHash": 11090981150105141000,
+                    "cost": 3100,
+                    "count": 1,
+                    "combineCost": 750,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 10,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3078,
+                    "slot": 3,
+                    "displayName": "Trinity Force",
+                    "assetUrl": "cache/game/53/532961a6899aad1d50f5a4b4432d208c9cc6cfff4a18a606cdb60db218f24ff0.png",
+                    "assetHash": 3247501677001117000,
+                    "cost": 3333,
+                    "count": 1,
+                    "combineCost": 133,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      1794.7412,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 1.5,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3047,
+                    "slot": 4,
+                    "displayName": "Plated Steelcaps",
+                    "assetUrl": "cache/game/22/22bc8d6451e5a100d06dd80b1c97600e991db20a2f9fd1eb8da151afc23881a1.png",
+                    "assetHash": 16775817853940167000,
+                    "cost": 1200,
+                    "count": 1,
+                    "combineCost": 600,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3340,
+                    "slot": 6,
+                    "displayName": "Stealth Ward",
+                    "assetUrl": "cache/game/a7/a7153d00ff55d5165ac8c6d113681582d0c2902330c44cb12141472415c1c722.png",
+                    "assetHash": 18370826185826360000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      2,
+                      3,
+                      114.882355,
+                      110.47059,
+                      2,
+                      3,
+                      23.232594,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1821.4857,
+                    "maxCooldown": 114,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1221,
+                    "slot": 8,
+                    "displayName": "Top Lane Quest Reward",
+                    "assetUrl": "cache/game/93/93cc13cc8096710f06a0afbd287b6f331960c7b8334b0a8e7152b6083ec45911.png",
+                    "assetHash": 11580428644265593000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 9,
+                  "alias": "FiddleSticks",
+                  "name": "Fiddlesticks",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/e1/e15be9714a259cfda89a6ac4b80694175d88829c49abcb983f39dd0dd23e1605.jpg",
+                  "loadingImg": "cache/game/e3/e30cc8a334d32f154888bf7582e6890c33e2f64869c0e0ca64d3a91d0580f32e.jpg",
+                  "squareImg": "cache/game/68/681544df2412f89a96052e835abe3327cfdd73801868aad20d07576a8157cc32.png",
+                  "tileImg": "cache/game/68/681544df2412f89a96052e835abe3327cfdd73801868aad20d07576a8157cc32.png"
+                },
+                "name": "Player7#TEST",
+                "displayName": "Player7",
+                "kills": 6,
+                "deaths": 9,
+                "assists": 5,
+                "level": 15,
+                "gold": 125.0143,
+                "totalGold": 11679.612,
+                "creepScore": 166,
+                "visionScore": 25.529541,
+                "shutdown": 0,
+                "respawnAt": 1771.2844,
+                "items": [
+                  {
+                    "id": 4645,
+                    "slot": 0,
+                    "displayName": "Shadowflame",
+                    "assetUrl": "cache/game/f0/f03fb411e12c597bfb88a747a00e9f47ae39019eee398833ee933c51f47fb597.png",
+                    "assetHash": 8444551156134283000,
+                    "cost": 3200,
+                    "count": 1,
+                    "combineCost": 900,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      944.46234,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3157,
+                    "slot": 1,
+                    "displayName": "Zhonya's Hourglass",
+                    "assetUrl": "cache/game/fc/fc0908ad8621e96ad635b5bac67e09f663ec80735efd732b10f07d8c498443aa.png",
+                    "assetHash": 15617870025967718000,
+                    "cost": 3250,
+                    "count": 1,
+                    "combineCost": 450,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3020,
+                    "slot": 2,
+                    "displayName": "Sorcerer's Shoes",
+                    "assetUrl": "cache/game/02/0204f61a81aa9c3ef318dd27ed272e8c83e12009ce37a23d7c6193f9d991261b.png",
+                    "assetHash": 16077143472458195000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 800,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3118,
+                    "slot": 3,
+                    "displayName": "Malignance",
+                    "assetUrl": "cache/game/df/df7498e07b347ac1a3256bbba5ba0d4ee1cd25ae6e405bf41403564250844e90.png",
+                    "assetHash": 15900798544366189000,
+                    "cost": 2700,
+                    "count": 1,
+                    "combineCost": 650,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      1211.4758,
+                      540.6397,
+                      38.61959,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1052,
+                    "slot": 4,
+                    "displayName": "Amplifying Tome",
+                    "assetUrl": "cache/game/5b/5b6d009e518f50c73db3b4a7442d3bff0928fb2ea527babd77140ce817562e8a.png",
+                    "assetHash": 2765193727600811000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1052,
+                    "slot": 5,
+                    "displayName": "Amplifying Tome",
+                    "assetUrl": "cache/game/5b/5b6d009e518f50c73db3b4a7442d3bff0928fb2ea527babd77140ce817562e8a.png",
+                    "assetHash": 2765193727600811000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3330,
+                    "slot": 6,
+                    "displayName": "Scarecrow Effigy",
+                    "assetUrl": "cache/game/5f/5f7fb598213bad2c1054af0e8c038727580af886e01802ac134bb98c718f264c.png",
+                    "assetHash": 6111529705433888000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      270,
+                      40.909092,
+                      2,
+                      20.634062,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1209,
+                    "slot": 8,
+                    "displayName": "Jungle Quest Reward",
+                    "assetUrl": "cache/game/41/410ca7b6fc75d1467780aaf612f7b35e3c463d6ca0bd37e9fbf40acf22db9848.png",
+                    "assetHash": 1680207860062891500,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 91,
+                  "alias": "Talon",
+                  "name": "Talon",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/16/16c72ecec0e106f0247b45ab2ce255909e56cb1769ad88244214acd45c13f3a7.jpg",
+                  "loadingImg": "cache/game/fd/fd28ff1fa3ae0db028b6ecf9af85689ff3064664b49944d72d8779d5eee05857.jpg",
+                  "squareImg": "cache/game/fc/fc05e5ae6e6d4705a9db3a842fdbce11f429bf333b278f8183caef1d669919d9.png",
+                  "tileImg": "cache/game/fc/fc05e5ae6e6d4705a9db3a842fdbce11f429bf333b278f8183caef1d669919d9.png"
+                },
+                "name": "Player8#TEST",
+                "displayName": "Player8",
+                "kills": 4,
+                "deaths": 4,
+                "assists": 3,
+                "level": 15,
+                "gold": 710.36676,
+                "totalGold": 12059.998,
+                "creepScore": 225,
+                "visionScore": 18.003607,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 6698,
+                    "slot": 0,
+                    "displayName": "Profane Hydra",
+                    "assetUrl": "cache/game/a1/a1875209dadbae4f311dcf89a9c1ef35fef4167008cd62d206596259a9255213.png",
+                    "assetHash": 3039084902241249000,
+                    "cost": 2850,
+                    "count": 1,
+                    "combineCost": 313,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3142,
+                    "slot": 1,
+                    "displayName": "Youmuu's Ghostblade",
+                    "assetUrl": "cache/game/73/7367b7078ad4a0096f7068c9c4a6b5e37ba748f8367ef33e6abdde1b74776bbd.png",
+                    "assetHash": 14936910847502189000,
+                    "cost": 2800,
+                    "count": 1,
+                    "combineCost": 675,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 6696,
+                    "slot": 2,
+                    "displayName": "Axiom Arc",
+                    "assetUrl": "cache/game/38/386143abbbb1e6f6b06ee6ef1608d2722e3878319d62c0663f779fcc01387595.png",
+                    "assetHash": 7196470341481690000,
+                    "cost": 2750,
+                    "count": 1,
+                    "combineCost": 363,
+                    "stats": [
+                      0,
+                      10.804598,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1120,
+                    "slot": 3,
+                    "displayName": "Doran's Helm",
+                    "assetUrl": "cache/game/75/75e4dfe4f5ab032233134e5efd5977cf0eab7f29d1864bd022fd6470235d92e2.png",
+                    "assetHash": 6863276063584342000,
+                    "cost": 450,
+                    "count": 1,
+                    "combineCost": 450,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 10,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3171,
+                    "slot": 4,
+                    "displayName": "Crimson Lucidity",
+                    "assetUrl": "cache/game/43/4317f35ad7b8abacbcd72f0ac619b856b36afae9922eac7559ee98dab14c6159.png",
+                    "assetHash": 335645514986020160,
+                    "cost": 900,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3035,
+                    "slot": 5,
+                    "displayName": "Last Whisper",
+                    "assetUrl": "cache/game/af/aff693b4ce1f2c625e6de6f8c358d8172a903da7e439d3a053a510c079326038.png",
+                    "assetHash": 8231056697074238000,
+                    "cost": 1450,
+                    "count": 1,
+                    "combineCost": 750,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3364,
+                    "slot": 6,
+                    "displayName": "Oracle Lens",
+                    "assetUrl": "cache/game/e4/e4361d1e905557df0b4eebc224665f3fab43ac6106f4ec3536bd785d593b26ec.png",
+                    "assetHash": 8354473328191426000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      2,
+                      125.76471,
+                      0,
+                      110.2353,
+                      2,
+                      0,
+                      0,
+                      720,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 113.411766,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1206,
+                    "slot": 8,
+                    "displayName": "Mid Lane Quest Reward",
+                    "assetUrl": "cache/game/eb/eb553a3b9e7b00d97f24c911df7dbf36251456ee0481bfa66ac01fd318eada79.png",
+                    "assetHash": 9210000941742503000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      17.199999,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 81,
+                  "alias": "Ezreal",
+                  "name": "Ezreal",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/44/447e6acac61e08312324c4c07c59cb9352bfe9637af60807697d62ee6fe9d33c.jpg",
+                  "loadingImg": "cache/game/73/73655310f04047882dd9e145af065ef3994d14525c05d5d4cf2ff45f3c0ea77c.jpg",
+                  "squareImg": "cache/game/67/676467c4362b8745a27db93a44619179820add83be95583d7b2adcfcb4eb7e35.png",
+                  "tileImg": "cache/game/67/676467c4362b8745a27db93a44619179820add83be95583d7b2adcfcb4eb7e35.png"
+                },
+                "name": "Player9#TEST",
+                "displayName": "Player9",
+                "kills": 3,
+                "deaths": 6,
+                "assists": 7,
+                "level": 14,
+                "gold": 795.3404,
+                "totalGold": 11048.018,
+                "creepScore": 202,
+                "visionScore": 13.100799,
+                "shutdown": 0,
+                "respawnAt": 0,
+                "items": [
+                  {
+                    "id": 3078,
+                    "slot": 0,
+                    "displayName": "Trinity Force",
+                    "assetUrl": "cache/game/53/532961a6899aad1d50f5a4b4432d208c9cc6cfff4a18a606cdb60db218f24ff0.png",
+                    "assetHash": 3247501677001117000,
+                    "cost": 3333,
+                    "count": 1,
+                    "combineCost": 133,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      1355.7448,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 1.5,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1037,
+                    "slot": 1,
+                    "displayName": "Pickaxe",
+                    "assetUrl": "cache/game/42/427e176835357420964f6207baf2d07f9273e1f64d33a1d9854655e77ee8d230.png",
+                    "assetHash": 1979338100130444800,
+                    "cost": 875,
+                    "count": 1,
+                    "combineCost": 875,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3042,
+                    "slot": 2,
+                    "displayName": "Muramana",
+                    "assetUrl": "cache/game/7f/7f5c54182eb7be616dca40ff9ef2c5ea8c9a97bf3b63b2bd28e2e149b9860991.png",
+                    "assetHash": 17642545582701940000,
+                    "cost": 2900,
+                    "count": 1,
+                    "combineCost": 2900,
+                    "stats": [
+                      683.7193,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3123,
+                    "slot": 3,
+                    "displayName": "Executioner's Calling",
+                    "assetUrl": "cache/game/23/23d5eaab8c6f8919b166bd2f194154f6b31c7694305dd54259ea6152f3f9dd4f.png",
+                    "assetHash": 6470923518382062000,
+                    "cost": 800,
+                    "count": 1,
+                    "combineCost": 450,
+                    "stats": [
+                      0,
+                      30.5373,
+                      26.599297,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1086,
+                    "slot": 4,
+                    "displayName": "Doran's Bow",
+                    "assetUrl": "cache/game/f5/f5d7b162b3c5b81da3b0edec560b1f84583ad894b81ebb836aa3b8c9670d8671.png",
+                    "assetHash": 18057862795777219000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2021,
+                    "slot": 5,
+                    "displayName": "Tunneler",
+                    "assetUrl": "cache/game/10/10a22de46eabda4f3bbadab153828d271405076b20af418fc775d205324d826b.png",
+                    "assetHash": 9663414066416910000,
+                    "cost": 1150,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3363,
+                    "slot": 6,
+                    "displayName": "Farsight Alteration",
+                    "assetUrl": "cache/game/b6/b6a5c5c4734269116b9325dff2aab9ef9b711f85d815883b69494471911e35e3.png",
+                    "assetHash": 15707610657529758000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      159.5294,
+                      115.88824,
+                      2,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 127.53529,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3158,
+                    "slot": 8,
+                    "displayName": "Ionian Boots of Lucidity",
+                    "assetUrl": "cache/game/74/744196dc3e1f9d21441dbc1cda3f6b7f521f22be367e25c85b09685626437951.png",
+                    "assetHash": 13086786320688780000,
+                    "cost": 900,
+                    "count": 1,
+                    "combineCost": 350,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              },
+              {
+                "champion": {
+                  "id": 161,
+                  "alias": "Velkoz",
+                  "name": "Vel'Koz",
+                  "splashCenteredImg": "",
+                  "splashImg": "cache/game/9d/9df27202fa3618f1e3a69b0613a696558c73792e85c7fb135bda6278684c6bf0.jpg",
+                  "loadingImg": "cache/game/18/18780b71afa9fafef6776f9bd91bb4eb649e8998e24730cf35323a0749561231.jpg",
+                  "squareImg": "cache/game/26/263e174bec40da4a00656390621f4bb7e81677c39527ed98ad63ed12c52308ee.png",
+                  "tileImg": "cache/game/26/263e174bec40da4a00656390621f4bb7e81677c39527ed98ad63ed12c52308ee.png"
+                },
+                "name": "Player10#TEST",
+                "displayName": "Player10",
+                "kills": 4,
+                "deaths": 8,
+                "assists": 6,
+                "level": 12,
+                "gold": 323.16693,
+                "totalGold": 8943.487,
+                "creepScore": 46,
+                "visionScore": 79.94897,
+                "shutdown": 0,
+                "respawnAt": 1743.2797,
+                "items": [
+                  {
+                    "id": 6655,
+                    "slot": 0,
+                    "displayName": "Luden's Echo",
+                    "assetUrl": "cache/game/4d/4db05b7a2a461db8c6b4cff7053653f755ed2d0442e2133d1c4131a77d832a7b.png",
+                    "assetHash": 18207400164180961000,
+                    "cost": 2750,
+                    "count": 1,
+                    "combineCost": 450,
+                    "stats": [
+                      0,
+                      1840.1382,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 12,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3020,
+                    "slot": 1,
+                    "displayName": "Sorcerer's Shoes",
+                    "assetUrl": "cache/game/02/0204f61a81aa9c3ef318dd27ed272e8c83e12009ce37a23d7c6193f9d991261b.png",
+                    "assetHash": 16077143472458195000,
+                    "cost": 1100,
+                    "count": 1,
+                    "combineCost": 800,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 6653,
+                    "slot": 2,
+                    "displayName": "Liandry's Torment",
+                    "assetUrl": "cache/game/ee/ee67ae7a25f9e1d31d6d2c9e2f4360e061f52ac001bfe4cddc8a353b01d9de8e.png",
+                    "assetHash": 4838115905162706000,
+                    "cost": 3000,
+                    "count": 1,
+                    "combineCost": 800,
+                    "stats": [
+                      0,
+                      78.512955,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3871,
+                    "slot": 3,
+                    "displayName": "Zaz'Zak's Realmspike",
+                    "assetUrl": "cache/game/05/05eb4015b24ba952ac2bb1972bb2b2d4d555f8cb02718251dee50fb1c7ce940a.png",
+                    "assetHash": 1938180264975059500,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      906.0504,
+                      0,
+                      3,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0.5,
+                    "stacks": 3,
+                    "charges": 3
+                  },
+                  {
+                    "id": 1052,
+                    "slot": 4,
+                    "displayName": "Amplifying Tome",
+                    "assetUrl": "cache/game/5b/5b6d009e518f50c73db3b4a7442d3bff0928fb2ea527babd77140ce817562e8a.png",
+                    "assetHash": 2765193727600811000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 1052,
+                    "slot": 5,
+                    "displayName": "Amplifying Tome",
+                    "assetUrl": "cache/game/5b/5b6d009e518f50c73db3b4a7442d3bff0928fb2ea527babd77140ce817562e8a.png",
+                    "assetHash": 2765193727600811000,
+                    "cost": 400,
+                    "count": 1,
+                    "combineCost": 400,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 3364,
+                    "slot": 6,
+                    "displayName": "Oracle Lens",
+                    "assetUrl": "cache/game/e4/e4361d1e905557df0b4eebc224665f3fab43ac6106f4ec3536bd785d593b26ec.png",
+                    "assetHash": 8354473328191426000,
+                    "cost": 0,
+                    "count": 1,
+                    "combineCost": 0,
+                    "stats": [
+                      5,
+                      132.47058,
+                      0,
+                      110.2353,
+                      2,
+                      79.94896,
+                      0,
+                      690,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "readyAt": 1746.7908,
+                    "maxCooldown": 112.70588,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2001,
+                    "slot": 7,
+                    "displayName": "Recall",
+                    "assetUrl": "cache/game/4e/4e4b5f63e26ba0943fef82b2b0f5809cfd13cda36e07833438de8d29f02ac0a6.png",
+                    "assetHash": 553171444798246200,
+                    "cost": 60,
+                    "count": 1,
+                    "combineCost": 60,
+                    "stats": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  },
+                  {
+                    "id": 2055,
+                    "slot": 8,
+                    "displayName": "Control Ward",
+                    "assetUrl": "cache/game/2a/2a6b005ac7fef2f8715b10e648c1a8b8dfaeac6e79e12e020fd2cca818e9348a.png",
+                    "assetHash": 4006560074341780500,
+                    "cost": 75,
+                    "count": 2,
+                    "combineCost": 75,
+                    "stats": [
+                      0,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "maxCooldown": 0,
+                    "stacks": 0,
+                    "charges": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "baronPitTimer": {
+        "type": "BARON",
+        "timeDestroy": 0,
+        "timeAlive": 1730.4698,
+        "mapSide": "BaronPit"
+      },
+      "dragonPitTimer": {
+        "type": "DRAGON_WATER",
+        "timeDestroy": 0,
+        "timeAlive": 300,
+        "mapSide": "DragonPit"
+      },
+      "inhibitors": [],
+      "showTwitchPrediction": false,
+      "showTwitchPoll": false,
+      "showTwitchChatVote": false
+    }
+  }
+}

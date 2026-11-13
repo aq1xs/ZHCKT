@@ -1,0 +1,9 @@
+.env*
+.vercel
+node_modules
+test
+test-db
+scripts
+README.md
+backups
+coverage

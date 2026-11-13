@@ -1,0 +1,24 @@
+.vitals { position: relative; }
+.vitals .experience { height: 2px; margin-bottom: 2px; background: #44404d; }
+.vitals .experience > i { background: #b9a0f0; }
+.shield-info { position: absolute; right: 1px; top: -10px; font-size: 8px; color: #d5e7f8; text-shadow: 0 1px 2px #000; }
+.champ-wrap.has-baron { box-shadow: 0 0 0 2px #b780ed, 0 0 12px #a56cdf80; }
+.champ-wrap.has-elder { outline: 2px solid #f0e5b3; box-shadow: 0 0 12px #f0e5b380; }
+.champ-wrap.has-baron.has-elder { box-shadow: 0 0 0 4px #b780ed, 0 0 12px #f0e5b380; }
+.champion-stacks { position: absolute; left: 0; top: -9px; padding: 1px 3px; background: #18202deb; color: #ecd3fa; font-size: 10px; font-weight: 700; z-index: 3; }
+.ability.toggled, .ultimate.toggled, .spell.toggled { outline: 2px solid #84f0bb; outline-offset: 1px; }
+.ability-rank { color: #b8c4d2; font-size: 9px; letter-spacing: .5px; }
+.quest-reward.pending::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(#a6d9a9 var(--quest-progress), transparent 0); mask: radial-gradient(transparent 58%, #000 63%); pointer-events: none; }
+.pit.elapsed, .pit.unknown { min-height: 54px; }
+.pit.elapsed .pit-label, .pit.unknown .pit-label { margin: 0; }
+.power-plays { position: absolute; top: 118px; width: 1108px; left: 50%; transform: translateX(-50%) scale(var(--scale)); transform-origin: top center; display: grid; grid-template-columns: 1fr 1fr; gap: 190px; }
+.power-play-side { display: flex; flex-direction: column; gap: 5px; }
+.power-play { background: #111923ee; border: 1px solid var(--side); position: relative; display: flex; align-items: center; gap: 10px; padding: 7px 10px; font-size: 11px; }
+.power-play::after { content: ''; position: absolute; left: 0; bottom: 0; height: 2px; width: var(--remaining); background: var(--side); }
+.power-play > span { display: flex; align-items: center; gap: 6px; flex: 1; }
+.power-play svg { width: 19px; height: 19px; }
+.power-play > b { font-size: 17px; }
+.power-play > strong { color: #e6cf9d; white-space: nowrap; }
+.power-play small { white-space: nowrap; }
+.inhibitor-timers { position: absolute; top: 185px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; }
+.inhibitor-timer { background: #111923ee; border-bottom: 2px solid var(--side); padding: 5px 9px; font-size: 11px; }

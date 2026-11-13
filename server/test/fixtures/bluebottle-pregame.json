@@ -1,0 +1,117 @@
+{
+  "type": "champion-select-state-update",
+  "state": {
+    "isActive": true,
+    "isConnected": true,
+    "isTestingEnvironment": false,
+    "timer": {
+      "phaseName": "END",
+      "phaseDuration": 45,
+      "timeRemaining": 22.449
+    },
+    "blueTeam": {
+      "index": 1,
+      "bans": [],
+      "slots": [
+        {
+          "id": 0,
+          "isActive": false,
+          "player": "anonymous-0",
+          "champion": {
+            "id": 35,
+            "alias": "Shaco"
+          }
+        }
+      ],
+      "timeline": [],
+      "metaData": {
+        "members": [
+          {
+            "puuid": "anonymous-1",
+            "alias": "blueTeamMember0",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-2",
+            "alias": "blueTeamMember1",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-3",
+            "alias": "blueTeamMember2",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-4",
+            "alias": "blueTeamMember3",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-5",
+            "alias": "blueTeamMember4",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-6",
+            "alias": "blueTeamMember5",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-7",
+            "alias": "blueTeamMember6",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-8",
+            "alias": "blueTeamMember7",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-9",
+            "alias": "blueTeamMember8",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-10",
+            "alias": "blueTeamMember9",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-11",
+            "alias": "blueTeamMember10",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-12",
+            "alias": "blueTeamMember11",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-13",
+            "alias": "blueTeamMember12",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-14",
+            "alias": "blueTeamMember13",
+            "tag": "TEST"
+          },
+          {
+            "puuid": "anonymous-0",
+            "alias": "blueTeamMember14",
+            "tag": "TEST"
+          }
+        ]
+      }
+    },
+    "redTeam": {
+      "index": 0,
+      "bans": [],
+      "slots": [],
+      "timeline": [],
+      "metaData": {
+        "members": []
+      }
+    }
+  }
+}

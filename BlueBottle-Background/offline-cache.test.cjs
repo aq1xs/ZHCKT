@@ -1,0 +1,31 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const os=require('node:os');
+const path=require('node:path');
+const {DatabaseSync}=require('node:sqlite');
+const {install,verify,elf}=require('./offline-cache.cjs');
+const pack=JSON.parse(fs.readFileSync(path.join(__dirname,'offline-cache/16.22/manifest.json')));
+test('Offline install is verified, idempotent, repairs corruption and preserves unrelated patches',async t=>{
+  const temp=fs.mkdtempSync(path.join(os.tmpdir(),'zhckt-offline-'));
+  t.after(()=>{ const real=fs.realpathSync(temp),root=fs.realpathSync(os.tmpdir()); if(!real.startsWith(root+path.sep)||!path.basename(real).startsWith('zhckt-offline-'))throw Error('Unsafe cleanup');fs.rmSync(real,{recursive:true,force:true}); });
+  assert.equal((await install(temp)).status,'installed');
+  assert.equal((await install(temp)).status,'verified-existing');
+  const file=path.join(temp,'data/assetstore.sqlite');
+  let db=new DatabaseSync(file);
+  assert.equal(JSON.parse(db.prepare('SELECT JsonContent FROM VersionMetadata WHERE Version=? AND Type=4').get('16.22').JsonContent).length,173);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM VersionAssetRef WHERE LogicalPath='__complete__'").get().n,1);
+  db.prepare('INSERT INTO VersionMetadata(Version,Type,JsonContent,UpdatedAtTicks) VALUES(?,?,?,?)').run('16.21',4,'[{"preserve":true}]',1);
+  db.close();
+  const a=pack.records[0],dest=path.join(temp,'hosted/game',a.hash.slice(0,2),a.hash+a.extension);
+  fs.writeFileSync(dest,'corrupt');
+  assert.equal((await install(temp)).status,'installed');
+  assert.doesNotThrow(()=>verify(pack,path.join(temp,'hosted/game'),true));
+  db=new DatabaseSync(file,{readOnly:true}); assert.equal(db.prepare('SELECT JsonContent FROM VersionMetadata WHERE Version=?').get('16.21').JsonContent,'[{"preserve":true}]');db.close();
+});
+test('Offline manifest rejects broken file identity and references before publishing',()=>{
+  const bad=structuredClone(pack);bad.records[0].hash='0'.repeat(64);assert.throws(()=>verify(bad),/Corrupt/);
+  const refs=structuredClone(pack);refs.refs[0].hash='f'.repeat(64);assert.throws(()=>verify(refs),/references/);
+  const incomplete=structuredClone(pack);incomplete.metadata[4]=[];assert.throws(()=>verify(incomplete),/metadata/);
+  assert.equal(elf('CamilleQ'),138425425);assert.equal(elf('FiddleSticksQ'),elf('fiddlesticksq'));
+});

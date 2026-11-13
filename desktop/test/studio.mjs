@@ -1,0 +1,107 @@
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync } from 'node:fs';
+import { rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, resolve, sep } from 'node:path';
+import { randomUUID } from 'node:crypto';
+import { chromium } from 'playwright-core';
+import { createServer } from 'vite';
+import { createApp } from '../../server/src/app.js';
+import { openDatabase } from '../../server/src/database.js';
+import { passwordHash } from '../../server/src/auth.js';
+import domain from '../../server/rift/lib/domain.js';
+
+const root = resolve(tmpdir()), directory = mkdtempSync(join(root, 'zhckt-studio-ui-')), dbPath = join(directory, 'studio.sqlite');
+const db = openDatabase(dbPath), username = 'uitester', password = 'studio-ui-test-password';
+db.prepare('INSERT INTO users VALUES (?,?,?,?)').run(randomUUID(), username, await passwordHash(password), 'owner'); db.close();
+const seed = domain.initialState();
+let solo = domain.apply(seed, 'tournament', { name: 'ARAM studio', mode: '1v1', bestOf: 3, fearless: true });
+solo = domain.apply(solo, 'player', { name: 'Duel One', riotId: 'DuelOne#TEST' });
+solo = domain.apply(solo, 'player', { name: 'Duel Two', riotId: 'DuelTwo#TEST' });
+solo = domain.apply(solo, 'series', { blue: solo.players[0].id, red: solo.players[1].id, bestOf: 3 });
+const app = await createApp({ dbPath, studioSeed: solo });
+let browser, vite;
+try {
+  const base = await app.listen({ host: '127.0.0.1', port: 0 });
+  process.env.ZHCKT_API_TARGET = base;
+  vite = await createServer({ server: { port: 0, strictPort: false } }); await vite.listen();
+  browser = await chromium.launch({ channel: 'msedge', headless: true });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } }), errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(vite.resolvedUrls.local[0]);
+  await page.locator('[name="username"]').fill(username); await page.locator('[name="password"]').fill(password);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('heading', { name: 'Ready to broadcast.' }).waitFor();
+  await page.waitForFunction(() => document.querySelector('#connection').textContent === 'Waiting for Gamesense');
+  const token = await page.evaluate(() => sessionStorage.getItem('zhckt-token'));
+  async function api(url, method = 'GET', body) {
+    const response = await fetch(base + url, { method, headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' }, body: body === undefined ? undefined : JSON.stringify(body) });
+    const result = await response.json(); assert.ok(response.ok, JSON.stringify(result)); return result;
+  }
+  async function act(action, payload = {}) {
+    const { revision } = await api('/api/studio/state');
+    return api('/api/studio/action', 'POST', { action, payload, revision });
+  }
+  await page.locator('[data-command="page:draft"]').first().click();
+  await page.locator('[name="blue-pick-0"]').fill('Ари'); await page.locator('[name="red-pick-0"]').fill('Jax');
+  await page.getByRole('button', { name: 'Save draft', exact: true }).click();
+  await page.locator('.unsaved').waitFor({ state: 'hidden' });
+  assert.equal(domain.active((await api('/api/studio/state')).state).match.draft.blue.picks[0], 'Ahri');
+  // Another operator must not erase a draft being edited.
+  await page.locator('[name="blue-pick-0"]').fill('Lux');
+  await act('settings', { scale: .95 });
+  await page.waitForTimeout(1100);
+  assert.equal(await page.locator('[name="blue-pick-0"]').inputValue(), 'Lux');
+  await page.getByRole('button', { name: 'Save draft', exact: true }).click();
+  await page.locator('#toast.error').waitFor();
+  assert.equal(await page.locator('[name="blue-pick-0"]').inputValue(), 'Lux');
+  await page.getByRole('button', { name: 'Discard & reload' }).click();
+  assert.equal(await page.locator('[name="blue-pick-0"]').inputValue(), 'Ahri');
+  await page.locator('[data-command="page:teams"]').click();
+  const first = (await api('/api/studio/state')).state.players.find(p => p.name === 'Duel One');
+  await page.locator('[data-command="edit-player:' + first.id + '"]').click();
+  await page.locator('#modal-form [name="name"]').fill('Unsaved operator name');
+  const profile = await api('/api/players/' + first.id);
+  await api('/api/players/' + first.id, 'PUT', { name: profile.name, nickname: 'Other operator name', riotId: profile.riotId, revision: profile.revision, cameraUrl: 'https://example.com/private' });
+  await page.locator('#modal-form button.primary').click();
+  await page.locator('#editor-conflict').waitFor();
+  assert.equal(await page.locator('#modal-form [name="name"]').inputValue(), 'Unsaved operator name');
+  await page.getByRole('button', { name: 'Load latest data' }).click();
+  await page.waitForFunction(() => document.querySelector('#modal-form [name="name"]')?.value === 'Other operator name');
+  assert.equal(await page.locator('[name="cameraUrl"]').inputValue(), 'https://example.com/private');
+  await page.getByRole('button', { name: 'Cancel', exact: true }).click();
+  await act('settings', { source: 'demo', scene: 'ingame' });
+  const overlay = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+  overlay.on('pageerror', error => errors.push(error.message));
+  await overlay.goto(base + '/overlay?preview=1');
+  await overlay.locator('#feed-state').filter({ hasText: 'DEMO' }).waitFor();
+  await overlay.waitForFunction(() => document.querySelectorAll('#output img').length > 10 && [...document.querySelectorAll('#output img')].every(img => img.complete && img.naturalWidth > 0));
+  const artifacts = resolve('../audit/rift-port'); mkdirSync(artifacts, { recursive: true });
+  await overlay.screenshot({ path: join(artifacts, 'duel-ingame.png'), animations: 'disabled' });
+  await act('settings', { scene: 'draft' });
+  await overlay.waitForFunction(() => document.querySelector('#output').textContent.includes('ARAM studio'));
+  await overlay.screenshot({ path: join(artifacts, 'duel-draft.png'), animations: 'disabled' });
+  await act('selectTournament', { id: seed.tournaments[0].id });
+  await act('settings', { scene: 'ingame' });
+  await overlay.waitForFunction(() => document.querySelectorAll('#output .scoreboard-row').length > 0 || document.querySelector('#output').textContent.includes('NRD'));
+  await overlay.screenshot({ path: join(artifacts, 'five-ingame.png'), animations: 'disabled' });
+  await act('draft', { blue: { picks: ['Ahri', 'Jax', 'Lux', 'Garen', 'Zed'], bans: ['Akshan'] }, red: { picks: ['Akali', 'Ashe', 'Annie', 'Yasuo', 'Sona'], bans: ['Brand'] }, seconds: 30 });
+  await act('settings', { scene: 'draft' });
+  await overlay.waitForFunction(() => document.querySelector('#output').textContent.includes('JCKT Invitational'));
+  await overlay.waitForFunction(() => [...document.querySelectorAll('#output img')].every(img => img.complete && img.naturalWidth > 0));
+  await overlay.screenshot({ path: join(artifacts, 'five-draft.png'), animations: 'disabled' });
+  await act('settings', { scene: 'ingame' });
+  await page.locator('[data-command="page:studio"]').click();
+  const preview = page.frameLocator('iframe[title="HUD preview"]');
+  await preview.locator('#feed-state').filter({ hasText: 'DEMO' }).waitFor();
+  await preview.locator('#output img').first().waitFor();
+  await page.locator('#toast').evaluate(el => { el.className = ''; });
+  await page.screenshot({ path: join(artifacts, 'studio.png'), fullPage: true, animations: 'disabled' });
+  assert.equal(await page.locator('a[href="/manage.html"]').count(), 0);
+  assert.deepEqual(errors, []);
+  console.log('Studio browser workflow passed: login, bilingual picks, draft/profile conflicts, 1v1 + 5v5 overlays, unified navigation.');
+} finally {
+  await browser?.close(); await vite?.close();
+  for (const socket of app.websocketServer.clients) socket.terminate();
+  await app.close(); assert.ok(resolve(directory).startsWith(root + sep)); await rm(directory, { recursive: true, force: true });
+}

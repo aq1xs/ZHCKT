@@ -1,0 +1,1047 @@
+{
+  "version": "16.22.1",
+  "sources": [
+    "https://ddragon.leagueoflegends.com/cdn/16.22.1/data/en_US/champion.json",
+    "https://ddragon.leagueoflegends.com/cdn/16.22.1/data/ru_RU/champion.json"
+  ],
+  "champions": [
+    {
+      "id": "aatrox",
+      "key": "266",
+      "name": "Aatrox",
+      "nameRu": "Атрокс"
+    },
+    {
+      "id": "ahri",
+      "key": "103",
+      "name": "Ahri",
+      "nameRu": "Ари"
+    },
+    {
+      "id": "akali",
+      "key": "84",
+      "name": "Akali",
+      "nameRu": "Акали"
+    },
+    {
+      "id": "akshan",
+      "key": "166",
+      "name": "Akshan",
+      "nameRu": "Акшан"
+    },
+    {
+      "id": "alistar",
+      "key": "12",
+      "name": "Alistar",
+      "nameRu": "Алистар"
+    },
+    {
+      "id": "ambessa",
+      "key": "799",
+      "name": "Ambessa",
+      "nameRu": "Амбесса"
+    },
+    {
+      "id": "amumu",
+      "key": "32",
+      "name": "Amumu",
+      "nameRu": "Амуму"
+    },
+    {
+      "id": "anivia",
+      "key": "34",
+      "name": "Anivia",
+      "nameRu": "Анивия"
+    },
+    {
+      "id": "annie",
+      "key": "1",
+      "name": "Annie",
+      "nameRu": "Энни"
+    },
+    {
+      "id": "aphelios",
+      "key": "523",
+      "name": "Aphelios",
+      "nameRu": "Афелий"
+    },
+    {
+      "id": "ashe",
+      "key": "22",
+      "name": "Ashe",
+      "nameRu": "Эш"
+    },
+    {
+      "id": "aurelionsol",
+      "key": "136",
+      "name": "Aurelion Sol",
+      "nameRu": "Аурелион Сол"
+    },
+    {
+      "id": "aurora",
+      "key": "893",
+      "name": "Aurora",
+      "nameRu": "Аврора"
+    },
+    {
+      "id": "azir",
+      "key": "268",
+      "name": "Azir",
+      "nameRu": "Азир"
+    },
+    {
+      "id": "bard",
+      "key": "432",
+      "name": "Bard",
+      "nameRu": "Бард"
+    },
+    {
+      "id": "belveth",
+      "key": "200",
+      "name": "Bel'Veth",
+      "nameRu": "Бел'Вет"
+    },
+    {
+      "id": "blitzcrank",
+      "key": "53",
+      "name": "Blitzcrank",
+      "nameRu": "Блицкранк"
+    },
+    {
+      "id": "brand",
+      "key": "63",
+      "name": "Brand",
+      "nameRu": "Брэнд"
+    },
+    {
+      "id": "braum",
+      "key": "201",
+      "name": "Braum",
+      "nameRu": "Браум"
+    },
+    {
+      "id": "briar",
+      "key": "233",
+      "name": "Briar",
+      "nameRu": "Брайер"
+    },
+    {
+      "id": "caitlyn",
+      "key": "51",
+      "name": "Caitlyn",
+      "nameRu": "Кейтлин"
+    },
+    {
+      "id": "camille",
+      "key": "164",
+      "name": "Camille",
+      "nameRu": "Камилла"
+    },
+    {
+      "id": "cassiopeia",
+      "key": "69",
+      "name": "Cassiopeia",
+      "nameRu": "Кассиопея"
+    },
+    {
+      "id": "chogath",
+      "key": "31",
+      "name": "Cho'Gath",
+      "nameRu": "Чо'Гат"
+    },
+    {
+      "id": "corki",
+      "key": "42",
+      "name": "Corki",
+      "nameRu": "Корки"
+    },
+    {
+      "id": "darius",
+      "key": "122",
+      "name": "Darius",
+      "nameRu": "Дариус"
+    },
+    {
+      "id": "diana",
+      "key": "131",
+      "name": "Diana",
+      "nameRu": "Диана"
+    },
+    {
+      "id": "draven",
+      "key": "119",
+      "name": "Draven",
+      "nameRu": "Дрейвен"
+    },
+    {
+      "id": "drmundo",
+      "key": "36",
+      "name": "Dr. Mundo",
+      "nameRu": "Доктор Мундо"
+    },
+    {
+      "id": "ekko",
+      "key": "245",
+      "name": "Ekko",
+      "nameRu": "Экко"
+    },
+    {
+      "id": "elise",
+      "key": "60",
+      "name": "Elise",
+      "nameRu": "Элиза"
+    },
+    {
+      "id": "evelynn",
+      "key": "28",
+      "name": "Evelynn",
+      "nameRu": "Эвелинн"
+    },
+    {
+      "id": "ezreal",
+      "key": "81",
+      "name": "Ezreal",
+      "nameRu": "Эзреаль"
+    },
+    {
+      "id": "fiddlesticks",
+      "key": "9",
+      "name": "Fiddlesticks",
+      "nameRu": "Фиддлстикс"
+    },
+    {
+      "id": "fiora",
+      "key": "114",
+      "name": "Fiora",
+      "nameRu": "Фиора"
+    },
+    {
+      "id": "fizz",
+      "key": "105",
+      "name": "Fizz",
+      "nameRu": "Физз"
+    },
+    {
+      "id": "galio",
+      "key": "3",
+      "name": "Galio",
+      "nameRu": "Галио"
+    },
+    {
+      "id": "gangplank",
+      "key": "41",
+      "name": "Gangplank",
+      "nameRu": "Гангпланк"
+    },
+    {
+      "id": "garen",
+      "key": "86",
+      "name": "Garen",
+      "nameRu": "Гарен"
+    },
+    {
+      "id": "gnar",
+      "key": "150",
+      "name": "Gnar",
+      "nameRu": "Гнар"
+    },
+    {
+      "id": "gragas",
+      "key": "79",
+      "name": "Gragas",
+      "nameRu": "Грагас"
+    },
+    {
+      "id": "graves",
+      "key": "104",
+      "name": "Graves",
+      "nameRu": "Грейвз"
+    },
+    {
+      "id": "gwen",
+      "key": "887",
+      "name": "Gwen",
+      "nameRu": "Гвен"
+    },
+    {
+      "id": "hecarim",
+      "key": "120",
+      "name": "Hecarim",
+      "nameRu": "Гекарим"
+    },
+    {
+      "id": "heimerdinger",
+      "key": "74",
+      "name": "Heimerdinger",
+      "nameRu": "Хеймердингер"
+    },
+    {
+      "id": "hwei",
+      "key": "910",
+      "name": "Hwei",
+      "nameRu": "Хвэй"
+    },
+    {
+      "id": "illaoi",
+      "key": "420",
+      "name": "Illaoi",
+      "nameRu": "Иллаой"
+    },
+    {
+      "id": "irelia",
+      "key": "39",
+      "name": "Irelia",
+      "nameRu": "Ирелия"
+    },
+    {
+      "id": "ivern",
+      "key": "427",
+      "name": "Ivern",
+      "nameRu": "Иверн"
+    },
+    {
+      "id": "janna",
+      "key": "40",
+      "name": "Janna",
+      "nameRu": "Жанна"
+    },
+    {
+      "id": "jarvaniv",
+      "key": "59",
+      "name": "Jarvan IV",
+      "nameRu": "Джарван IV"
+    },
+    {
+      "id": "jax",
+      "key": "24",
+      "name": "Jax",
+      "nameRu": "Джакс"
+    },
+    {
+      "id": "jayce",
+      "key": "126",
+      "name": "Jayce",
+      "nameRu": "Джейс"
+    },
+    {
+      "id": "jhin",
+      "key": "202",
+      "name": "Jhin",
+      "nameRu": "Джин"
+    },
+    {
+      "id": "jinx",
+      "key": "222",
+      "name": "Jinx",
+      "nameRu": "Джинкс"
+    },
+    {
+      "id": "kaisa",
+      "key": "145",
+      "name": "Kai'Sa",
+      "nameRu": "Кай'Са"
+    },
+    {
+      "id": "kalista",
+      "key": "429",
+      "name": "Kalista",
+      "nameRu": "Калиста"
+    },
+    {
+      "id": "karma",
+      "key": "43",
+      "name": "Karma",
+      "nameRu": "Карма"
+    },
+    {
+      "id": "karthus",
+      "key": "30",
+      "name": "Karthus",
+      "nameRu": "Картус"
+    },
+    {
+      "id": "kassadin",
+      "key": "38",
+      "name": "Kassadin",
+      "nameRu": "Кассадин"
+    },
+    {
+      "id": "katarina",
+      "key": "55",
+      "name": "Katarina",
+      "nameRu": "Катарина"
+    },
+    {
+      "id": "kayle",
+      "key": "10",
+      "name": "Kayle",
+      "nameRu": "Кейл"
+    },
+    {
+      "id": "kayn",
+      "key": "141",
+      "name": "Kayn",
+      "nameRu": "Каин"
+    },
+    {
+      "id": "kennen",
+      "key": "85",
+      "name": "Kennen",
+      "nameRu": "Кеннен"
+    },
+    {
+      "id": "khazix",
+      "key": "121",
+      "name": "Kha'Zix",
+      "nameRu": "Ка'Зикс"
+    },
+    {
+      "id": "kindred",
+      "key": "203",
+      "name": "Kindred",
+      "nameRu": "Киндред"
+    },
+    {
+      "id": "kled",
+      "key": "240",
+      "name": "Kled",
+      "nameRu": "Клед"
+    },
+    {
+      "id": "kogmaw",
+      "key": "96",
+      "name": "Kog'Maw",
+      "nameRu": "Ког'Мао"
+    },
+    {
+      "id": "ksante",
+      "key": "897",
+      "name": "K'Sante",
+      "nameRu": "К'Санте"
+    },
+    {
+      "id": "leblanc",
+      "key": "7",
+      "name": "LeBlanc",
+      "nameRu": "Ле Блан"
+    },
+    {
+      "id": "leesin",
+      "key": "64",
+      "name": "Lee Sin",
+      "nameRu": "Ли Син"
+    },
+    {
+      "id": "leona",
+      "key": "89",
+      "name": "Leona",
+      "nameRu": "Леона"
+    },
+    {
+      "id": "lillia",
+      "key": "876",
+      "name": "Lillia",
+      "nameRu": "Лиллия"
+    },
+    {
+      "id": "lissandra",
+      "key": "127",
+      "name": "Lissandra",
+      "nameRu": "Лиссандра"
+    },
+    {
+      "id": "locke",
+      "key": "805",
+      "name": "Locke",
+      "nameRu": "Локк"
+    },
+    {
+      "id": "lucian",
+      "key": "236",
+      "name": "Lucian",
+      "nameRu": "Люциан"
+    },
+    {
+      "id": "lulu",
+      "key": "117",
+      "name": "Lulu",
+      "nameRu": "Лулу"
+    },
+    {
+      "id": "lux",
+      "key": "99",
+      "name": "Lux",
+      "nameRu": "Люкс"
+    },
+    {
+      "id": "malphite",
+      "key": "54",
+      "name": "Malphite",
+      "nameRu": "Мальфит"
+    },
+    {
+      "id": "malzahar",
+      "key": "90",
+      "name": "Malzahar",
+      "nameRu": "Мальзахар"
+    },
+    {
+      "id": "maokai",
+      "key": "57",
+      "name": "Maokai",
+      "nameRu": "Маокай"
+    },
+    {
+      "id": "masteryi",
+      "key": "11",
+      "name": "Master Yi",
+      "nameRu": "Мастер Йи"
+    },
+    {
+      "id": "mel",
+      "key": "800",
+      "name": "Mel",
+      "nameRu": "Мэл"
+    },
+    {
+      "id": "milio",
+      "key": "902",
+      "name": "Milio",
+      "nameRu": "Милио"
+    },
+    {
+      "id": "missfortune",
+      "key": "21",
+      "name": "Miss Fortune",
+      "nameRu": "Мисс Фортуна"
+    },
+    {
+      "id": "monkeyking",
+      "key": "62",
+      "name": "Wukong",
+      "nameRu": "Вуконг"
+    },
+    {
+      "id": "mordekaiser",
+      "key": "82",
+      "name": "Mordekaiser",
+      "nameRu": "Мордекайзер"
+    },
+    {
+      "id": "morgana",
+      "key": "25",
+      "name": "Morgana",
+      "nameRu": "Моргана"
+    },
+    {
+      "id": "naafiri",
+      "key": "950",
+      "name": "Naafiri",
+      "nameRu": "Наафири"
+    },
+    {
+      "id": "nami",
+      "key": "267",
+      "name": "Nami",
+      "nameRu": "Нами"
+    },
+    {
+      "id": "nasus",
+      "key": "75",
+      "name": "Nasus",
+      "nameRu": "Насус"
+    },
+    {
+      "id": "nautilus",
+      "key": "111",
+      "name": "Nautilus",
+      "nameRu": "Наутилус"
+    },
+    {
+      "id": "neeko",
+      "key": "518",
+      "name": "Neeko",
+      "nameRu": "Нико"
+    },
+    {
+      "id": "nidalee",
+      "key": "76",
+      "name": "Nidalee",
+      "nameRu": "Нидали"
+    },
+    {
+      "id": "nilah",
+      "key": "895",
+      "name": "Nilah",
+      "nameRu": "Нила"
+    },
+    {
+      "id": "nocturne",
+      "key": "56",
+      "name": "Nocturne",
+      "nameRu": "Ноктюрн"
+    },
+    {
+      "id": "nunu",
+      "key": "20",
+      "name": "Nunu & Willump",
+      "nameRu": "Нуну и Виллумп"
+    },
+    {
+      "id": "olaf",
+      "key": "2",
+      "name": "Olaf",
+      "nameRu": "Олаф"
+    },
+    {
+      "id": "orianna",
+      "key": "61",
+      "name": "Orianna",
+      "nameRu": "Орианна"
+    },
+    {
+      "id": "ornn",
+      "key": "516",
+      "name": "Ornn",
+      "nameRu": "Орн"
+    },
+    {
+      "id": "pantheon",
+      "key": "80",
+      "name": "Pantheon",
+      "nameRu": "Пантеон"
+    },
+    {
+      "id": "poppy",
+      "key": "78",
+      "name": "Poppy",
+      "nameRu": "Поппи"
+    },
+    {
+      "id": "pyke",
+      "key": "555",
+      "name": "Pyke",
+      "nameRu": "Пайк"
+    },
+    {
+      "id": "qiyana",
+      "key": "246",
+      "name": "Qiyana",
+      "nameRu": "Киана"
+    },
+    {
+      "id": "quinn",
+      "key": "133",
+      "name": "Quinn",
+      "nameRu": "Квинн"
+    },
+    {
+      "id": "rakan",
+      "key": "497",
+      "name": "Rakan",
+      "nameRu": "Рэйкан"
+    },
+    {
+      "id": "rammus",
+      "key": "33",
+      "name": "Rammus",
+      "nameRu": "Раммус"
+    },
+    {
+      "id": "reksai",
+      "key": "421",
+      "name": "Rek'Sai",
+      "nameRu": "Рек'Сай"
+    },
+    {
+      "id": "rell",
+      "key": "526",
+      "name": "Rell",
+      "nameRu": "Релл"
+    },
+    {
+      "id": "renata",
+      "key": "888",
+      "name": "Renata Glasc",
+      "nameRu": "Рената Гласк"
+    },
+    {
+      "id": "renekton",
+      "key": "58",
+      "name": "Renekton",
+      "nameRu": "Ренектон"
+    },
+    {
+      "id": "rengar",
+      "key": "107",
+      "name": "Rengar",
+      "nameRu": "Ренгар"
+    },
+    {
+      "id": "riven",
+      "key": "92",
+      "name": "Riven",
+      "nameRu": "Ривен"
+    },
+    {
+      "id": "rumble",
+      "key": "68",
+      "name": "Rumble",
+      "nameRu": "Рамбл"
+    },
+    {
+      "id": "ryze",
+      "key": "13",
+      "name": "Ryze",
+      "nameRu": "Райз"
+    },
+    {
+      "id": "samira",
+      "key": "360",
+      "name": "Samira",
+      "nameRu": "Самира"
+    },
+    {
+      "id": "sejuani",
+      "key": "113",
+      "name": "Sejuani",
+      "nameRu": "Седжуани"
+    },
+    {
+      "id": "senna",
+      "key": "235",
+      "name": "Senna",
+      "nameRu": "Сенна"
+    },
+    {
+      "id": "seraphine",
+      "key": "147",
+      "name": "Seraphine",
+      "nameRu": "Серафина"
+    },
+    {
+      "id": "sett",
+      "key": "875",
+      "name": "Sett",
+      "nameRu": "Сетт"
+    },
+    {
+      "id": "shaco",
+      "key": "35",
+      "name": "Shaco",
+      "nameRu": "Шако"
+    },
+    {
+      "id": "shen",
+      "key": "98",
+      "name": "Shen",
+      "nameRu": "Шен"
+    },
+    {
+      "id": "shyvana",
+      "key": "102",
+      "name": "Shyvana",
+      "nameRu": "Шивана"
+    },
+    {
+      "id": "singed",
+      "key": "27",
+      "name": "Singed",
+      "nameRu": "Синджед"
+    },
+    {
+      "id": "sion",
+      "key": "14",
+      "name": "Sion",
+      "nameRu": "Сион"
+    },
+    {
+      "id": "sivir",
+      "key": "15",
+      "name": "Sivir",
+      "nameRu": "Сивир"
+    },
+    {
+      "id": "skarner",
+      "key": "72",
+      "name": "Skarner",
+      "nameRu": "Скарнер"
+    },
+    {
+      "id": "smolder",
+      "key": "901",
+      "name": "Smolder",
+      "nameRu": "Смолдер"
+    },
+    {
+      "id": "sona",
+      "key": "37",
+      "name": "Sona",
+      "nameRu": "Сона"
+    },
+    {
+      "id": "soraka",
+      "key": "16",
+      "name": "Soraka",
+      "nameRu": "Сорака"
+    },
+    {
+      "id": "swain",
+      "key": "50",
+      "name": "Swain",
+      "nameRu": "Свейн"
+    },
+    {
+      "id": "sylas",
+      "key": "517",
+      "name": "Sylas",
+      "nameRu": "Сайлас"
+    },
+    {
+      "id": "syndra",
+      "key": "134",
+      "name": "Syndra",
+      "nameRu": "Синдра"
+    },
+    {
+      "id": "tahmkench",
+      "key": "223",
+      "name": "Tahm Kench",
+      "nameRu": "Таам Кенч"
+    },
+    {
+      "id": "taliyah",
+      "key": "163",
+      "name": "Taliyah",
+      "nameRu": "Талия"
+    },
+    {
+      "id": "talon",
+      "key": "91",
+      "name": "Talon",
+      "nameRu": "Талон"
+    },
+    {
+      "id": "taric",
+      "key": "44",
+      "name": "Taric",
+      "nameRu": "Тарик"
+    },
+    {
+      "id": "teemo",
+      "key": "17",
+      "name": "Teemo",
+      "nameRu": "Тимо"
+    },
+    {
+      "id": "thresh",
+      "key": "412",
+      "name": "Thresh",
+      "nameRu": "Треш"
+    },
+    {
+      "id": "tristana",
+      "key": "18",
+      "name": "Tristana",
+      "nameRu": "Тристана"
+    },
+    {
+      "id": "trundle",
+      "key": "48",
+      "name": "Trundle",
+      "nameRu": "Трандл"
+    },
+    {
+      "id": "tryndamere",
+      "key": "23",
+      "name": "Tryndamere",
+      "nameRu": "Триндамир"
+    },
+    {
+      "id": "twistedfate",
+      "key": "4",
+      "name": "Twisted Fate",
+      "nameRu": "Твистед Фэйт"
+    },
+    {
+      "id": "twitch",
+      "key": "29",
+      "name": "Twitch",
+      "nameRu": "Твич"
+    },
+    {
+      "id": "udyr",
+      "key": "77",
+      "name": "Udyr",
+      "nameRu": "Удир"
+    },
+    {
+      "id": "urgot",
+      "key": "6",
+      "name": "Urgot",
+      "nameRu": "Ургот"
+    },
+    {
+      "id": "varus",
+      "key": "110",
+      "name": "Varus",
+      "nameRu": "Варус"
+    },
+    {
+      "id": "vayne",
+      "key": "67",
+      "name": "Vayne",
+      "nameRu": "Вейн"
+    },
+    {
+      "id": "veigar",
+      "key": "45",
+      "name": "Veigar",
+      "nameRu": "Вейгар"
+    },
+    {
+      "id": "velkoz",
+      "key": "161",
+      "name": "Vel'Koz",
+      "nameRu": "Вел'Коз"
+    },
+    {
+      "id": "vex",
+      "key": "711",
+      "name": "Vex",
+      "nameRu": "Векс"
+    },
+    {
+      "id": "vi",
+      "key": "254",
+      "name": "Vi",
+      "nameRu": "Вай"
+    },
+    {
+      "id": "viego",
+      "key": "234",
+      "name": "Viego",
+      "nameRu": "Виего"
+    },
+    {
+      "id": "viktor",
+      "key": "112",
+      "name": "Viktor",
+      "nameRu": "Виктор"
+    },
+    {
+      "id": "vladimir",
+      "key": "8",
+      "name": "Vladimir",
+      "nameRu": "Владимир"
+    },
+    {
+      "id": "volibear",
+      "key": "106",
+      "name": "Volibear",
+      "nameRu": "Волибир"
+    },
+    {
+      "id": "warwick",
+      "key": "19",
+      "name": "Warwick",
+      "nameRu": "Варвик"
+    },
+    {
+      "id": "xayah",
+      "key": "498",
+      "name": "Xayah",
+      "nameRu": "Шая"
+    },
+    {
+      "id": "xerath",
+      "key": "101",
+      "name": "Xerath",
+      "nameRu": "Зерат"
+    },
+    {
+      "id": "xinzhao",
+      "key": "5",
+      "name": "Xin Zhao",
+      "nameRu": "Ксин Жао"
+    },
+    {
+      "id": "yasuo",
+      "key": "157",
+      "name": "Yasuo",
+      "nameRu": "Ясуо"
+    },
+    {
+      "id": "yone",
+      "key": "777",
+      "name": "Yone",
+      "nameRu": "Ёнэ"
+    },
+    {
+      "id": "yorick",
+      "key": "83",
+      "name": "Yorick",
+      "nameRu": "Йорик"
+    },
+    {
+      "id": "yunara",
+      "key": "804",
+      "name": "Yunara",
+      "nameRu": "Юнара"
+    },
+    {
+      "id": "yuumi",
+      "key": "350",
+      "name": "Yuumi",
+      "nameRu": "Юми"
+    },
+    {
+      "id": "zaahen",
+      "key": "904",
+      "name": "Zaahen",
+      "nameRu": "Заахен"
+    },
+    {
+      "id": "zac",
+      "key": "154",
+      "name": "Zac",
+      "nameRu": "Зак"
+    },
+    {
+      "id": "zed",
+      "key": "238",
+      "name": "Zed",
+      "nameRu": "Зед"
+    },
+    {
+      "id": "zeri",
+      "key": "221",
+      "name": "Zeri",
+      "nameRu": "Зери"
+    },
+    {
+      "id": "ziggs",
+      "key": "115",
+      "name": "Ziggs",
+      "nameRu": "Зиггс"
+    },
+    {
+      "id": "zilean",
+      "key": "26",
+      "name": "Zilean",
+      "nameRu": "Зилеан"
+    },
+    {
+      "id": "zoe",
+      "key": "142",
+      "name": "Zoe",
+      "nameRu": "Зои"
+    },
+    {
+      "id": "zyra",
+      "key": "143",
+      "name": "Zyra",
+      "nameRu": "Зайра"
+    }
+  ]
+}

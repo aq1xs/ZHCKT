@@ -1,0 +1,266 @@
+/* Broadcast readability pass. Geometry uses the same 1920×1080 canvas. */
+.topbar { top: 0; height: 88px; }
+.top-side { height: 88px; }
+.top-center { gap: 2px; }
+.top-center .series-score { font-size: 32px; line-height: 33px; }
+.top-center .series-score .dash { font-size: 23px; }
+.top-center .series-label { font-size: 14px; line-height: 17px; letter-spacing: 1px; margin: 0; }
+.clock { font-size: 22px; line-height: 25px; letter-spacing: 1px; font-weight: 650; }
+.team-title small { font-size: 13px; letter-spacing: 1.4px; margin-top: 5px; }
+.team-economy small { font-size: 16px; line-height: 19px; font-weight: 700; min-height: 19px; margin-top: 2px; }
+.team-economy strong { line-height: 28px; }
+.team-objectives { height: 32px; padding: 2px 15px; gap: 18px; }
+.objective-stat { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.objective-stat b { font-size: 18px; line-height: 24px; font-weight: 700; margin: 0; }
+.objective-icon { display: inline-block; width: 25px; height: 25px; fill: currentColor; flex-shrink: 0; overflow: visible; }
+.objective-icon .cut { fill: #0c131c; }
+.objective-stat .objective-icon { color: #c5d1dd; width: 23px; height: 23px; }
+.team-objectives .dragons { display: flex; gap: 5px; align-items: center; margin-left: auto; min-width: 0; }
+.red .team-objectives .dragons { margin-left: 0; margin-right: auto; flex-direction: row-reverse; }
+.dragons .objective-icon { width: 25px; height: 25px; }
+.objective-icon.Infernal { color: #ef925c; }
+.objective-icon.Mountain { color: #c9b292; }
+.objective-icon.Ocean { color: #65cfbb; }
+.objective-icon.Cloud { color: #e1e9ed; }
+.objective-icon.Hextech { color: #73bafa; }
+.objective-icon.Chemtech { color: #b6d576; }
+.objective-icon.Elder { color: #eee3ff; }
+.objective-unknown { color: #8b97a3; font-size: 17px; }
+.tournament-line { top: calc(122px * var(--scale)); font-size: 11px; padding: 5px 13px; letter-spacing: 1.5px; }
+.pit { top: 22px; min-width: 192px; min-height: 81px; gap: 13px; padding: 10px 16px; }
+.pit.baron { left: 28px; right: auto; transform-origin: top left; flex-direction: row-reverse; text-align: right; border-left: 0; border-right: 2px solid #b492ee; }
+.pit.dragon { right: 28px; left: auto; transform-origin: top right; flex-direction: row; text-align: left; border-right: 0; border-left: 2px solid #7e8da4; }
+.pit-icon { line-height: 1; display: flex; align-items: center; }
+.pit-icon .objective-icon { width: 40px; height: 40px; }
+.pit-label { font-size: 13px; line-height: 18px; letter-spacing: 1.2px; }
+.pit-time { font-size: 30px; line-height: 33px; margin-top: 1px; }
+
+/* The left inventory starts beside its player and proceeds right-to-left.
+   Artwork and cooldown numbers are never flipped. */
+.scoreboard-header { height: 31px; font-size: 12px; letter-spacing: 1px; }
+.scoreboard-header .middle { font-size: 10px; }
+.score-row { min-height: 72px; }
+.player-cell { gap: 8px; padding: 8px; }
+.player-cell .portrait { width: 54px; height: 54px; }
+.player-info { flex: 1 1 110px; min-width: 92px; max-width: 125px; }
+.player-name { font-size: 13px; font-weight: 600; max-width: 125px; }
+.player-cell .vitals { max-width: 112px; margin-top: 6px; }
+.player-cell.blue .vitals { margin-left: auto; }
+.bar { height: 7px; }
+.bar.resource { height: 4px; }
+.player-stats { font-size: 14px; line-height: 18px; gap: 4px; margin-top: 4px; color: #e1e7ed; white-space: nowrap; }
+.player-stats .cs { color: #edd8a7; }
+.player-stats .cs small { font-size: 10px; font-weight: 500; }
+.items { grid-template-columns: repeat(7, 32px); gap: 2px; }
+.item { width: 32px; height: 32px; }
+.player-cell.blue .items { direction: rtl; }
+.item { direction: ltr; }
+.spells { gap: 3px; }
+.spell { width: 32px; height: 32px; font-size: 13px; }
+.player-cell.blue .spells { flex-direction: row-reverse; }
+.cooldown { font-size: 16px; font-weight: 750; }
+.item .cooldown { font-size: 14px; }
+.item .count { font-size: 11px; }
+.level { font-size: 13px; line-height: 15px; min-width: 20px; text-align: center; bottom: -2px; right: -2px; }
+.milestone { top: -12px; right: -5px; font-size: 14px; z-index: 4; }
+.gold-diff { font-size: 16px; }
+.gold-diff small { font-size: 10px; }
+.ultimate { position: absolute; bottom: -5px; left: -9px; width: 28px; height: 28px; display: flex; justify-content: center; align-items: center; border-radius: 50%; border: 2px solid #8cdbaa; box-shadow: 0 0 0 2px #080e16; background: #111b26; z-index: 2; overflow: hidden; }
+.ultimate img { width: 100%; height: 100%; border-radius: 50%; }
+.ultimate.ready { box-shadow: 0 0 0 2px #080e16, 0 0 8px #9ade9840; }
+.ultimate.cooldown, .ultimate.unlearned, .ultimate.unknown { border-color: #738092; color: #f3f6fa; }
+.ultimate.cooldown img, .ultimate.unlearned img, .ultimate.unknown img { filter: grayscale(1); opacity: .32; }
+.ultimate > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; background: #03080d55; text-shadow: 0 1px 3px #000; }
+.ultimate.cooldown::after { content: ''; position: absolute; inset: -2px; border-radius: 50%; background: conic-gradient(#b6c2d5 var(--cooldown-angle), transparent 0); mask: radial-gradient(transparent 60%, #000 63%); pointer-events: none; }
+.player-cell.dead .ultimate { filter: grayscale(1); }
+
+/* Duel: bigger symbols, a complete Q/W/E/R row, and vertical rune trees. */
+.duel-bar { height: 100px; }
+.duel-bar .top-side { height: 100px; }
+.duel-bar .portrait { width: 66px; height: 66px; }
+.duel-bar .spell { width: 34px; height: 34px; }
+.duel-player .name { font-size: 20px; }
+.hp-text { font-size: 13px; }
+.duel-bar .locks-inline { font-size: 11px; }
+.duel-bar + .tournament-line { top: calc(144px * var(--scale)); }
+.duel-board .score-row { min-height: 88px; }
+.duel-board .player-cell .portrait { width: 62px; height: 62px; }
+.duel-board .player-name { font-size: 14px; }
+.duel-board .player-stats { font-size: 15px; }
+.duel-board .items { grid-template-columns: repeat(7, 32px); }
+.duel-board .item { width: 32px; height: 32px; }
+.ability-panels { display: grid; grid-template-columns: 1fr 72px 1fr; border-top: 1px solid #34404c; }
+.ability-row { padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; }
+.ability-row.blue { flex-direction: row-reverse; }
+.ability-label { color: #8fa1b4; font-size: 11px; letter-spacing: 1.5px; }
+.ability-slots { display: flex; gap: 15px; }
+.ability-wrap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.ability { width: 45px; height: 45px; display: inline-flex; position: relative; background: #13202f; border: 1px solid #69798a; }
+.ability.ready { border-color: #a8bea2; }
+.ability img { width: 100%; height: 100%; }
+.ability-key { position: absolute; top: -3px; left: -4px; background: #101821; border: 1px solid #748393; border-radius: 2px; width: 18px; text-align: center; font-size: 12px; z-index: 2; }
+.ability.unlearned img, .ability.unknown img, .ability.cooldown img { filter: grayscale(1); opacity: .48; }
+.ability .cooldown { font-size: 19px; background: #07101a77; }
+.ability-rank { display: flex; gap: 3px; height: 4px; color: #9daab7; }
+.ability-rank i { width: 6px; height: 3px; background: #44505e; }
+.ability-rank i.learned { background: var(--side); }
+.ability-divider, .rune-separator { background: #080e16; border-left: 1px solid #34404c; border-right: 1px solid #34404c; }
+.rune-page { padding: 15px 16px 16px; display: flex; flex-direction: row; gap: 12px; align-items: flex-start; }
+.rune-trees { display: grid; grid-template-columns: 1fr 1fr; flex: 1; gap: 14px; min-width: 0; }
+.rune-tree { min-width: 0; }
+.rune-tree-title { display: flex; align-items: center; justify-content: center; gap: 7px; height: 40px; font-size: 14px; font-weight: 650; margin-bottom: 10px; }
+.rune-tree-title img { width: 31px; height: 31px; object-fit: contain; }
+.rune-tree-title small { display: block; font-size: 9px; color: #8091a3; margin-top: 3px; letter-spacing: 1px; }
+.rune-tiers { display: flex; flex-direction: column; gap: 10px; position: relative; }
+.rune-tiers::before { content: ''; position: absolute; width: 1px; top: 16px; bottom: 16px; left: 50%; background: #34404d; z-index: -1; }
+.rune-tier { display: flex; justify-content: center; gap: 12px; height: 36px; }
+.rune-tier.keystones, .keystone-spacer { height: 42px; }
+.rune-page .rune { width: 34px; height: 34px; flex-shrink: 0; border: 1px solid #6c798a; background: #101925; }
+.rune-page .rune img { width: 31px; height: 31px; }
+.rune-page .keystones .rune { width: 40px; height: 40px; }
+.rune-page .keystones .rune img { width: 36px; height: 36px; }
+.rune-page .keystones { gap: 5px; }
+.rune-page .rune.selected { border-color: #e2c779; box-shadow: 0 0 9px #dfc87735; background: #2b2920; }
+.rune-page .rune.unselected { opacity: .28; filter: grayscale(1); border-color: #465262; }
+.shard-column { display: flex; flex-direction: column; gap: 12px; padding-top: 50px; align-items: center; }
+.shard-column > span:first-child { font-size: 9px; color: #8c9cad; letter-spacing: 1px; }
+.rune-shard { border: 1px solid #a5b893; background: #1a252d; color: #e5edde; border-radius: 5px; min-width: 36px; height: 29px; padding: 5px 4px; text-align: center; font-size: 11px; }
+.rune-separator { font-size: 12px; }
+
+@container (max-width: 1050px) {
+  .player-cell { display: grid; grid-template-columns: 54px 1fr 67px; grid-template-areas: 'champ info spells' 'items items items'; gap: 7px; padding: 9px; }
+  .player-cell.blue { grid-template-columns: 67px 1fr 54px; grid-template-areas: 'spells info champ' 'items items items'; }
+  .player-cell .champ-wrap { grid-area: champ; }
+  .player-cell .player-info { grid-area: info; max-width: none; min-width: 0; }
+  .player-cell .spells { grid-area: spells; flex-direction: row; }
+  .player-cell.blue .spells { flex-direction: row-reverse; }
+  .player-cell .spell { width: 32px; height: 32px; }
+  .player-cell .items { grid-area: items; justify-self: start; grid-template-columns: repeat(7, 32px); }
+  .player-cell.blue .items { justify-self: end; }
+  .player-cell .item { width: 32px; height: 32px; }
+  .player-cell .player-name { font-size: 13px; }
+  .player-cell .player-stats { font-size: 13px; }
+  .duel-board .player-cell .portrait { width: 54px; height: 54px; }
+  .ability-row { padding: 10px; justify-content: center; }
+  .ability-label { display: none; }
+  .rune-page { padding: 12px 8px; gap: 8px; flex-direction: column; }
+  .rune-trees { width: 100%; gap: 6px; }
+  .rune-page .rune { width: 31px; height: 31px; }
+  .rune-page .rune img { width: 28px; height: 28px; }
+  .rune-page .keystones .rune { width: 33px; height: 33px; }
+  .rune-page .keystones .rune img { width: 30px; height: 30px; }
+  .rune-page .keystones { gap: 2px; }
+  .rune-tier { gap: 8px; }
+  .shard-column { flex-direction: row; padding-top: 2px; justify-content: center; width: 100%; }
+}
+.ultimate { inset: auto auto 2px 2px; }
+
+/* 5v5 reference: inventories outside, vertical spells, champion, vitals,
+   then stacked CS/KDA against the central gold column. */
+.reference-board .player-cell {
+  display: grid;
+  grid-template-columns: 222px 26px 28px 54px minmax(0, 1fr) 60px;
+  grid-template-areas: 'items runes spells champ info stats';
+  gap: 5px;
+  padding: 7px;
+}
+.reference-board .player-cell.red {
+  grid-template-columns: 60px minmax(0, 1fr) 54px 28px 26px 222px;
+  grid-template-areas: 'stats info champ spells runes items';
+}
+.reference-board .champ-wrap { grid-area: champ; }
+.reference-board .player-info { grid-area: info; min-width: 0; max-width: none; text-align: left; }
+.reference-board .red .player-info { text-align: right; }
+.reference-board .player-name { max-width: none; margin: 0; font-size: 13px; }
+.reference-board .player-cell .vitals { width: 100%; max-width: 104px; margin: 6px 0 0; }
+.reference-board .red .vitals { margin-left: auto; }
+.reference-board .player-cell .portrait { width: 54px; height: 54px; }
+.reference-board .player-cell .spells { grid-area: spells; flex-direction: column; gap: 3px; }
+.reference-board .player-cell .spell { width: 28px; height: 28px; }
+.reference-board .player-cell .items { grid-area: items; grid-template-columns: repeat(7, 32px); justify-self: start; }
+.reference-board .player-cell .item { width: 32px; height: 32px; }
+.reference-board .player-stats { grid-area: stats; flex-direction: column-reverse; align-items: flex-end; justify-content: center; gap: 5px; margin: 0; font-size: 15px; line-height: 19px; }
+.reference-board .red .player-stats { align-items: flex-start; }
+.reference-board .player-stats .cs { font-size: 17px; }
+.reference-board .player-stats .cs small { font-size: 9px; }
+.pit-label { text-transform: uppercase; }
+
+@container (max-width: 1050px) {
+  .reference-board .player-cell { grid-template-columns: 26px 28px 54px minmax(0, 1fr) 60px; grid-template-areas: 'runes spells champ info stats' 'items items items items items'; }
+  .reference-board .player-cell.red { grid-template-columns: 60px minmax(0, 1fr) 54px 28px 26px; grid-template-areas: 'stats info champ spells runes' 'items items items items items'; }
+  .reference-board .player-cell.red .items { justify-self: end; }
+}
+
+/* Inventories mirror as a whole; artwork and numbers stay upright. */
+.inventory { width: 236px; flex-shrink: 0; grid-area: items; }
+.player-cell .items, .player-cell.blue .items { display: flex; gap: 2px; direction: ltr; }
+.player-cell.blue .items { flex-direction: row-reverse; }
+.regular-items { display: grid; grid-template-columns: repeat(6, 32px); gap: 2px; }
+.player-cell.blue .regular-items { direction: rtl; }
+.player-cell .trinket-slot { flex-shrink: 0; border-color: #b5ac74; }
+.inventory-details { display: flex; align-items: center; justify-content: flex-end; gap: 6px; height: 27px; margin-bottom: 4px; color: #b6c6d4; }
+.blue .inventory-details { flex-direction: row-reverse; }
+.vision-score { width: 32px; flex: 0 0 32px; text-align: center; font-size: 14px; font-weight: 700; }
+.keystone { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; background: #101923; }
+.keystone img { width: 26px; height: 26px; object-fit: contain; }
+.quest-reward.complete { opacity: 1; filter: none; }
+.quest-reward.pending, .quest-reward.unknown { filter: grayscale(1); opacity: .4; }
+.quest-reward { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; flex-shrink: 0; position: relative; border: 1px solid #738066; background: #141e27; }
+.quest-reward img { width: 100%; height: 100%; }
+.quest-reward .cooldown { font-size: 12px; }
+.quest-reward small { position: absolute; bottom: 0; right: 1px; color: white; font-size: 10px; background: #000c; }
+.player-bounty { height: 15px; line-height: 15px; margin-bottom: 1px; color: #f1cd77; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.reference-board .player-cell .inventory { grid-area: items; justify-self: start; }
+.reference-board .player-cell .vitals { margin-top: 4px; }
+.player-cell.dead .inventory { filter: grayscale(1); opacity: .6; }
+.player-cell.dead .inventory .items { filter: none; opacity: 1; }
+.player-name-line { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.blue .player-name-line { flex-direction: row-reverse; }
+.player-name-line .player-name { flex: 1; min-width: 0; margin: 0; }
+.player-name-line .ultimate { position: relative; inset: auto; width: 24px; height: 24px; flex: 0 0 24px; box-shadow: none; border-width: 1px; }
+.player-name-line .ultimate > span { font-size: 12px; }
+.player-cell.blue .player-bounty { padding-left: 29px; }
+.player-cell.red .player-bounty { padding-right: 29px; }
+.top-side.red .team-title strong { margin-left: auto; text-align: right; }
+.red .champ-wrap > .level { left: -2px; right: auto; }
+.rune-quest { grid-area: runes; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.reference-board .inventory { width: 222px; }
+.reference-board .regular-items { grid-template-columns: repeat(6, 30px); }
+.reference-board .player-cell .item { width: 30px; height: 30px; }
+.reference-board .vision-score { width: 30px; flex-basis: 30px; }
+.player-cell.dead .rune-quest { filter: grayscale(1); opacity: .6; }
+.sponsor-block { position: absolute; left: 0; bottom: 0; padding: 20px 24px; background: #0b1119; border: 1px solid #39434e; border-top: 3px solid #d5b874; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; overflow: hidden; }
+.sponsor-block > span { font-size: 12px; letter-spacing: 3px; color: #a5b2c1; }
+.sponsor-block > strong { font-size: 34px; letter-spacing: 6px; color: #e3e9f0; }
+.sponsor-block > img { width: 100%; height: 100%; object-fit: contain; }
+/* Duel identity and inventory form one compact card beside the portrait. */
+.duel-board .player-cell { display: grid; grid-template-columns: minmax(0, 1fr) 62px; grid-template-rows: 34px 36px; grid-template-areas: 'info champ' 'items champ'; gap: 6px 12px; padding: 10px 14px; }
+.duel-board .player-cell.red { grid-template-columns: 62px minmax(0, 1fr); grid-template-areas: 'champ info' 'champ items'; }
+.duel-board .champ-wrap { grid-area: champ; }
+.duel-board .player-info { grid-area: info; width: 264px; height: 34px; justify-self: end; min-width: 0; max-width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 14px 20px; grid-template-areas: 'stats bounty' 'stats name'; align-items: center; gap: 0 14px; }
+.duel-board .red .player-info { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'bounty stats' 'name stats'; text-align: left; }
+.duel-board .player-name-line { grid-area: name; }
+.duel-board .player-name { max-width: none; font-size: 16px; }
+.duel-board .player-bounty { grid-area: bounty; padding: 0; height: 14px; margin: 0; }
+.duel-board .red .player-info { justify-self: start; }
+.duel-board .player-stats { grid-area: stats; gap: 12px; margin: 0; font-size: 16px; }
+.duel-board .inventory { width: 264px; justify-self: end; }
+.duel-board .red .inventory { justify-self: start; }
+.duel-board .regular-items { grid-template-columns: repeat(6, 36px); }
+.duel-board .player-cell .item { width: 36px; height: 36px; }
+@container (max-width: 1050px) {
+  .player-cell.blue .inventory { justify-self: end; }
+  .reference-board .player-cell.blue .inventory { justify-self: start; }
+  .reference-board .player-cell.red .inventory { justify-self: end; }
+  .duel-board .player-cell { column-gap: 8px; padding: 9px; grid-template-columns: minmax(0, 1fr) 54px; }
+  .duel-board .player-cell.red { grid-template-columns: 54px minmax(0, 1fr); }
+  .duel-board .inventory { width: 236px; }
+  .duel-board .regular-items { grid-template-columns: repeat(6, 32px); }
+  .duel-board .player-cell .item { width: 32px; height: 32px; }
+  .duel-board .player-info { column-gap: 8px; width: 236px; }
+  .duel-board .player-name { font-size: 14px; }
+  .duel-board .player-stats { gap: 6px; font-size: 13px; }
+  .duel-board .player-cell.red .inventory { justify-self: start; }
+}
+
+.hover-pick .portrait{opacity:.6}.pick.active-pick{outline:2px solid var(--side,var(--blue));outline-offset:-2px}.red .pick.active-pick{outline-color:var(--red)}.pick .pick-status{font-size:11px;letter-spacing:1px;color:var(--muted)}.draft-phase{display:block;font-size:12px;margin-bottom:8px;overflow-wrap:anywhere}.pending-ban{opacity:.5;outline:1px dashed currentColor}.pending-ban .portrait{filter:none}

@@ -1,0 +1,658 @@
+{
+  "description": "Anonymized Jayce form-switch regression fixture; player identities and capture timestamps replaced.",
+  "patch": "16.21",
+  "samples": [
+    {
+      "time": 69,
+      "capturedAt": 0,
+      "connected": true,
+      "side": "blue",
+      "player": {
+        "summoner": "FixturePlayer#TEST",
+        "champion": "Jayce",
+        "level": 3,
+        "alive": true,
+        "respawnIn": 0,
+        "skin": {
+          "id": 0,
+          "name": "Jayce"
+        },
+        "hasBaron": false,
+        "hasElder": false,
+        "abilityStacks": null,
+        "recall": {
+          "active": false,
+          "completesAt": 0,
+          "empowered": false
+        },
+        "teleport": {
+          "active": false,
+          "startedAt": 0,
+          "completesAt": 0,
+          "destination": null
+        },
+        "quest": {
+          "role": null,
+          "complete": false,
+          "progress": 0,
+          "reward": null,
+          "rewardSlot": null
+        },
+        "experience": {
+          "current": 1066,
+          "toNextLevel": 74,
+          "levelSpan": 480
+        },
+        "vitals": {
+          "hp": 931,
+          "maxHp": 931,
+          "resource": {
+            "type": "unknown",
+            "current": 345,
+            "max": 441
+          }
+        },
+        "position": {
+          "x": 6179,
+          "y": -178,
+          "z": 6392
+        },
+        "scoreline": {
+          "kills": 0,
+          "deaths": 0,
+          "assists": 0,
+          "cs": 1,
+          "currentGold": 1474,
+          "totalGold": 1474,
+          "shutdown": 0,
+          "damageToChampions": 0,
+          "totalDamage": 0,
+          "visionScore": 0,
+          "turretsDestroyed": 0,
+          "voidgrubs": 0
+        },
+        "combat": {
+          "armor": 37,
+          "magicResist": 54,
+          "attackDamage": 113,
+          "moveSpeed": 335,
+          "attackRange": 125,
+          "abilityPower": 0,
+          "attackSpeedRatio": 1.144,
+          "critChance": 0,
+          "critDamage": 175,
+          "lethality": 0,
+          "magicPenetration": 0,
+          "armorPenetrationPercent": 0,
+          "magicPenetrationPercent": 0,
+          "tenacity": 0
+        },
+        "spells": [
+          {
+            "slot": "Q",
+            "name": "Jayce Q",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 59.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "W",
+            "name": "Jayce W",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 59.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "E",
+            "name": "Jayce E",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 59.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "R",
+            "name": "Jayce R",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 64.28,
+            "charges": 0,
+            "maxCooldown": 5.22
+          },
+          {
+            "slot": "D",
+            "name": "Flash",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 15,
+            "charges": 0,
+            "maxCooldown": 15
+          },
+          {
+            "slot": "F",
+            "name": "Mark",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 15,
+            "charges": 0,
+            "maxCooldown": 15
+          }
+        ],
+        "passive": null,
+        "items": [
+          {
+            "id": 3177,
+            "slot": 0,
+            "count": 1,
+            "displayName": "Guardian's Blade",
+            "cost": 950,
+            "readyAt": 11.9,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1004,
+            "slot": 1,
+            "count": 1,
+            "displayName": "Faerie Charm",
+            "cost": 200,
+            "readyAt": 15.24,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1042,
+            "slot": 2,
+            "count": 1,
+            "displayName": "Dagger",
+            "cost": 250,
+            "readyAt": 17.68,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2052,
+            "slot": 6,
+            "count": 1,
+            "displayName": "Poro-Snax",
+            "cost": 0,
+            "readyAt": 0,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          }
+        ],
+        "runes": [
+          8128,
+          8139,
+          8140,
+          8135,
+          8014,
+          8009,
+          5008,
+          5008,
+          5001
+        ],
+        "buffs": [
+          {
+            "name": "Hexgate_WarpCD",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "HA_Shop_PlayerBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "CompanionManager",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "ChampionBalanceBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "HowlingAbyssAura",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "ItemPoroSnackInventory",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "SocialBehaviorTrackingBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "MissionsInLUA_Generic",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "challengeschampiontrackerbuff",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JaycePassiveMeleeAttack",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 25059.1
+          },
+          {
+            "name": "JayceIsMelee",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 100058.1
+          },
+          {
+            "name": "?",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "?",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JaycePassive",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JayceRunSpeed",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "jaycepassivehaste",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 59.9
+          },
+          {
+            "name": "JayceStaticFieldPassive",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 25059.1
+          },
+          {
+            "name": "JayceStanceStatManager",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 25059.1
+          },
+          {
+            "name": "jayceshockblastwallsound",
+            "stacks": 1,
+            "startTime": 36,
+            "endTime": 38
+          }
+        ],
+        "goldSources": {
+          "kills": 0,
+          "assists": 0,
+          "monsters": 0,
+          "minions": 1474,
+          "turrets": 0,
+          "passive": 0,
+          "others": 0
+        }
+      }
+    },
+    {
+      "time": 77.1,
+      "capturedAt": 0,
+      "connected": true,
+      "side": "blue",
+      "player": {
+        "summoner": "FixturePlayer#TEST",
+        "champion": "Jayce",
+        "level": 4,
+        "alive": true,
+        "respawnIn": 0,
+        "skin": {
+          "id": 0,
+          "name": "Jayce"
+        },
+        "hasBaron": false,
+        "hasElder": false,
+        "abilityStacks": null,
+        "recall": {
+          "active": false,
+          "completesAt": 0,
+          "empowered": false
+        },
+        "teleport": {
+          "active": false,
+          "startedAt": 0,
+          "completesAt": 0,
+          "destination": null
+        },
+        "quest": {
+          "role": null,
+          "complete": false,
+          "progress": 0,
+          "reward": null,
+          "rewardSlot": null
+        },
+        "experience": {
+          "current": 1172,
+          "toNextLevel": 548,
+          "levelSpan": 580
+        },
+        "vitals": {
+          "hp": 1027,
+          "maxHp": 1027,
+          "resource": {
+            "type": "unknown",
+            "current": 396,
+            "max": 477
+          }
+        },
+        "position": {
+          "x": 6029,
+          "y": -178,
+          "z": 6643
+        },
+        "scoreline": {
+          "kills": 0,
+          "deaths": 0,
+          "assists": 0,
+          "cs": 2,
+          "currentGold": 1545,
+          "totalGold": 1545,
+          "shutdown": 0,
+          "damageToChampions": 0,
+          "totalDamage": 0,
+          "visionScore": 0,
+          "turretsDestroyed": 0,
+          "voidgrubs": 0
+        },
+        "combat": {
+          "armor": 33,
+          "magicResist": 33,
+          "attackDamage": 117,
+          "moveSpeed": 335,
+          "attackRange": 125,
+          "abilityPower": 0,
+          "attackSpeedRatio": 1.168,
+          "critChance": 0,
+          "critDamage": 175,
+          "lethality": 0,
+          "magicPenetration": 0,
+          "armorPenetrationPercent": 0,
+          "magicPenetrationPercent": 0,
+          "tenacity": 0
+        },
+        "spells": [
+          {
+            "slot": "Q",
+            "name": "Jayce Q",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 77.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "W",
+            "name": "Jayce W",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 77.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "E",
+            "name": "Jayce E",
+            "scriptName": "",
+            "level": 2,
+            "readyAt": 77.06,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          {
+            "slot": "R",
+            "name": "Jayce R",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 82.28,
+            "charges": 0,
+            "maxCooldown": 5.22
+          },
+          {
+            "slot": "D",
+            "name": "Flash",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 15,
+            "charges": 0,
+            "maxCooldown": 15
+          },
+          {
+            "slot": "F",
+            "name": "Mark",
+            "scriptName": "",
+            "level": 1,
+            "readyAt": 15,
+            "charges": 0,
+            "maxCooldown": 15
+          }
+        ],
+        "passive": null,
+        "items": [
+          {
+            "id": 3177,
+            "slot": 0,
+            "count": 1,
+            "displayName": "Guardian's Blade",
+            "cost": 950,
+            "readyAt": 11.9,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1004,
+            "slot": 1,
+            "count": 1,
+            "displayName": "Faerie Charm",
+            "cost": 200,
+            "readyAt": 15.24,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1042,
+            "slot": 2,
+            "count": 1,
+            "displayName": "Dagger",
+            "cost": 250,
+            "readyAt": 17.68,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2052,
+            "slot": 6,
+            "count": 1,
+            "displayName": "Poro-Snax",
+            "cost": 0,
+            "readyAt": 0,
+            "maxCooldown": 0,
+            "charges": 0,
+            "stacks": 0
+          }
+        ],
+        "runes": [
+          8128,
+          8139,
+          8140,
+          8135,
+          8014,
+          8009,
+          5008,
+          5008,
+          5001
+        ],
+        "buffs": [
+          {
+            "name": "Hexgate_WarpCD",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "HA_Shop_PlayerBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "CompanionManager",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "ChampionBalanceBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "HowlingAbyssAura",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "ItemPoroSnackInventory",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "SocialBehaviorTrackingBuff",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "MissionsInLUA_Generic",
+            "stacks": 1,
+            "startTime": 0,
+            "endTime": 25000
+          },
+          {
+            "name": "challengeschampiontrackerbuff",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JaycePassiveRangedAttack",
+            "stacks": 1,
+            "startTime": 77.1,
+            "endTime": 25077.1
+          },
+          {
+            "name": "jaycepassivehaste",
+            "stacks": 1,
+            "startTime": 77.1,
+            "endTime": 77.8
+          },
+          {
+            "name": "?",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "?",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JaycePassive",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JayceRunSpeed",
+            "stacks": 1,
+            "startTime": 0.1,
+            "endTime": 25000.1
+          },
+          {
+            "name": "JayceStanceStatManager",
+            "stacks": 1,
+            "startTime": 77.1,
+            "endTime": 25077.1
+          },
+          {
+            "name": "JayceStaticFieldPassive",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 25059.1
+          },
+          {
+            "name": "JayceStanceStatManager",
+            "stacks": 1,
+            "startTime": 59.1,
+            "endTime": 25059.1
+          },
+          {
+            "name": "jayceshockblastwallsound",
+            "stacks": 1,
+            "startTime": 36,
+            "endTime": 38
+          }
+        ],
+        "goldSources": {
+          "kills": 0,
+          "assists": 0,
+          "monsters": 0,
+          "minions": 1545,
+          "turrets": 0,
+          "passive": 0,
+          "others": 0
+        }
+      }
+    }
+  ]
+}

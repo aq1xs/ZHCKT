@@ -1,0 +1,79 @@
+/* Resource colors shared by the duel and team HUDs. */
+.vitals .resource-mana > i { background: #3b91e5; }
+.vitals .resource-energy > i { background: #f5d44c; }
+.vitals .resource-fury > i { background: #e34e43; }
+.vitals .resource-rage > i { background: #f0b847; }
+.vitals .resource-heat > i { background: #ec9a3c; }
+.vitals .resource-grit > i { background: #e4dbc4; }
+.vitals .resource-flow > i { background: #d8e7ef; }
+.vitals .resource-shield > i { background: #c0cbd8; }
+.vitals .resource-ferocity > i { background: #edb14d; }
+.vitals .resource-courage > i { background: #e87543; }
+.vitals .resource-bloodwell > i { background: #a72d45; }
+.vitals .resource-crimsonrush > i { background: #de3656; }
+.vitals .resource-unknown > i { background: #87939e; }
+.vitals .resource-ammo > i { background: #d4be8a; }
+.vitals .resource-moonlight > i { background: #a9a0e6; }
+.vitals .resource-other > i { background: #87939e; }
+.compact-duel-board { position: absolute; width: 800px; bottom: var(--bottom); left: 50%; transform: translateX(-50%) scale(var(--scale)); transform-origin: bottom center; display: grid; grid-template-columns: 1fr 1fr; background: #090f18f7; border: 1px solid #48525e; box-shadow: 0 5px 22px #0005; }
+.duel-half { min-width: 0; padding: 10px 12px 9px; border-top: 2px solid var(--side); background: linear-gradient(90deg, color-mix(in srgb,var(--side) 6%,transparent),transparent); }
+.duel-half.red { border-left: 1px solid #606772; background: linear-gradient(-90deg, color-mix(in srgb,var(--side) 6%,transparent),transparent); }
+.duel-loadout { display: flex; align-items: center; gap: 10px; height: 36px; }
+.red .duel-loadout { flex-direction: row-reverse; }
+.compact-duel-board .inventory { width: 220px; }
+.compact-duel-board .items { display: flex; gap: 3px; direction: ltr; }
+.compact-duel-board .blue .items { flex-direction: row-reverse; }
+.compact-duel-board .regular-items { display: grid; grid-template-columns: repeat(6,29px); gap: 3px; }
+.compact-duel-board .blue .regular-items { direction: rtl; }
+.compact-duel-board .item { width: 29px; height: 29px; }
+.compact-duel-board .trinket-slot { border-color: #ab9d6a; }
+.compact-duel-board .item .cooldown { font-size: 15px; }
+.compact-duel-board .portrait { width: 34px; height: 34px; }
+.compact-duel-board .level { font-size: 11px; line-height: 12px; min-width: 15px; }
+.compact-duel-board .death-timer { font-size: 17px; }
+.duel-cs { display: flex; align-items: baseline; justify-content: center; gap: 5px; flex: 1; min-width: 55px; color: #e9dcae; }
+.duel-cs b { font-size: 23px; line-height: 1; }
+.duel-cs small { font-size: 10px; color: #9fabb8; }
+.duel-build { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 10px; }
+.red .duel-build { flex-direction: row-reverse; }
+.duel-build.without-runes { justify-content: center; }
+.duel-runes { width: 138px; flex: 0 0 138px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 42px 29px 29px; gap: 3px 5px; }
+.duel-primary, .duel-secondary { display: contents; }
+.duel-keystone { grid-column: 1; grid-row: 1; display: flex; justify-content: center; align-items: center; }
+.duel-keystone .duel-rune { width: 42px; height: 42px; }
+.duel-primary-minors { grid-column: 1; grid-row: 2 / 4; display: flex; flex-wrap: wrap; justify-content: center; align-content: start; gap: 3px; }
+.duel-secondary-path { grid-column: 2; grid-row: 1; display: flex; align-items: center; justify-content: center; }
+.duel-secondary-path .duel-rune { width: 32px; height: 32px; }
+.duel-secondary-minors { grid-column: 2; grid-row: 2; display: flex; justify-content: center; gap: 3px; }
+.duel-rune { display: inline-flex; width: 27px; height: 27px; align-items: center; justify-content: center; }
+.duel-rune img { width: 100%; height: 100%; object-fit: contain; }
+.duel-shards { grid-column: 2; grid-row: 3; display: flex; align-items: center; justify-content: center; gap: 2px; }
+.duel-shards span { display: flex; align-items: center; justify-content: center; width: 21px; height: 24px; }
+.compact-duel-board .champ-wrap .level { display: none; }
+.duel-shards img { width: 18px; height: 18px; object-fit: contain; }
+.duel-runes { direction: ltr; }
+.duel-rune img { direction: ltr; }
+.empty-runes { text-align: center; color: #8595a6; font-size: 10px; line-height: 1.7; letter-spacing: 1px; height: 94px; justify-content: center; }
+.duel-skills { flex: 1; min-width: 0; }
+.compact-duel-board .ability-row, .compact-duel-board .ability-row.blue { padding: 0; display: block; }
+.compact-duel-board .ability-label { display: none; }
+.compact-duel-board .ability-slots { display: flex; gap: 9px; justify-content: center; }
+.compact-duel-board .ability { width: 43px; height: 43px; }
+.compact-duel-board .ability-wrap { gap: 6px; }
+.compact-duel-board .ability .cooldown { font-size: 20px; }
+.compact-duel-board .ability .charge-refill { inset: auto 0 0 auto; padding: 1px 3px; background: #08131ce6; font-size: 12px; }
+.ability-charges, .ability-recast { position: absolute; right: 1px; top: 1px; padding: 1px 3px; font-size: 11px; line-height: 13px; background: #08131cef; color: #f4d88c; border-radius: 2px; }
+.compact-duel-board .ability-key { width: 14px; font-size: 10px; left: 0; top: 0; }
+.compact-duel-board .ability-rank { gap: 2px; }
+.compact-duel-board .ability-rank i { width: 6px; }
+.duel-kda { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 11px; border-top: 1px solid #ffffff14; padding-top: 6px; }
+.red .duel-kda { flex-direction: row-reverse; }
+.duel-kda span { font-size: 9px; letter-spacing: 1px; color: #8c9bab; }
+.duel-kda b { font-size: 15px; font-weight: 600; color: #dce6ef; }
+.duel-half.dead .inventory, .duel-half.dead .duel-runes, .duel-half.dead .ability img { filter: grayscale(1); opacity: .6; }
+/* Solo draft has player identities and score, with no team crests. */
+.duel-draft .draft-matchup { grid-template-columns: 1fr; gap: 9px; margin-top: 22px; }
+.duel-draft .draft-participant strong { font-size: 17px; color: var(--side); }
+.duel-draft .draft-versus { font-size: 10px; }
+.duel-draft .draft-clock { margin-top: 16px; }
+.duel-draft .duel-aram { min-height: 80px; }

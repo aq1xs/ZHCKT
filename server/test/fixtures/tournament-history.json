@@ -1,0 +1,419 @@
+{
+  "id": "fixture-cup",
+  "name": "Fixture Cup",
+  "date": "2000-01-01",
+  "status": "done",
+  "players": [
+    {
+      "id": "player-1",
+      "nick": "Player 1",
+      "name": "Fixture 1"
+    },
+    {
+      "id": "player-2",
+      "nick": "Player 2",
+      "name": "Fixture 2"
+    },
+    {
+      "id": "player-3",
+      "nick": "Player 3",
+      "name": "Fixture 3"
+    },
+    {
+      "id": "player-4",
+      "nick": "Player 4",
+      "name": "Fixture 4"
+    },
+    {
+      "id": "player-5",
+      "nick": "Player 5",
+      "name": "Fixture 5"
+    },
+    {
+      "id": "player-6",
+      "nick": "Player 6",
+      "name": "Fixture 6"
+    },
+    {
+      "id": "player-7",
+      "nick": "Player 7",
+      "name": "Fixture 7"
+    },
+    {
+      "id": "player-8",
+      "nick": "Player 8",
+      "name": "Fixture 8"
+    }
+  ],
+  "matches": [
+    {
+      "code": "M01",
+      "side": "up",
+      "round": "1/4",
+      "bo": 3,
+      "a": "player-1",
+      "b": "player-2",
+      "games": [
+        {
+          "a": "Camille",
+          "b": "Jax",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Gragas",
+          "b": "Xin Zhao",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M02",
+      "side": "up",
+      "round": "1/4",
+      "bo": 3,
+      "a": "player-3",
+      "b": "player-4",
+      "games": [
+        {
+          "a": "Pantheon",
+          "b": "LeBlanc",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Braum",
+          "b": "Caitlyn",
+          "winner": "b",
+          "by": "tower"
+        }
+      ]
+    },
+    {
+      "code": "M03",
+      "side": "up",
+      "round": "1/4",
+      "bo": 3,
+      "a": "player-5",
+      "b": "player-6",
+      "games": [
+        {
+          "a": "Xerath",
+          "b": "Irelia",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Briar",
+          "b": "Zoe",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Shaco",
+          "b": "Yone",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M04",
+      "side": "up",
+      "round": "1/4",
+      "bo": 3,
+      "a": "player-7",
+      "b": "player-8",
+      "games": [
+        {
+          "a": "Pantheon",
+          "b": "Locke",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Darius",
+          "b": "Kha'Zix",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Darius",
+          "b": "Kindred",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M05",
+      "side": "up",
+      "round": "1/2",
+      "bo": 3,
+      "a": "player-1",
+      "b": "player-4",
+      "games": [
+        {
+          "a": "Elise",
+          "b": "Caitlyn",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Fiora",
+          "b": "Caitlyn",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M06",
+      "side": "up",
+      "round": "1/2",
+      "bo": 3,
+      "a": "player-6",
+      "b": "player-7",
+      "games": [
+        {
+          "a": "Zed",
+          "b": "Darius",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "LeBlanc",
+          "b": "Darius",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M07",
+      "side": "up",
+      "round": "Финал верхней",
+      "bo": 3,
+      "a": "player-1",
+      "b": "player-6",
+      "games": [
+        {
+          "a": "K'Sante",
+          "b": "LeBlanc",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Sylas",
+          "b": "Jax",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Jayce",
+          "b": "Zed",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M08",
+      "side": "low",
+      "round": "Раунд 1",
+      "bo": 3,
+      "a": "player-5",
+      "b": "player-8",
+      "games": [
+        {
+          "a": "Tristana",
+          "b": "Hecarim",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Garen",
+          "b": "Nunu & Willump",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Briar",
+          "b": "Kalista",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M09",
+      "side": "low",
+      "round": "Раунд 1",
+      "bo": 3,
+      "a": "player-2",
+      "b": "player-3",
+      "games": [
+        {
+          "a": "Jax",
+          "b": "Malphite",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Master Yi",
+          "b": "Tahm Kench",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M10",
+      "side": "low",
+      "round": "Раунд 2",
+      "bo": 3,
+      "a": "player-4",
+      "b": "player-8",
+      "games": [
+        {
+          "a": "Yasuo",
+          "b": "LeBlanc",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Yasuo",
+          "b": "Kha'Zix",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M11",
+      "side": "low",
+      "round": "Раунд 2",
+      "bo": 3,
+      "a": "player-7",
+      "b": "player-2",
+      "games": [
+        {
+          "a": "Darius",
+          "b": "Master Yi",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "Darius",
+          "b": "Volibear",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M12",
+      "side": "low",
+      "round": "Раунд 3",
+      "bo": 3,
+      "a": "player-8",
+      "b": "player-2",
+      "games": [
+        {
+          "a": "Kha'Zix",
+          "b": "Wukong",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "LeBlanc",
+          "b": "Jax",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M13",
+      "side": "low",
+      "round": "Финал нижней",
+      "bo": 3,
+      "a": "player-1",
+      "b": "player-8",
+      "games": [
+        {
+          "a": "Sylas",
+          "b": "Kha'Zix",
+          "winner": "a",
+          "by": "cs"
+        },
+        {
+          "a": "Gragas",
+          "b": "Locke",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M14",
+      "side": "gf",
+      "round": "Гранд-финал",
+      "bo": 5,
+      "a": "player-6",
+      "b": "player-1",
+      "from": [
+        "W7",
+        "W13"
+      ],
+      "games": [
+        {
+          "a": "LeBlanc",
+          "b": "Sylas",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "LeBlanc",
+          "b": "Fizz",
+          "winner": "b",
+          "by": "fb"
+        },
+        {
+          "a": "LeBlanc",
+          "b": "Camille",
+          "winner": "b",
+          "by": "fb"
+        }
+      ]
+    },
+    {
+      "code": "M15",
+      "side": "gf",
+      "round": "Реванш",
+      "bo": 3,
+      "a": "player-1",
+      "b": "player-6",
+      "from": [
+        "W14",
+        "L14"
+      ],
+      "onlyIf": "lower-wins-gf",
+      "games": [
+        {
+          "a": "Gragas",
+          "b": "LeBlanc",
+          "winner": "a",
+          "by": "fb"
+        },
+        {
+          "a": "Sylas",
+          "b": "Zed",
+          "winner": "a",
+          "by": "fb"
+        }
+      ]
+    }
+  ]
+}

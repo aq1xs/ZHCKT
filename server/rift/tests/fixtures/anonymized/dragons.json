@@ -1,0 +1,7198 @@
+{
+  "schema": "riftbroadcast/snapshot@1",
+  "capturedAt": 0,
+  "game": {
+    "time": 2121.4,
+    "clock": "35:21",
+    "state": "running",
+    "patch": "16.19",
+    "mode": "CLASSIC"
+  },
+  "teams": {
+    "blue": {
+      "teamId": 100,
+      "kills": 49,
+      "deaths": 41,
+      "assists": 77,
+      "gold": 75971,
+      "turretsDestroyed": 9,
+      "voidgrubs": 0,
+      "heralds": 0,
+      "barons": 0,
+      "hasBaron": false,
+      "hasElder": false,
+      "objectiveBounties": {
+        "active": false,
+        "dragon": 0,
+        "herald": 0,
+        "elder": 0,
+        "baron": 0,
+        "voidgrub": 0,
+        "turretOuter": 0,
+        "turretInner": 0
+      },
+      "powerplay": {
+        "baron": {
+          "active": false,
+          "goldDifference": 0,
+          "killDifference": 0,
+          "remaining": 0
+        },
+        "elder": {
+          "active": false,
+          "goldDifference": 0,
+          "killDifference": 0,
+          "remaining": 0
+        }
+      },
+      "players": [
+        {
+          "summoner": "Player1#TEST",
+          "champion": "Garen",
+          "level": 20,
+          "alive": false,
+          "respawnIn": 4.9,
+          "skin": {
+            "id": 6,
+            "name": "Steel Legion Garen"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Top",
+            "complete": true,
+            "progress": 1,
+            "reward": "Unleashed Teleport",
+            "rewardSlot": {
+              "content": "Unleashed Teleport",
+              "itemId": null,
+              "itemName": null,
+              "readyAt": 1929.08,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 24401,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 0,
+            "maxHp": 4017,
+            "resource": {
+              "type": "none",
+              "current": 0,
+              "max": 0
+            }
+          },
+          "position": {
+            "x": 11462,
+            "y": 50,
+            "z": 1808
+          },
+          "scoreline": {
+            "kills": 10,
+            "deaths": 7,
+            "assists": 11,
+            "cs": 257,
+            "currentGold": 2279,
+            "totalGold": 16879,
+            "shutdown": 0,
+            "damageToChampions": 25040,
+            "totalDamage": 191491,
+            "visionScore": 36.1,
+            "turretsDestroyed": 4,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 157,
+            "magicResist": 92,
+            "attackDamage": 206,
+            "moveSpeed": 453,
+            "attackRange": 175,
+            "abilityPower": 0,
+            "attackSpeedRatio": 2.718,
+            "critChance": 50,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 30,
+            "magicPenetrationPercent": 0,
+            "tenacity": 20
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Garen Q",
+              "scriptName": "GarenQ",
+              "level": 5,
+              "readyAt": 2070.92,
+              "charges": 0,
+              "maxCooldown": 7.27
+            },
+            {
+              "slot": "W",
+              "name": "Garen W",
+              "scriptName": "GarenW",
+              "level": 5,
+              "readyAt": 2069.04,
+              "charges": 0,
+              "maxCooldown": 10.91
+            },
+            {
+              "slot": "E",
+              "name": "Garen E",
+              "scriptName": "GarenE",
+              "level": 5,
+              "readyAt": 2070.82,
+              "charges": 0,
+              "maxCooldown": 5.45
+            },
+            {
+              "slot": "R",
+              "name": "Garen R",
+              "scriptName": "GarenR",
+              "level": 3,
+              "readyAt": 1920.67,
+              "charges": 0,
+              "maxCooldown": 0
+            },
+            {
+              "slot": "D",
+              "name": "Ignite",
+              "scriptName": "SummonerDot",
+              "level": 1,
+              "readyAt": 2243.58,
+              "charges": 0,
+              "maxCooldown": 180
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2359.44,
+              "charges": 0,
+              "maxCooldown": 300
+            }
+          ],
+          "passive": {
+            "name": "GarenPassive",
+            "level": 1,
+            "readyAt": 2073.78,
+            "charges": 0,
+            "maxCooldown": 8
+          },
+          "items": [
+            {
+              "id": 3046,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Phantom Dancer",
+              "cost": 950,
+              "readyAt": 1929.08,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 6631,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Stridebreaker",
+              "cost": 750,
+              "readyAt": 2076.7,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3033,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Mortal Reminder",
+              "cost": 150,
+              "readyAt": 1929.08,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3053,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Sterak's Gage",
+              "cost": 775,
+              "readyAt": 2151.1,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3009,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Boots of Swiftness",
+              "cost": 700,
+              "readyAt": 1929.08,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3742,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Dead Man's Plate",
+              "cost": 900,
+              "readyAt": 2071.56,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3340,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Stealth Ward",
+              "cost": 0,
+              "readyAt": 1929.08,
+              "maxCooldown": 0,
+              "charges": 2,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8230,
+            8224,
+            8234,
+            8236,
+            8444,
+            8446,
+            5008,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "6631",
+              "stacks": 1,
+              "startTime": 747.9,
+              "endTime": 25747.9
+            },
+            {
+              "name": "sr_2026_s1_demolishready",
+              "stacks": 1,
+              "startTime": 1844.9,
+              "endTime": 26844.9
+            },
+            {
+              "name": "3053",
+              "stacks": 1,
+              "startTime": 1890.9,
+              "endTime": 26890.9
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Top_QuestCompleted",
+              "stacks": 1,
+              "startTime": 692.4,
+              "endTime": 25692.4
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "dragonbufffire",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "SRX_DragonBuffInfernal",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "GarenWPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "GarenPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "garenpassiveheal",
+              "stacks": 1,
+              "startTime": 2073.8,
+              "endTime": 27073.8
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "3033",
+              "stacks": 1,
+              "startTime": 1513.4,
+              "endTime": 26513.4
+            },
+            {
+              "name": "garenqhaste",
+              "stacks": 1,
+              "startTime": 1968.8,
+              "endTime": 1972.4
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2065.8,
+              "endTime": 2069.8
+            },
+            {
+              "name": "garenpassiveheal",
+              "stacks": 1,
+              "startTime": 2013.9,
+              "endTime": 27013.9
+            },
+            {
+              "name": "S6Test_RegionRules",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "GarenW",
+              "stacks": 3,
+              "startTime": 2058.1,
+              "endTime": 2062.1
+            },
+            {
+              "name": "ExaltedWithBaronNashorVFX",
+              "stacks": 1,
+              "startTime": 1975.5,
+              "endTime": 101974.5
+            },
+            {
+              "name": "dragonbuffhextech",
+              "stacks": 2,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "samiraptracker",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "LevelScriptCloneListener",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "SRX_DragonBuffHextech",
+              "stacks": 1,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "Homeguards2026_LaneVFX_PlayerBuff",
+              "stacks": 1,
+              "startTime": 2024.5,
+              "endTime": 27024.5
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2063.6,
+              "endTime": 2072.5
+            },
+            {
+              "name": "blessingofthelizardelderslow",
+              "stacks": 1,
+              "startTime": 2065.8,
+              "endTime": 2068.2
+            },
+            {
+              "name": "srhomeguardspeed",
+              "stacks": 1,
+              "startTime": 2015.9,
+              "endTime": 27015.9
+            },
+            {
+              "name": "baronbacksidestun",
+              "stacks": 1,
+              "startTime": 1972.9,
+              "endTime": 1973.3
+            },
+            {
+              "name": "3071blackcleavershred",
+              "stacks": 1,
+              "startTime": 2065.8,
+              "endTime": 2071.8
+            },
+            {
+              "name": "briarqshred",
+              "stacks": 1,
+              "startTime": 2062.9,
+              "endTime": 2067.9
+            },
+            {
+              "name": "briarpbleed",
+              "stacks": 1,
+              "startTime": 2065.8,
+              "endTime": 2070.8
+            },
+            {
+              "name": "6631Active",
+              "stacks": 1,
+              "startTime": 2061.9,
+              "endTime": 2064.9
+            },
+            {
+              "name": "?",
+              "stacks": 2,
+              "startTime": 2063.6,
+              "endTime": 2067.6
+            },
+            {
+              "name": "Burning",
+              "stacks": 1,
+              "startTime": 2065.8,
+              "endTime": 2068.8
+            },
+            {
+              "name": "3053shield",
+              "stacks": 1,
+              "startTime": 2061.1,
+              "endTime": 2065.6
+            },
+            {
+              "name": "briarqshred",
+              "stacks": 1,
+              "startTime": 2057.3,
+              "endTime": 2062.3
+            },
+            {
+              "name": "GarenQ",
+              "stacks": 1,
+              "startTime": 2059.1,
+              "endTime": 2063.6
+            },
+            {
+              "name": "AuroraQReturnMissile",
+              "stacks": 3,
+              "startTime": 2058.8,
+              "endTime": 2059.3
+            },
+            {
+              "name": "AuroraE",
+              "stacks": 1,
+              "startTime": 2058.5,
+              "endTime": 2058.8
+            }
+          ]
+        },
+        {
+          "summoner": "Player2#TEST",
+          "champion": "Nunu & Willump",
+          "level": 18,
+          "alive": false,
+          "respawnIn": 19.5,
+          "skin": {
+            "id": 26,
+            "name": "Nunu & Beelump"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Jungle",
+            "complete": true,
+            "progress": 1,
+            "reward": "Primal Smite",
+            "rewardSlot": null
+          },
+          "experience": {
+            "current": 21739,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 0,
+            "maxHp": 2770,
+            "resource": {
+              "type": "unknown",
+              "current": 728,
+              "max": 994
+            }
+          },
+          "position": {
+            "x": 7010,
+            "y": 52,
+            "z": 6210
+          },
+          "scoreline": {
+            "kills": 16,
+            "deaths": 5,
+            "assists": 19,
+            "cs": 218,
+            "currentGold": 2133,
+            "totalGold": 18383,
+            "shutdown": 0,
+            "damageToChampions": 49259,
+            "totalDamage": 323485,
+            "visionScore": 35.7,
+            "turretsDestroyed": 0,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 112,
+            "magicResist": 67,
+            "attackDamage": 100,
+            "moveSpeed": 456,
+            "attackRange": 125,
+            "abilityPower": 526,
+            "attackSpeedRatio": 1.483,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 30,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 0
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Nunu Q",
+              "scriptName": "NunuQ",
+              "level": 5,
+              "readyAt": 2086.47,
+              "charges": 0,
+              "maxCooldown": 6.92
+            },
+            {
+              "slot": "W",
+              "name": "Nunu W",
+              "scriptName": "NunuW",
+              "level": 5,
+              "readyAt": 2090.7,
+              "charges": 0,
+              "maxCooldown": 10.77
+            },
+            {
+              "slot": "E",
+              "name": "Nunu E",
+              "scriptName": "NunuE",
+              "level": 5,
+              "readyAt": 2078.28,
+              "charges": 0,
+              "maxCooldown": 7.69
+            },
+            {
+              "slot": "R",
+              "name": "Nunu R",
+              "scriptName": "NunuR",
+              "level": 3,
+              "readyAt": 2145.74,
+              "charges": 0,
+              "maxCooldown": 69.23
+            },
+            {
+              "slot": "D",
+              "name": "Primal Smite",
+              "scriptName": "SummonerSmiteAvatarUtility",
+              "level": 1,
+              "readyAt": 1990.54,
+              "charges": 2,
+              "maxCooldown": 15
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2375.19,
+              "charges": 0,
+              "maxCooldown": 300
+            }
+          ],
+          "passive": {
+            "name": "NunuPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 3041,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Mejai's Soulstealer",
+              "cost": 1150,
+              "readyAt": 2053.06,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3152,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Hextech Rocketbelt",
+              "cost": 350,
+              "readyAt": 2118.82,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 4646,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Stormsurge",
+              "cost": 800,
+              "readyAt": 2098.02,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3009,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Boots of Swiftness",
+              "cost": 700,
+              "readyAt": 2053.06,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 4645,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Shadowflame",
+              "cost": 900,
+              "readyAt": 2053.06,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3089,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Rabadon's Deathcap",
+              "cost": 1100,
+              "readyAt": 2053.06,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3340,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Stealth Ward",
+              "cost": 0,
+              "readyAt": 2053.06,
+              "maxCooldown": 0,
+              "charges": 2,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8128,
+            8126,
+            8140,
+            8105,
+            8236,
+            8224,
+            5008,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "puppyfoodtimerbuff",
+              "stacks": 1,
+              "startTime": 90.3,
+              "endTime": 25090.3
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "ElixirOfSorcery",
+              "stacks": 1,
+              "startTime": 2053.1,
+              "endTime": 2233.1
+            },
+            {
+              "name": "jungleitemfirstupgrade",
+              "stacks": 1,
+              "startTime": 412.2,
+              "endTime": 25412.2
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "PuppyFoodBuff",
+              "stacks": 1,
+              "startTime": 150.5,
+              "endTime": 25150.5
+            },
+            {
+              "name": "jungleitemsecondupgrade",
+              "stacks": 1,
+              "startTime": 934.8,
+              "endTime": 25934.8
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "rolerules_jungle",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "avatarbuffutility",
+              "stacks": 1,
+              "startTime": 934.8,
+              "endTime": 25934.8
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemangelofmercydebuffally",
+              "stacks": 1,
+              "startTime": 2075.9,
+              "endTime": 2083.9
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbufffire",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "avatarbuffoffensiveburn",
+              "stacks": 1,
+              "startTime": 2078.5,
+              "endTime": 2082.5
+            },
+            {
+              "name": "SmiteDamageTrackerAvatar",
+              "stacks": 1,
+              "startTime": 934.8,
+              "endTime": 25934.8
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "NunuPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Jungle_QuestCompleted",
+              "stacks": 1,
+              "startTime": 934.8,
+              "endTime": 25934.8
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "dragonbuffhextech",
+              "stacks": 2,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "SRX_DragonBuffInfernal",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "itemglory",
+              "stacks": 1,
+              "startTime": 2035.1,
+              "endTime": 27035.1
+            },
+            {
+              "name": "samiraptracker",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "SRX_DragonBuffHextech",
+              "stacks": 1,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "sr_2026_s1_rolebound_junglebuff",
+              "stacks": 1,
+              "startTime": 934.8,
+              "endTime": 25934.8
+            },
+            {
+              "name": "itemglory",
+              "stacks": 1,
+              "startTime": 260.5,
+              "endTime": 25260.5
+            },
+            {
+              "name": "2065activemovespeed",
+              "stacks": 1,
+              "startTime": 2063.6,
+              "endTime": 2067.6
+            },
+            {
+              "name": "puppycontrollerbuff",
+              "stacks": 1,
+              "startTime": 6.1,
+              "endTime": 25006.1
+            },
+            {
+              "name": "BriarRVictim",
+              "stacks": 5,
+              "startTime": 2076.5,
+              "endTime": 27076.5
+            },
+            {
+              "name": "itemjunglespecialxp",
+              "stacks": 1,
+              "startTime": 6.1,
+              "endTime": 25006.1
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 2074.7,
+              "endTime": 2078.7
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 1987.2,
+              "endTime": 1988.2
+            },
+            {
+              "name": "4645",
+              "stacks": 1,
+              "startTime": 1722.5,
+              "endTime": 26722.5
+            },
+            {
+              "name": "VarusWDebuff",
+              "stacks": 2,
+              "startTime": 2080,
+              "endTime": 2086
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "exaltedwithbaronnashor",
+              "stacks": 1,
+              "startTime": 1975.5,
+              "endTime": 2155.5
+            },
+            {
+              "name": "item3153botrkstacks",
+              "stacks": 1,
+              "startTime": 2078.7,
+              "endTime": 2084.7
+            },
+            {
+              "name": "briarpbleed",
+              "stacks": 1,
+              "startTime": 2078.7,
+              "endTime": 2083.7
+            },
+            {
+              "name": "3870bubbleblue",
+              "stacks": 1,
+              "startTime": 2068.5,
+              "endTime": 2071.5
+            },
+            {
+              "name": "MilioR",
+              "stacks": 1,
+              "startTime": 1992,
+              "endTime": 1995
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 1985.6,
+              "endTime": 1989.6
+            },
+            {
+              "name": "slow",
+              "stacks": 1,
+              "startTime": 2078.5,
+              "endTime": 2081.5
+            },
+            {
+              "name": "3071blackcleavershred",
+              "stacks": 1,
+              "startTime": 2080.2,
+              "endTime": 2086.2
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2080,
+              "endTime": 2084
+            },
+            {
+              "name": "Burning",
+              "stacks": 1,
+              "startTime": 2078.7,
+              "endTime": 2081.7
+            },
+            {
+              "name": "Stun",
+              "stacks": 3,
+              "startTime": 2079.9,
+              "endTime": 2080
+            },
+            {
+              "name": "3870bubbleblue",
+              "stacks": 1,
+              "startTime": 2080.2,
+              "endTime": 2080.7
+            },
+            {
+              "name": "nunupbloodboil",
+              "stacks": 1,
+              "startTime": 2079.9,
+              "endTime": 2087.5
+            }
+          ]
+        },
+        {
+          "summoner": "Player3#TEST",
+          "champion": "Lucian",
+          "level": 17,
+          "alive": false,
+          "respawnIn": 15.8,
+          "skin": {
+            "id": 8,
+            "name": "High Noon Lucian"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Mid",
+            "complete": true,
+            "progress": 1,
+            "reward": "Tier 3 Boots",
+            "rewardSlot": null
+          },
+          "experience": {
+            "current": 17538,
+            "toNextLevel": 822,
+            "levelSpan": 1880
+          },
+          "vitals": {
+            "hp": 0,
+            "maxHp": 2558,
+            "resource": {
+              "type": "unknown",
+              "current": 921,
+              "max": 996
+            }
+          },
+          "position": {
+            "x": 6755,
+            "y": 49,
+            "z": 4699
+          },
+          "scoreline": {
+            "kills": 7,
+            "deaths": 10,
+            "assists": 9,
+            "cs": 225,
+            "currentGold": 1190,
+            "totalGold": 13415,
+            "shutdown": 0,
+            "damageToChampions": 21894,
+            "totalDamage": 149889,
+            "visionScore": 16.9,
+            "turretsDestroyed": 1,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 99,
+            "magicResist": 50,
+            "attackDamage": 94,
+            "moveSpeed": 406,
+            "attackRange": 500,
+            "abilityPower": 0,
+            "attackSpeedRatio": 1.993,
+            "critChance": 90,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 35,
+            "magicPenetrationPercent": 0,
+            "tenacity": 0
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Lucian Q",
+              "scriptName": "LucianQ",
+              "level": 5,
+              "readyAt": 2069.96,
+              "charges": 0,
+              "maxCooldown": 0
+            },
+            {
+              "slot": "W",
+              "name": "Lucian W",
+              "scriptName": "LucianW",
+              "level": 4,
+              "readyAt": 2074.36,
+              "charges": 0,
+              "maxCooldown": 7.33
+            },
+            {
+              "slot": "E",
+              "name": "Lucian E",
+              "scriptName": "LucianE",
+              "level": 5,
+              "readyAt": 2088.81,
+              "charges": 0,
+              "maxCooldown": 9.33
+            },
+            {
+              "slot": "R",
+              "name": "Lucian R",
+              "scriptName": "LucianR",
+              "level": 3,
+              "readyAt": 2135.6,
+              "charges": 0,
+              "maxCooldown": 60
+            },
+            {
+              "slot": "D",
+              "name": "Unleashed Teleport",
+              "scriptName": "S12_SummonerTeleportUpgrade",
+              "level": 1,
+              "readyAt": 1920.67,
+              "charges": 0,
+              "maxCooldown": 0
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2320.19,
+              "charges": 0,
+              "maxCooldown": 250
+            }
+          ],
+          "passive": {
+            "name": "LucianPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 3508,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Essence Reaver",
+              "cost": 500,
+              "readyAt": 2071.46,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3171,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Crimson Lucidity",
+              "cost": 0,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 1018,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Cloak of Agility",
+              "cost": 600,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3036,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Lord Dominik's Regards",
+              "cost": 550,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 6675,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Navori Flickerblade",
+              "cost": 950,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 1038,
+              "slot": 5,
+              "count": 1,
+              "displayName": "B. F. Sword",
+              "cost": 1300,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3363,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Farsight Alteration",
+              "cost": 0,
+              "readyAt": 2049.23,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8005,
+            8009,
+            9103,
+            8014,
+            8345,
+            8304,
+            5005,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "2422",
+              "stacks": 1,
+              "startTime": 807.6,
+              "endTime": 25807.6
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "dragonbufffire",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "SRX_DragonBuffInfernal",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "6675",
+              "stacks": 1,
+              "startTime": 1210.9,
+              "endTime": 26210.9
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "LucianPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "lucianpassiveareatrigger",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "lucianpassiveshared",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "3171speed",
+              "stacks": 1,
+              "startTime": 2073,
+              "endTime": 2077
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "GlobalRecallFacingSouth",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "LucianRunCycleManager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "slow",
+              "stacks": 1,
+              "startTime": 2079.5,
+              "endTime": 2081.5
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "LucianPassiveBuff",
+              "stacks": 1,
+              "startTime": 2079.5,
+              "endTime": 2083
+            },
+            {
+              "name": "LucianPassiveBuff",
+              "stacks": 1,
+              "startTime": 2062.4,
+              "endTime": 2065.9
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2079.4,
+              "endTime": 2079.7
+            },
+            {
+              "name": "samiraptracker",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "LucianPassiveBuff",
+              "stacks": 1,
+              "startTime": 1953.2,
+              "endTime": 1956.7
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Mid_QuestCompleted",
+              "stacks": 1,
+              "startTime": 885,
+              "endTime": 25885
+            },
+            {
+              "name": "feats_noxianbootupgradebuff",
+              "stacks": 1,
+              "startTime": 885,
+              "endTime": 25885
+            },
+            {
+              "name": "feats_noxianbootpurchasebuff",
+              "stacks": 1,
+              "startTime": 885,
+              "endTime": 25885
+            },
+            {
+              "name": "LucianPassiveBuff",
+              "stacks": 1,
+              "startTime": 1985.5,
+              "endTime": 1989
+            },
+            {
+              "name": "dragonbuffhextech",
+              "stacks": 2,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "SRX_DragonBuffHextech",
+              "stacks": 1,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "nautilusanchordragglobalroot",
+              "stacks": 1,
+              "startTime": 2078.6,
+              "endTime": 2079.6
+            },
+            {
+              "name": "nautilusanchordragroot",
+              "stacks": 1,
+              "startTime": 2078.6,
+              "endTime": 2079.4
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2070,
+              "endTime": 2078
+            },
+            {
+              "name": "nautilusminorknockaway",
+              "stacks": 1,
+              "startTime": 2078.9,
+              "endTime": 2079.4
+            },
+            {
+              "name": "3508buff",
+              "stacks": 1,
+              "startTime": 1990.8,
+              "endTime": 2000.8
+            },
+            {
+              "name": "aurorapdebuff",
+              "stacks": 1,
+              "startTime": 2079.5,
+              "endTime": 2083.5
+            },
+            {
+              "name": "3171speed",
+              "stacks": 1,
+              "startTime": 1990.9,
+              "endTime": 1994.9
+            },
+            {
+              "name": "AuroraQReturnMissile",
+              "stacks": 1,
+              "startTime": 1991.8,
+              "endTime": 1992.3
+            },
+            {
+              "name": "grievouswound",
+              "stacks": 1,
+              "startTime": 1991.9,
+              "endTime": 1994.9
+            },
+            {
+              "name": "auroraqdebufftracker",
+              "stacks": 1,
+              "startTime": 1991.4,
+              "endTime": 1994.9
+            },
+            {
+              "name": "aurorapdebuff",
+              "stacks": 3,
+              "startTime": 1991.8,
+              "endTime": 1995.8
+            },
+            {
+              "name": "AuroraE",
+              "stacks": 1,
+              "startTime": 1991.5,
+              "endTime": 1992.5
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 1991.6,
+              "endTime": 1995.6
+            }
+          ]
+        },
+        {
+          "summoner": "Player4#TEST",
+          "champion": "Vayne",
+          "level": 16,
+          "alive": false,
+          "respawnIn": 6.7,
+          "skin": {
+            "id": 0,
+            "name": "Vayne"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Bot",
+            "complete": true,
+            "progress": 1,
+            "reward": "Boots slot + gold",
+            "rewardSlot": {
+              "content": "Boots",
+              "itemId": 3006,
+              "itemName": "Berserker's Greaves",
+              "readyAt": 0,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 16077,
+            "toNextLevel": 403,
+            "levelSpan": 1780
+          },
+          "vitals": {
+            "hp": 0,
+            "maxHp": 3138,
+            "resource": {
+              "type": "unknown",
+              "current": 548,
+              "max": 739
+            }
+          },
+          "position": {
+            "x": 7554,
+            "y": 52,
+            "z": 6033
+          },
+          "scoreline": {
+            "kills": 16,
+            "deaths": 12,
+            "assists": 8,
+            "cs": 196,
+            "currentGold": 1904,
+            "totalGold": 16304,
+            "shutdown": 0,
+            "damageToChampions": 37689,
+            "totalDamage": 157448,
+            "visionScore": 23.9,
+            "turretsDestroyed": 3,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 94,
+            "magicResist": 105,
+            "attackDamage": 147,
+            "moveSpeed": 375,
+            "attackRange": 550,
+            "abilityPower": 30,
+            "attackSpeedRatio": 2.935,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 0
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Vayne Q",
+              "scriptName": "VayneTumble",
+              "level": 5,
+              "readyAt": 2072.91,
+              "charges": 0,
+              "maxCooldown": 1.82
+            },
+            {
+              "slot": "W",
+              "name": "Vayne W",
+              "scriptName": "VayneSilveredBolts",
+              "level": 5,
+              "readyAt": 1920.67,
+              "charges": 0,
+              "maxCooldown": 0
+            },
+            {
+              "slot": "E",
+              "name": "Vayne E",
+              "scriptName": "VayneCondemn",
+              "level": 3,
+              "readyAt": 2085.23,
+              "charges": 0,
+              "maxCooldown": 14.55
+            },
+            {
+              "slot": "R",
+              "name": "Vayne R",
+              "scriptName": "VayneInquisition",
+              "level": 3,
+              "readyAt": 2135.63,
+              "charges": 0,
+              "maxCooldown": 63.64
+            },
+            {
+              "slot": "D",
+              "name": "Barrier",
+              "scriptName": "SummonerBarrier",
+              "level": 1,
+              "readyAt": 2252.39,
+              "charges": 0,
+              "maxCooldown": 180
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2290.69,
+              "charges": 0,
+              "maxCooldown": 300
+            }
+          ],
+          "passive": {
+            "name": "VaynePassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 2021,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Tunneler",
+              "cost": 400,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3153,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Blade of The Ruined King",
+              "cost": 725,
+              "readyAt": 2087.26,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3124,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Guinsoo's Rageblade",
+              "cost": 1025,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3302,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Terminus",
+              "cost": 1100,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 6665,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Jak'Sho, The Protean",
+              "cost": 650,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 1028,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Ruby Crystal",
+              "cost": 400,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3340,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Stealth Ward",
+              "cost": 0,
+              "readyAt": 2047.39,
+              "maxCooldown": 0,
+              "charges": 2,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8008,
+            9111,
+            9104,
+            8014,
+            8429,
+            8451,
+            5005,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "3302",
+              "stacks": 1,
+              "startTime": 1509.1,
+              "endTime": 26509.1
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Bot_QuestCompleted",
+              "stacks": 1,
+              "startTime": 768.3,
+              "endTime": 25768.3
+            },
+            {
+              "name": "?",
+              "stacks": 4,
+              "startTime": 2072.9,
+              "endTime": 2078.9
+            },
+            {
+              "name": "VayneSilveredBolts",
+              "stacks": 1,
+              "startTime": 110,
+              "endTime": 25110
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemrageblademanager",
+              "stacks": 1,
+              "startTime": 1033.2,
+              "endTime": 26033.2
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbufffire",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonBuffInfernal",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "VayneHunt",
+              "stacks": 4,
+              "startTime": 2080.2,
+              "endTime": 2100.2
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbuffhextech",
+              "stacks": 2,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "VaynePassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "eternals_skillshotmissiletracker",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "S6Test_RegionRules",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "VayneInquisition",
+              "stacks": 1,
+              "startTime": 2072,
+              "endTime": 2084
+            },
+            {
+              "name": "SRX_DragonBuffHextech",
+              "stacks": 1,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "grievouswound",
+              "stacks": 4,
+              "startTime": 2073.3,
+              "endTime": 2076.3
+            },
+            {
+              "name": "samiraptracker",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "6665resistbuff",
+              "stacks": 1,
+              "startTime": 2070.3,
+              "endTime": 27070.3
+            },
+            {
+              "name": "3153",
+              "stacks": 1,
+              "startTime": 751.5,
+              "endTime": 25751.5
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "vaynetumblebonus",
+              "stacks": 1,
+              "startTime": 1953.1,
+              "endTime": 1955.9
+            },
+            {
+              "name": "ExaltedWithBaronNashorVFX",
+              "stacks": 1,
+              "startTime": 1975.5,
+              "endTime": 101974.5
+            },
+            {
+              "name": "3302_Buff",
+              "stacks": 1,
+              "startTime": 2073.1,
+              "endTime": 2078.1
+            },
+            {
+              "name": "VayneHunt",
+              "stacks": 1,
+              "startTime": 1992.8,
+              "endTime": 2012.8
+            },
+            {
+              "name": "VayneInquisition",
+              "stacks": 1,
+              "startTime": 1990.2,
+              "endTime": 2002.2
+            },
+            {
+              "name": "3302DarkBuff",
+              "stacks": 1,
+              "startTime": 2073.1,
+              "endTime": 2078.1
+            },
+            {
+              "name": "VayneHunt",
+              "stacks": 1,
+              "startTime": 2073,
+              "endTime": 2093
+            },
+            {
+              "name": "3302_do_second_attack_buff",
+              "stacks": 1,
+              "startTime": 1992.3,
+              "endTime": 1997.3
+            },
+            {
+              "name": "3302_do_second_attack_buff",
+              "stacks": 1,
+              "startTime": 2073,
+              "endTime": 2078
+            },
+            {
+              "name": "SummonerBarrier",
+              "stacks": 1,
+              "startTime": 2072.4,
+              "endTime": 2074.9
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 2072.5,
+              "endTime": 2076.5
+            },
+            {
+              "name": "MilioE",
+              "stacks": 1,
+              "startTime": 2072.5,
+              "endTime": 2075
+            },
+            {
+              "name": "SummonerHeal",
+              "stacks": 1,
+              "startTime": 1992.7,
+              "endTime": 1993.7
+            },
+            {
+              "name": "3302DarkBuff",
+              "stacks": 1,
+              "startTime": 1993.1,
+              "endTime": 1998.1
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2072.5,
+              "endTime": 2075
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2072.5,
+              "endTime": 2074
+            },
+            {
+              "name": "grievouswound",
+              "stacks": 1,
+              "startTime": 1992.7,
+              "endTime": 1995.7
+            },
+            {
+              "name": "AuroraQReturnMissile",
+              "stacks": 1,
+              "startTime": 1991.8,
+              "endTime": 1992.3
+            },
+            {
+              "name": "nautiluspassivecheck",
+              "stacks": 1,
+              "startTime": 1985.9,
+              "endTime": 1991.9
+            },
+            {
+              "name": "vaynetumblefade",
+              "stacks": 1,
+              "startTime": 1990.4,
+              "endTime": 1991.4
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 1992,
+              "endTime": 1996
+            },
+            {
+              "name": "vaynetumblebonus",
+              "stacks": 1,
+              "startTime": 1990.3,
+              "endTime": 1993.1
+            },
+            {
+              "name": "MilioR",
+              "stacks": 1,
+              "startTime": 1992,
+              "endTime": 1995
+            },
+            {
+              "name": "aurorapdebuff",
+              "stacks": 3,
+              "startTime": 1992.9,
+              "endTime": 1996.9
+            }
+          ]
+        },
+        {
+          "summoner": "Player5#TEST",
+          "champion": "Milio",
+          "level": 16,
+          "alive": false,
+          "respawnIn": 17.1,
+          "skin": {
+            "id": 0,
+            "name": "Milio"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Support",
+            "complete": true,
+            "progress": 1,
+            "reward": "Control Ward slot",
+            "rewardSlot": {
+              "content": "Control Ward",
+              "itemId": 2055,
+              "itemName": "Control Ward",
+              "readyAt": 0,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 14857,
+            "toNextLevel": 1623,
+            "levelSpan": 1780
+          },
+          "vitals": {
+            "hp": 0,
+            "maxHp": 2484,
+            "resource": {
+              "type": "unknown",
+              "current": 706,
+              "max": 987
+            }
+          },
+          "position": {
+            "x": 5121,
+            "y": 50,
+            "z": 5182
+          },
+          "scoreline": {
+            "kills": 0,
+            "deaths": 7,
+            "assists": 30,
+            "cs": 38,
+            "currentGold": 1870,
+            "totalGold": 10990,
+            "shutdown": 0,
+            "damageToChampions": 7168,
+            "totalDamage": 24807,
+            "visionScore": 74.8,
+            "turretsDestroyed": 1,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 94,
+            "magicResist": 49,
+            "attackDamage": 93,
+            "moveSpeed": 390,
+            "attackRange": 525,
+            "abilityPower": 133,
+            "attackSpeedRatio": 1.534,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 0
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Milio Q",
+              "scriptName": "MilioQ",
+              "level": 3,
+              "readyAt": 2084.13,
+              "charges": 0,
+              "maxCooldown": 5.88
+            },
+            {
+              "slot": "W",
+              "name": "Milio W",
+              "scriptName": "MilioW",
+              "level": 5,
+              "readyAt": 2087.25,
+              "charges": 0,
+              "maxCooldown": 12.35
+            },
+            {
+              "slot": "E",
+              "name": "Milio E",
+              "scriptName": "MilioE",
+              "level": 5,
+              "readyAt": 2082.33,
+              "charges": 2,
+              "maxCooldown": 0.5
+            },
+            {
+              "slot": "R",
+              "name": "Milio R",
+              "scriptName": "MilioR",
+              "level": 3,
+              "readyAt": 2156.61,
+              "charges": 0,
+              "maxCooldown": 76.47
+            },
+            {
+              "slot": "D",
+              "name": "Heal",
+              "scriptName": "SummonerHeal",
+              "level": 1,
+              "readyAt": 2180.22,
+              "charges": 0,
+              "maxCooldown": 187.5
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2315.52,
+              "charges": 0,
+              "maxCooldown": 234.38
+            }
+          ],
+          "passive": {
+            "name": "MilioPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 2065,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Shurelya's Battlesong",
+              "cost": 400,
+              "readyAt": 2131.79,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3107,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Redemption",
+              "cost": 850,
+              "readyAt": 2155.22,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3158,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Ionian Boots of Lucidity",
+              "cost": 350,
+              "readyAt": 2048.66,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3870,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Dream Maker",
+              "cost": 0,
+              "readyAt": 2048.66,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 4
+            },
+            {
+              "id": 6620,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Echoes of Helia",
+              "cost": 500,
+              "readyAt": 2048.66,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3114,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Forbidden Idol",
+              "cost": 400,
+              "readyAt": 2048.66,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3364,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Oracle Lens",
+              "cost": 0,
+              "readyAt": 2048.66,
+              "maxCooldown": 94.12,
+              "charges": 1,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8465,
+            8463,
+            8473,
+            8453,
+            8345,
+            8347,
+            5008,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "s10_support_minion_penalty",
+              "stacks": 1,
+              "startTime": 804.7,
+              "endTime": 1922.5
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Support_QuestCompleted",
+              "stacks": 1,
+              "startTime": 802.8,
+              "endTime": 25802.8
+            },
+            {
+              "name": "s11support_quest_completion_buff",
+              "stacks": 1,
+              "startTime": 802.8,
+              "endTime": 25802.8
+            },
+            {
+              "name": "3870dreambubblebuff",
+              "stacks": 1,
+              "startTime": 804.7,
+              "endTime": 25804.7
+            },
+            {
+              "name": "bootsluciditycdr",
+              "stacks": 1,
+              "startTime": 1419.1,
+              "endTime": 26419.1
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2078.7,
+              "endTime": 2098.7
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "rolerules_support",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "supportitempurchasebuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "itemghostwardcharge",
+              "stacks": 1,
+              "startTime": 433.3,
+              "endTime": 26917.6
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2116.6,
+              "endTime": 27116.6
+            },
+            {
+              "name": "3870dreambubblecounterdisplay",
+              "stacks": 1,
+              "startTime": 2068.5,
+              "endTime": 2075.7
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbufffire",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "AuroraQReturnMissile",
+              "stacks": 1,
+              "startTime": 2083.6,
+              "endTime": 2084.1
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbuffhextech",
+              "stacks": 2,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "SRX_DragonBuffInfernal",
+              "stacks": 1,
+              "startTime": 724.1,
+              "endTime": 25724.1
+            },
+            {
+              "name": "SRX_DragonBuffHextech",
+              "stacks": 1,
+              "startTime": 1464.5,
+              "endTime": 26818.4
+            },
+            {
+              "name": "MilioPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "S6Test_RegionRules",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "MilioW",
+              "stacks": 1,
+              "startTime": 2068.7,
+              "endTime": 2074.7
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2048.7,
+              "endTime": 27048.7
+            },
+            {
+              "name": "MilioPBuff",
+              "stacks": 1,
+              "startTime": 2081.8,
+              "endTime": 2085.8
+            },
+            {
+              "name": "samiraptracker",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "MilioR",
+              "stacks": 1,
+              "startTime": 2080.1,
+              "endTime": 2083.1
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "nunupbloodboil",
+              "stacks": 1,
+              "startTime": 2080.6,
+              "endTime": 2088.1
+            },
+            {
+              "name": "summonerhealcheck",
+              "stacks": 1,
+              "startTime": 1992.7,
+              "endTime": 2022.7
+            },
+            {
+              "name": "MilioE",
+              "stacks": 1,
+              "startTime": 2081.8,
+              "endTime": 2084.3
+            },
+            {
+              "name": "grievouswound",
+              "stacks": 1,
+              "startTime": 2081.5,
+              "endTime": 2084.5
+            },
+            {
+              "name": "grievouswound",
+              "stacks": 1,
+              "startTime": 1994.2,
+              "endTime": 1997.2
+            },
+            {
+              "name": "auroraqdebufftracker",
+              "stacks": 1,
+              "startTime": 2083.2,
+              "endTime": 2086.7
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2072.5,
+              "endTime": 2116.6
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2080.6,
+              "endTime": 2082.1
+            },
+            {
+              "name": "MilioR",
+              "stacks": 1,
+              "startTime": 1992,
+              "endTime": 1995
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2082.1,
+              "endTime": 2137.1
+            },
+            {
+              "name": "nautilusgrandlinetarget",
+              "stacks": 2,
+              "startTime": 2082.6,
+              "endTime": 2088.1
+            },
+            {
+              "name": "aurorapdebuff",
+              "stacks": 3,
+              "startTime": 2083.6,
+              "endTime": 2087.6
+            },
+            {
+              "name": "AuroraE",
+              "stacks": 1,
+              "startTime": 2083.3,
+              "endTime": 2083.7
+            }
+          ]
+        }
+      ]
+    },
+    "red": {
+      "teamId": 200,
+      "kills": 41,
+      "deaths": 49,
+      "assists": 51,
+      "gold": 79446,
+      "turretsDestroyed": 8,
+      "voidgrubs": 0,
+      "heralds": 0,
+      "barons": 0,
+      "hasBaron": false,
+      "hasElder": false,
+      "objectiveBounties": {
+        "active": false,
+        "dragon": 0,
+        "herald": 0,
+        "elder": 0,
+        "baron": 0,
+        "voidgrub": 0,
+        "turretOuter": 0,
+        "turretInner": 0
+      },
+      "powerplay": {
+        "baron": {
+          "active": false,
+          "goldDifference": 0,
+          "killDifference": 0,
+          "remaining": 0
+        },
+        "elder": {
+          "active": false,
+          "goldDifference": 0,
+          "killDifference": 0,
+          "remaining": 0
+        }
+      },
+      "players": [
+        {
+          "summoner": "Player6#TEST",
+          "champion": "Varus",
+          "level": 19,
+          "alive": true,
+          "respawnIn": 0,
+          "skin": {
+            "id": 16,
+            "name": "PROJECT: Varus"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Top",
+            "complete": true,
+            "progress": 1,
+            "reward": "Unleashed Teleport",
+            "rewardSlot": {
+              "content": "Unleashed Teleport",
+              "itemId": null,
+              "itemName": null,
+              "readyAt": 2454.87,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 22240,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 1667,
+            "maxHp": 3163,
+            "resource": {
+              "type": "unknown",
+              "current": 798,
+              "max": 1053
+            }
+          },
+          "position": {
+            "x": 1932,
+            "y": 96,
+            "z": 2472
+          },
+          "scoreline": {
+            "kills": 2,
+            "deaths": 8,
+            "assists": 4,
+            "cs": 295,
+            "currentGold": 4028,
+            "totalGold": 15228,
+            "shutdown": 0,
+            "damageToChampions": 20135,
+            "totalDamage": 237012,
+            "visionScore": 30.4,
+            "turretsDestroyed": 4,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 121,
+            "magicResist": 53,
+            "attackDamage": 97,
+            "moveSpeed": 390,
+            "attackRange": 575,
+            "abilityPower": 294,
+            "attackSpeedRatio": 2.721,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 15,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 6
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Varus Q",
+              "scriptName": "VarusQ",
+              "level": 5,
+              "readyAt": 2113.71,
+              "charges": 0,
+              "maxCooldown": 12
+            },
+            {
+              "slot": "W",
+              "name": "Varus W",
+              "scriptName": "VarusW",
+              "level": 5,
+              "readyAt": 2112.06,
+              "charges": 0,
+              "maxCooldown": 40
+            },
+            {
+              "slot": "E",
+              "name": "Varus E",
+              "scriptName": "VarusE",
+              "level": 5,
+              "readyAt": 2109.91,
+              "charges": 0,
+              "maxCooldown": 10
+            },
+            {
+              "slot": "R",
+              "name": "Varus R",
+              "scriptName": "VarusR",
+              "level": 3,
+              "readyAt": 2115.29,
+              "charges": 0,
+              "maxCooldown": 46.15
+            },
+            {
+              "slot": "D",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2371.93,
+              "charges": 0,
+              "maxCooldown": 300
+            },
+            {
+              "slot": "F",
+              "name": "Barrier",
+              "scriptName": "SummonerBarrier",
+              "level": 1,
+              "readyAt": 1920.67,
+              "charges": 0,
+              "maxCooldown": 0
+            }
+          ],
+          "passive": {
+            "name": "VarusPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 3089,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Rabadon's Deathcap",
+              "cost": 1100,
+              "readyAt": 2060.51,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 2031,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Refillable Potion",
+              "cost": 150,
+              "readyAt": 2061.7,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 2
+            },
+            {
+              "id": 3006,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Berserker's Greaves",
+              "cost": 300,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3087,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Statikk Shiv",
+              "cost": 625,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 4645,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Shadowflame",
+              "cost": 900,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3073,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Experimental Hexplate",
+              "cost": 500,
+              "readyAt": 2098.88,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3340,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Stealth Ward",
+              "cost": 0,
+              "readyAt": 2046.78,
+              "maxCooldown": 97.06,
+              "charges": 1,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8005,
+            9111,
+            9104,
+            8014,
+            8139,
+            8135,
+            5005,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "VarusW",
+              "stacks": 1,
+              "startTime": 22.1,
+              "endTime": 25022.1
+            },
+            {
+              "name": "4645",
+              "stacks": 1,
+              "startTime": 1759,
+              "endTime": 26759
+            },
+            {
+              "name": "SRT_2024_Horde_DoT",
+              "stacks": 1,
+              "startTime": 516.6,
+              "endTime": 25516.6
+            },
+            {
+              "name": "SRT_2024_Horde_Summoner",
+              "stacks": 1,
+              "startTime": 530.8,
+              "endTime": 25530.8
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Top_QuestCompleted",
+              "stacks": 1,
+              "startTime": 711.6,
+              "endTime": 25711.6
+            },
+            {
+              "name": "VarusRPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemcrystalflaskcharge",
+              "stacks": 2,
+              "startTime": 2061.7,
+              "endTime": 27061.7
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemultimatetrigger",
+              "stacks": 1,
+              "startTime": 1087.8,
+              "endTime": 26087.8
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemstatikshankcharge",
+              "stacks": 1,
+              "startTime": 2113.2,
+              "endTime": 27113.2
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbuffchemtech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "VarusPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonBuffChemTech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "itemstatikshank",
+              "stacks": 1,
+              "startTime": 1756.7,
+              "endTime": 1922.6
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2013.1,
+              "endTime": 27013.1
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "VarusPassiveBuffDisplay",
+              "stacks": 1,
+              "startTime": 2080.3,
+              "endTime": 2091.3
+            },
+            {
+              "name": "varusqlaunchsound",
+              "stacks": 2,
+              "startTime": 1938.8,
+              "endTime": 1942.8
+            },
+            {
+              "name": "varusqlaunchsound",
+              "stacks": 2,
+              "startTime": 2083.4,
+              "endTime": 2087.4
+            },
+            {
+              "name": "VarusQLaunch",
+              "stacks": 2,
+              "startTime": 2083.4,
+              "endTime": 2087.4
+            },
+            {
+              "name": "VarusQ",
+              "stacks": 2,
+              "startTime": 2083.4,
+              "endTime": 2088.4
+            },
+            {
+              "name": "VarusQLaunch",
+              "stacks": 1,
+              "startTime": 2071,
+              "endTime": 2075
+            },
+            {
+              "name": "VarusQ",
+              "stacks": 1,
+              "startTime": 2071,
+              "endTime": 2076
+            },
+            {
+              "name": "varusqwithwmaterial",
+              "stacks": 1,
+              "startTime": 2071,
+              "endTime": 2076
+            },
+            {
+              "name": "varusqempoweredwchargesfx",
+              "stacks": 1,
+              "startTime": 2071,
+              "endTime": 2076
+            },
+            {
+              "name": "varusqempoweredfired",
+              "stacks": 1,
+              "startTime": 2072.1,
+              "endTime": 2073.1
+            },
+            {
+              "name": "VarusPassiveBuffDisplayMinion",
+              "stacks": 1,
+              "startTime": 2102.2,
+              "endTime": 2113.2
+            },
+            {
+              "name": "varusqlaunchsound",
+              "stacks": 1,
+              "startTime": 2101.7,
+              "endTime": 2105.7
+            },
+            {
+              "name": "VarusQLaunch",
+              "stacks": 1,
+              "startTime": 2101.7,
+              "endTime": 2105.7
+            },
+            {
+              "name": "VarusQ",
+              "stacks": 1,
+              "startTime": 2101.7,
+              "endTime": 2106.7
+            },
+            {
+              "name": "varusqempoweredwchargesfx",
+              "stacks": 1,
+              "startTime": 1924.2,
+              "endTime": 1929.2
+            },
+            {
+              "name": "varusqempoweredfired",
+              "stacks": 1,
+              "startTime": 1924.2,
+              "endTime": 1925.2
+            }
+          ]
+        },
+        {
+          "summoner": "Player7#TEST",
+          "champion": "Briar",
+          "level": 18,
+          "alive": true,
+          "respawnIn": 0,
+          "skin": {
+            "id": 0,
+            "name": "Briar"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Jungle",
+            "complete": true,
+            "progress": 1,
+            "reward": "Primal Smite",
+            "rewardSlot": null
+          },
+          "experience": {
+            "current": 18839,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 3270,
+            "maxHp": 3270,
+            "resource": {
+              "type": "none",
+              "current": 0,
+              "max": 0
+            }
+          },
+          "position": {
+            "x": 1939,
+            "y": 96,
+            "z": 1888
+          },
+          "scoreline": {
+            "kills": 7,
+            "deaths": 9,
+            "assists": 8,
+            "cs": 244,
+            "currentGold": 2280,
+            "totalGold": 15280,
+            "shutdown": 0,
+            "damageToChampions": 18142,
+            "totalDamage": 273925,
+            "visionScore": 21.6,
+            "turretsDestroyed": 0,
+            "voidgrubs": 3
+          },
+          "combat": {
+            "armor": 103,
+            "magicResist": 67,
+            "attackDamage": 162,
+            "moveSpeed": 395,
+            "attackRange": 125,
+            "abilityPower": 0,
+            "attackSpeedRatio": 1.84,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 6
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Briar Q",
+              "scriptName": "BriarQ",
+              "level": 5,
+              "readyAt": 2102.88,
+              "charges": 0,
+              "maxCooldown": 5.45
+            },
+            {
+              "slot": "W",
+              "name": "Briar W",
+              "scriptName": "BriarW",
+              "level": 5,
+              "readyAt": 2103.99,
+              "charges": 0,
+              "maxCooldown": 2.15
+            },
+            {
+              "slot": "E",
+              "name": "Briar E",
+              "scriptName": "BriarE",
+              "level": 4,
+              "readyAt": 2079.89,
+              "charges": 0,
+              "maxCooldown": 9.7
+            },
+            {
+              "slot": "R",
+              "name": "Briar R",
+              "scriptName": "BriarR",
+              "level": 3,
+              "readyAt": 2127.53,
+              "charges": 0,
+              "maxCooldown": 53.33
+            },
+            {
+              "slot": "D",
+              "name": "Primal Smite",
+              "scriptName": "SummonerSmiteAvatarOffensive",
+              "level": 1,
+              "readyAt": 2005.76,
+              "charges": 2,
+              "maxCooldown": 15
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2315.21,
+              "charges": 0,
+              "maxCooldown": 254.24
+            }
+          ],
+          "passive": {
+            "name": "BriarP",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 6631,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Stridebreaker",
+              "cost": 750,
+              "readyAt": 2111.94,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3153,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Blade of The Ruined King",
+              "cost": 725,
+              "readyAt": 2071.88,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3047,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Plated Steelcaps",
+              "cost": 600,
+              "readyAt": 1925.97,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3071,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Black Cleaver",
+              "cost": 225,
+              "readyAt": 1925.97,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 2019,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Steel Sigil",
+              "cost": 150,
+              "readyAt": 1925.97,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3133,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Caulfield's Warhammer",
+              "cost": 100,
+              "readyAt": 1925.97,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3340,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Stealth Ward",
+              "cost": 0,
+              "readyAt": 2133.47,
+              "maxCooldown": 88.24,
+              "charges": 0,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8005,
+            9111,
+            9105,
+            8014,
+            8304,
+            8347,
+            5008,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "puppycontrollerbuff",
+              "stacks": 1,
+              "startTime": 27.9,
+              "endTime": 25027.9
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "6631",
+              "stacks": 1,
+              "startTime": 635.7,
+              "endTime": 25635.8
+            },
+            {
+              "name": "jungleitemsecondupgrade",
+              "stacks": 1,
+              "startTime": 850.1,
+              "endTime": 25850.1
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "itemjunglespecialxp",
+              "stacks": 1,
+              "startTime": 27.9,
+              "endTime": 25027.9
+            },
+            {
+              "name": "2422",
+              "stacks": 1,
+              "startTime": 636,
+              "endTime": 25636
+            },
+            {
+              "name": "3071",
+              "stacks": 1,
+              "startTime": 1596.5,
+              "endTime": 26596.5
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "rolerules_jungle",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "avatarbuffoffensive",
+              "stacks": 1,
+              "startTime": 850.1,
+              "endTime": 25850.1
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "3153",
+              "stacks": 1,
+              "startTime": 1006.8,
+              "endTime": 26006.8
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "3071blackcleavershredderbuff",
+              "stacks": 1,
+              "startTime": 1596.5,
+              "endTime": 26596.5
+            },
+            {
+              "name": "ItemBootsTabi",
+              "stacks": 1,
+              "startTime": 1872.2,
+              "endTime": 1923
+            },
+            {
+              "name": "SmiteDamageTrackerAvatar",
+              "stacks": 1,
+              "startTime": 850.1,
+              "endTime": 25850.1
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "BriarP",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "jungleitemfirstupgrade",
+              "stacks": 1,
+              "startTime": 367.3,
+              "endTime": 25367.3
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "puppyfoodtimerbuff",
+              "stacks": 1,
+              "startTime": 90.3,
+              "endTime": 25090.3
+            },
+            {
+              "name": "PuppyFoodBuff",
+              "stacks": 1,
+              "startTime": 150.5,
+              "endTime": 25150.5
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Jungle_QuestCompleted",
+              "stacks": 1,
+              "startTime": 850.1,
+              "endTime": 25850.1
+            },
+            {
+              "name": "sr_2026_s1_rolebound_junglebuff",
+              "stacks": 1,
+              "startTime": 850.1,
+              "endTime": 25850.1
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "BriarWAttack",
+              "stacks": 1,
+              "startTime": 2080.7,
+              "endTime": 2085.6
+            },
+            {
+              "name": "SRT_2024_Horde_Summoner",
+              "stacks": 1,
+              "startTime": 530.8,
+              "endTime": 25530.8
+            },
+            {
+              "name": "3071speed",
+              "stacks": 1,
+              "startTime": 2117,
+              "endTime": 2119
+            },
+            {
+              "name": "SRT_2024_Horde_DoT",
+              "stacks": 1,
+              "startTime": 516.6,
+              "endTime": 25516.6
+            },
+            {
+              "name": "BlessingoftheLizardElder",
+              "stacks": 1,
+              "startTime": 2029.4,
+              "endTime": 2149.4
+            },
+            {
+              "name": "dragonbuffchemtech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonBuffChemTech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "BriarWFrenzyStateBuff",
+              "stacks": 1,
+              "startTime": 2021.9,
+              "endTime": 2026.9
+            },
+            {
+              "name": "blessingofthelizardeldervfx",
+              "stacks": 1,
+              "startTime": 2047.7,
+              "endTime": 102046.7
+            },
+            {
+              "name": "CrestoftheAncientGolem",
+              "stacks": 1,
+              "startTime": 2047.7,
+              "endTime": 2167.7
+            },
+            {
+              "name": "crestoftheancientgolemvfx",
+              "stacks": 1,
+              "startTime": 2047.7,
+              "endTime": 102046.7
+            },
+            {
+              "name": "BriarWFrenzyBuff",
+              "stacks": 1,
+              "startTime": 2098.1,
+              "endTime": 2103.1
+            },
+            {
+              "name": "BriarWFrenzyStateBuff",
+              "stacks": 1,
+              "startTime": 2098.1,
+              "endTime": 2103.1
+            },
+            {
+              "name": "BriarWAttackSpell",
+              "stacks": 1,
+              "startTime": 2098.1,
+              "endTime": 2103.1
+            },
+            {
+              "name": "BriarWAttack",
+              "stacks": 1,
+              "startTime": 2101.8,
+              "endTime": 2103.2
+            },
+            {
+              "name": "BriarWAttackSpell",
+              "stacks": 1,
+              "startTime": 2080.6,
+              "endTime": 2085.6
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2067.7,
+              "endTime": 2072.7
+            },
+            {
+              "name": "3071speed",
+              "stacks": 1,
+              "startTime": 2092.1,
+              "endTime": 2094.1
+            },
+            {
+              "name": "nunuwknockup",
+              "stacks": 1,
+              "startTime": 2079.9,
+              "endTime": 2080.4
+            },
+            {
+              "name": "MilioQSlow",
+              "stacks": 1,
+              "startTime": 2079.5,
+              "endTime": 2080.9
+            },
+            {
+              "name": "BriarWFrenzyStateBuff",
+              "stacks": 1,
+              "startTime": 2063.5,
+              "endTime": 2068.5
+            },
+            {
+              "name": "gareneshred",
+              "stacks": 1,
+              "startTime": 2064,
+              "endTime": 2070
+            },
+            {
+              "name": "BriarWAttack",
+              "stacks": 1,
+              "startTime": 2063.7,
+              "endTime": 2068.5
+            }
+          ]
+        },
+        {
+          "summoner": "FixturePlayer#TEST",
+          "champion": "Aurora",
+          "level": 18,
+          "alive": true,
+          "respawnIn": 0,
+          "skin": {
+            "id": 18,
+            "name": "Arcana Aurora (Pearl)"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Mid",
+            "complete": true,
+            "progress": 1,
+            "reward": "Tier 3 Boots",
+            "rewardSlot": null
+          },
+          "experience": {
+            "current": 18901,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 1786,
+            "maxHp": 2592,
+            "resource": {
+              "type": "unknown",
+              "current": 1585,
+              "max": 1585
+            }
+          },
+          "position": {
+            "x": 2357,
+            "y": 96,
+            "z": 2077
+          },
+          "scoreline": {
+            "kills": 13,
+            "deaths": 7,
+            "assists": 11,
+            "cs": 183,
+            "currentGold": 2952,
+            "totalGold": 15952,
+            "shutdown": 0,
+            "damageToChampions": 34338,
+            "totalDamage": 131866,
+            "visionScore": 27.4,
+            "turretsDestroyed": 0,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 104,
+            "magicResist": 54,
+            "attackDamage": 100,
+            "moveSpeed": 380,
+            "attackRange": 550,
+            "abilityPower": 486,
+            "attackSpeedRatio": 1.34,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 35,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 20,
+            "tenacity": 6
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Aurora Q",
+              "scriptName": "AuroraQ",
+              "level": 5,
+              "readyAt": 2111.16,
+              "charges": 0,
+              "maxCooldown": 4.82
+            },
+            {
+              "slot": "W",
+              "name": "Aurora W",
+              "scriptName": "AuroraW",
+              "level": 5,
+              "readyAt": 2124.56,
+              "charges": 0,
+              "maxCooldown": 13.85
+            },
+            {
+              "slot": "E",
+              "name": "Aurora E",
+              "scriptName": "AuroraE",
+              "level": 5,
+              "readyAt": 2091.75,
+              "charges": 0,
+              "maxCooldown": 8.46
+            },
+            {
+              "slot": "R",
+              "name": "Aurora R",
+              "scriptName": "AuroraR",
+              "level": 3,
+              "readyAt": 2142.81,
+              "charges": 0,
+              "maxCooldown": 62.11
+            },
+            {
+              "slot": "D",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2379.11,
+              "charges": 0,
+              "maxCooldown": 300
+            },
+            {
+              "slot": "F",
+              "name": "Ignite",
+              "scriptName": "SummonerDot",
+              "level": 1,
+              "readyAt": 2052.81,
+              "charges": 0,
+              "maxCooldown": 132.14
+            }
+          ],
+          "passive": {
+            "name": "AuroraPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 3089,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Rabadon's Deathcap",
+              "cost": 1100,
+              "readyAt": 1935.31,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 6655,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Luden's Echo",
+              "cost": 450,
+              "readyAt": 2117.91,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3175,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Spellslinger's Shoes",
+              "cost": 0,
+              "readyAt": 1935.31,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 1082,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Dark Seal",
+              "cost": 350,
+              "readyAt": 1935.31,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 10
+            },
+            {
+              "id": 4645,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Shadowflame",
+              "cost": 900,
+              "readyAt": 1935.31,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 4630,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Blighting Jewel",
+              "cost": 700,
+              "readyAt": 1935.31,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3364,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Oracle Lens",
+              "cost": 0,
+              "readyAt": 2110.89,
+              "maxCooldown": 102.47,
+              "charges": 1,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8112,
+            8143,
+            8137,
+            8106,
+            8233,
+            8236,
+            5008,
+            5008,
+            5011
+          ],
+          "buffs": [
+            {
+              "name": "SRT_2024_Horde_Summoner",
+              "stacks": 1,
+              "startTime": 530.8,
+              "endTime": 25530.8
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "AuroraW",
+              "stacks": 1,
+              "startTime": 2110.7,
+              "endTime": 2112.7
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "SRT_2024_Horde_DoT",
+              "stacks": 1,
+              "startTime": 516.6,
+              "endTime": 25516.6
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "CrestoftheAncientGolem",
+              "stacks": 1,
+              "startTime": 2049.5,
+              "endTime": 2169.5
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "itemdoordie",
+              "stacks": 1,
+              "startTime": 541.2,
+              "endTime": 25541.2
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "AuroraW",
+              "stacks": 1,
+              "startTime": 2076.5,
+              "endTime": 2078.5
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2012,
+              "endTime": 27012
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "aurorawinvis",
+              "stacks": 1,
+              "startTime": 2111.1,
+              "endTime": 2112.7
+            },
+            {
+              "name": "aurorareternaltracker",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 100000
+            },
+            {
+              "name": "auroraqeternaltracker",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 100000
+            },
+            {
+              "name": "aurorawinvis",
+              "stacks": 1,
+              "startTime": 2095.1,
+              "endTime": 2096.7
+            },
+            {
+              "name": "AuroraPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "aurorapworldspirittracker",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "aurorapassiveonhit",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "dragonbuffchemtech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Mid_QuestCompleted",
+              "stacks": 1,
+              "startTime": 711.4,
+              "endTime": 25711.4
+            },
+            {
+              "name": "SRX_DragonBuffChemTech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "aurorapspiritmode",
+              "stacks": 1,
+              "startTime": 2111.1,
+              "endTime": 2115.1
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "aurorapspiritmode",
+              "stacks": 1,
+              "startTime": 2082.3,
+              "endTime": 2086.3
+            },
+            {
+              "name": "4645",
+              "stacks": 1,
+              "startTime": 1326.9,
+              "endTime": 26326.9
+            },
+            {
+              "name": "crestoftheancientgolemvfx",
+              "stacks": 1,
+              "startTime": 2049.5,
+              "endTime": 102048.5
+            },
+            {
+              "name": "itemglory",
+              "stacks": 1,
+              "startTime": 665.9,
+              "endTime": 25665.9
+            },
+            {
+              "name": "feats_noxianbootupgradebuff",
+              "stacks": 1,
+              "startTime": 711.4,
+              "endTime": 25711.4
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2078.9,
+              "endTime": 27078.9
+            },
+            {
+              "name": "aurorapspiritmode",
+              "stacks": 1,
+              "startTime": 2095.1,
+              "endTime": 2099.1
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2058.8,
+              "endTime": 2078.8
+            },
+            {
+              "name": "AuroraRAreaTrigger",
+              "stacks": 1,
+              "startTime": 2080.4,
+              "endTime": 2084.4
+            },
+            {
+              "name": "AuroraR",
+              "stacks": 1,
+              "startTime": 1992.9,
+              "endTime": 1996.9
+            },
+            {
+              "name": "feats_noxianbootpurchasebuff",
+              "stacks": 1,
+              "startTime": 711.4,
+              "endTime": 25711.4
+            }
+          ]
+        },
+        {
+          "summoner": "Player8#TEST",
+          "champion": "Samira",
+          "level": 18,
+          "alive": true,
+          "respawnIn": 0,
+          "skin": {
+            "id": 0,
+            "name": "Samira"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Bot",
+            "complete": true,
+            "progress": 1,
+            "reward": "Boots slot + gold",
+            "rewardSlot": {
+              "content": "Boots",
+              "itemId": 3008,
+              "itemName": "Gluttonous Greaves",
+              "readyAt": 0,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 18745,
+            "toNextLevel": 0,
+            "levelSpan": 0
+          },
+          "vitals": {
+            "hp": 2064,
+            "maxHp": 2731,
+            "resource": {
+              "type": "unknown",
+              "current": 867,
+              "max": 995
+            }
+          },
+          "position": {
+            "x": 2027,
+            "y": 96,
+            "z": 1758
+          },
+          "scoreline": {
+            "kills": 16,
+            "deaths": 13,
+            "assists": 10,
+            "cs": 202,
+            "currentGold": 5581,
+            "totalGold": 20956,
+            "shutdown": 0,
+            "damageToChampions": 31297,
+            "totalDamage": 136538,
+            "visionScore": 20.9,
+            "turretsDestroyed": 0,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 108,
+            "magicResist": 52,
+            "attackDamage": 151,
+            "moveSpeed": 380,
+            "attackRange": 500,
+            "abilityPower": 0,
+            "attackSpeedRatio": 1.661,
+            "critChance": 100,
+            "critDamage": 230,
+            "lethality": 10,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 30,
+            "magicPenetrationPercent": 0,
+            "tenacity": 6
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Samira Q",
+              "scriptName": "SamiraQ",
+              "level": 5,
+              "readyAt": 2117.87,
+              "charges": 0,
+              "maxCooldown": 2
+            },
+            {
+              "slot": "W",
+              "name": "Samira W",
+              "scriptName": "SamiraW",
+              "level": 5,
+              "readyAt": 2138.46,
+              "charges": 0,
+              "maxCooldown": 22
+            },
+            {
+              "slot": "E",
+              "name": "Samira E",
+              "scriptName": "SamiraE",
+              "level": 5,
+              "readyAt": 2125.34,
+              "charges": 0,
+              "maxCooldown": 12
+            },
+            {
+              "slot": "R",
+              "name": "Samira R",
+              "scriptName": "SamiraR",
+              "level": 3,
+              "readyAt": 2085.24,
+              "charges": 0,
+              "maxCooldown": 5
+            },
+            {
+              "slot": "D",
+              "name": "Barrier",
+              "scriptName": "SummonerBarrier",
+              "level": 1,
+              "readyAt": 2297.12,
+              "charges": 0,
+              "maxCooldown": 180
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 2170.07,
+              "charges": 0,
+              "maxCooldown": 249.4
+            }
+          ],
+          "passive": {
+            "name": "SamiraPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 6676,
+              "slot": 0,
+              "count": 1,
+              "displayName": "The Collector",
+              "cost": 525,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 6673,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Immortal Shieldbow",
+              "cost": 825,
+              "readyAt": 2081.03,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3031,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Infinity Edge",
+              "cost": 725,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 1037,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Pickaxe",
+              "cost": 875,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3033,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Mortal Reminder",
+              "cost": 150,
+              "readyAt": 1920.67,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3026,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Guardian Angel",
+              "cost": 800,
+              "readyAt": 2377.84,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3364,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Oracle Lens",
+              "cost": 0,
+              "readyAt": 2163.14,
+              "maxCooldown": 103.53,
+              "charges": 0,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8010,
+            9111,
+            9103,
+            8299,
+            8473,
+            8453,
+            5005,
+            5008,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "6676",
+              "stacks": 1,
+              "startTime": 565.4,
+              "endTime": 25565.4
+            },
+            {
+              "name": "SRT_2024_Horde_Summoner",
+              "stacks": 1,
+              "startTime": 530.8,
+              "endTime": 25530.8
+            },
+            {
+              "name": "3033",
+              "stacks": 1,
+              "startTime": 1899.2,
+              "endTime": 26899.2
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "SRT_2024_Horde_DoT",
+              "stacks": 1,
+              "startTime": 516.6,
+              "endTime": 25516.6
+            },
+            {
+              "name": "SamiraQ",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SamiraPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2012.6,
+              "endTime": 27012.6
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Bot_QuestCompleted",
+              "stacks": 1,
+              "startTime": 768.3,
+              "endTime": 25768.3
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "willrevive",
+              "stacks": 1,
+              "startTime": 2013,
+              "endTime": 27013
+            },
+            {
+              "name": "dragonbuffchemtech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRX_DragonBuffChemTech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "S6Test_RegionRules",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "TrinketSweeperLvl3",
+              "stacks": 1,
+              "startTime": 2066,
+              "endTime": 2074
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "SamiraEBuff",
+              "stacks": 1,
+              "startTime": 2113.3,
+              "endTime": 2118.3
+            },
+            {
+              "name": "TrinketSweeperLvl3",
+              "stacks": 1,
+              "startTime": 1964,
+              "endTime": 1972
+            },
+            {
+              "name": "SamiraW",
+              "stacks": 1,
+              "startTime": 2116.4,
+              "endTime": 2117.2
+            },
+            {
+              "name": "SummonerBarrier",
+              "stacks": 1,
+              "startTime": 2117.1,
+              "endTime": 2119.6
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2080.3,
+              "endTime": 2085.3
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "samirarreadybuff",
+              "stacks": 1,
+              "startTime": 2079.7,
+              "endTime": 27079.7
+            },
+            {
+              "name": "SamiraW",
+              "stacks": 1,
+              "startTime": 1955.6,
+              "endTime": 1956.4
+            },
+            {
+              "name": "samirarlifestealmod",
+              "stacks": 1,
+              "startTime": 2080.2,
+              "endTime": 2083.2
+            },
+            {
+              "name": "SamiraR",
+              "stacks": 2,
+              "startTime": 2080.2,
+              "endTime": 2082.5
+            },
+            {
+              "name": "VayneSilveredDebuff",
+              "stacks": 2,
+              "startTime": 2073.1,
+              "endTime": 2076.6
+            },
+            {
+              "name": "SamiraR",
+              "stacks": 1,
+              "startTime": 1992.1,
+              "endTime": 1994.4
+            },
+            {
+              "name": "MilioPBurn",
+              "stacks": 1,
+              "startTime": 2072.7,
+              "endTime": 2074.2
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2068.8,
+              "endTime": 2123.8
+            },
+            {
+              "name": "samirarlifestealmod",
+              "stacks": 1,
+              "startTime": 2070,
+              "endTime": 2073
+            },
+            {
+              "name": "3153Slow",
+              "stacks": 1,
+              "startTime": 2072.3,
+              "endTime": 2073.2
+            },
+            {
+              "name": "MilioPBurn",
+              "stacks": 1,
+              "startTime": 2068.8,
+              "endTime": 2070.3
+            },
+            {
+              "name": "SamiraR",
+              "stacks": 2,
+              "startTime": 2070,
+              "endTime": 2072.2
+            },
+            {
+              "name": "SamiraEBuff",
+              "stacks": 1,
+              "startTime": 2069.4,
+              "endTime": 2074.4
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2070,
+              "endTime": 2074
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2073.3,
+              "endTime": 2078.3
+            },
+            {
+              "name": "samirarreadybuff",
+              "stacks": 1,
+              "startTime": 2070.1,
+              "endTime": 27070.1
+            }
+          ]
+        },
+        {
+          "summoner": "Player9#TEST",
+          "champion": "Nautilus",
+          "level": 16,
+          "alive": true,
+          "respawnIn": 0,
+          "skin": {
+            "id": 1,
+            "name": "Abyssal Nautilus"
+          },
+          "hasBaron": false,
+          "hasElder": false,
+          "abilityStacks": null,
+          "recall": {
+            "active": false,
+            "completesAt": 0,
+            "empowered": false
+          },
+          "teleport": {
+            "active": false,
+            "startedAt": 0,
+            "completesAt": 0,
+            "destination": null
+          },
+          "quest": {
+            "role": "Support",
+            "complete": true,
+            "progress": 1,
+            "reward": "Control Ward slot",
+            "rewardSlot": {
+              "content": "Control Ward",
+              "itemId": 2055,
+              "itemName": "Control Ward",
+              "readyAt": 0,
+              "maxCooldown": 0,
+              "charges": 0
+            }
+          },
+          "experience": {
+            "current": 15711,
+            "toNextLevel": 769,
+            "levelSpan": 1780
+          },
+          "vitals": {
+            "hp": 2351,
+            "maxHp": 3909,
+            "resource": {
+              "type": "unknown",
+              "current": 1042,
+              "max": 1080
+            }
+          },
+          "position": {
+            "x": 1896,
+            "y": 96,
+            "z": 1978
+          },
+          "scoreline": {
+            "kills": 3,
+            "deaths": 12,
+            "assists": 18,
+            "cs": 56,
+            "currentGold": 1400,
+            "totalGold": 12030,
+            "shutdown": 0,
+            "damageToChampions": 14835,
+            "totalDamage": 55778,
+            "visionScore": 88.5,
+            "turretsDestroyed": 1,
+            "voidgrubs": 0
+          },
+          "combat": {
+            "armor": 106,
+            "magicResist": 132,
+            "attackDamage": 276,
+            "moveSpeed": 380,
+            "attackRange": 175,
+            "abilityPower": 9,
+            "attackSpeedRatio": 1.145,
+            "critChance": 0,
+            "critDamage": 200,
+            "lethality": 0,
+            "magicPenetration": 0,
+            "armorPenetrationPercent": 0,
+            "magicPenetrationPercent": 0,
+            "tenacity": 34
+          },
+          "spells": [
+            {
+              "slot": "Q",
+              "name": "Nautilus Q",
+              "scriptName": "NautilusAnchorDrag",
+              "level": 5,
+              "readyAt": 2110.71,
+              "charges": 0,
+              "maxCooldown": 8
+            },
+            {
+              "slot": "W",
+              "name": "Nautilus W",
+              "scriptName": "NautilusPiercingGaze",
+              "level": 5,
+              "readyAt": 2096.39,
+              "charges": 0,
+              "maxCooldown": 9.6
+            },
+            {
+              "slot": "E",
+              "name": "Nautilus E",
+              "scriptName": "NautilusSplashZone",
+              "level": 3,
+              "readyAt": 1920.67,
+              "charges": 0,
+              "maxCooldown": 0
+            },
+            {
+              "slot": "R",
+              "name": "Nautilus R",
+              "scriptName": "NautilusGrandLine",
+              "level": 3,
+              "readyAt": 2146.62,
+              "charges": 0,
+              "maxCooldown": 64
+            },
+            {
+              "slot": "D",
+              "name": "Ignite",
+              "scriptName": "SummonerDot",
+              "level": 1,
+              "readyAt": 1954.85,
+              "charges": 0,
+              "maxCooldown": 34.19
+            },
+            {
+              "slot": "F",
+              "name": "Flash",
+              "scriptName": "SummonerFlash",
+              "level": 1,
+              "readyAt": 1984,
+              "charges": 0,
+              "maxCooldown": 63.33
+            }
+          ],
+          "passive": {
+            "name": "NautilusPassive",
+            "level": 1,
+            "readyAt": 1920.67,
+            "charges": 0,
+            "maxCooldown": 0
+          },
+          "items": [
+            {
+              "id": 3877,
+              "slot": 0,
+              "count": 1,
+              "displayName": "Bloodsong",
+              "cost": 0,
+              "readyAt": 2081.07,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 1
+            },
+            {
+              "id": 3111,
+              "slot": 1,
+              "count": 1,
+              "displayName": "Mercury's Treads",
+              "cost": 550,
+              "readyAt": 2038.77,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3082,
+              "slot": 2,
+              "count": 1,
+              "displayName": "Warden's Mail",
+              "cost": 400,
+              "readyAt": 2038.77,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3065,
+              "slot": 3,
+              "count": 1,
+              "displayName": "Spirit Visage",
+              "cost": 650,
+              "readyAt": 2038.77,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3075,
+              "slot": 4,
+              "count": 1,
+              "displayName": "Thornmail",
+              "cost": 450,
+              "readyAt": 2038.77,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 2502,
+              "slot": 5,
+              "count": 1,
+              "displayName": "Unending Despair",
+              "cost": 800,
+              "readyAt": 2084.51,
+              "maxCooldown": 0,
+              "charges": 0,
+              "stacks": 0
+            },
+            {
+              "id": 3364,
+              "slot": 6,
+              "count": 1,
+              "displayName": "Oracle Lens",
+              "cost": 0,
+              "readyAt": 2080.94,
+              "maxCooldown": 102.82,
+              "charges": 1,
+              "stacks": 0
+            }
+          ],
+          "runes": [
+            8351,
+            8304,
+            8345,
+            8410,
+            8401,
+            8451,
+            5008,
+            5001,
+            5001
+          ],
+          "buffs": [
+            {
+              "name": "s10_support_minion_penalty",
+              "stacks": 1,
+              "startTime": 742.2,
+              "endTime": 1923.1
+            },
+            {
+              "name": "SR_2026_S1_RoleBound_Support_QuestCompleted",
+              "stacks": 1,
+              "startTime": 730.6,
+              "endTime": 25730.6
+            },
+            {
+              "name": "s11support_quest_completion_buff",
+              "stacks": 1,
+              "startTime": 730.6,
+              "endTime": 25730.6
+            },
+            {
+              "name": "SRT_2024_Horde_Summoner",
+              "stacks": 1,
+              "startTime": 530.8,
+              "endTime": 25530.8
+            },
+            {
+              "name": "SRT_2024_Horde_DoT",
+              "stacks": 1,
+              "startTime": 516.6,
+              "endTime": 25516.6
+            },
+            {
+              "name": "3065",
+              "stacks": 1,
+              "startTime": 1790.7,
+              "endTime": 26790.7
+            },
+            {
+              "name": "SocialBehaviorTrackingBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_generic",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "missionsinlua_2026_s3_a1",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "_globalchampionbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "sr_2026_s1_rolebound_championbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "rolerules_support",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "supportitempurchasebuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "?",
+              "stacks": 2,
+              "startTime": 2078.6,
+              "endTime": 2103.6
+            },
+            {
+              "name": "3075",
+              "stacks": 1,
+              "startTime": 1911.9,
+              "endTime": 26911.9
+            },
+            {
+              "name": "itemghostwardcharge",
+              "stacks": 1,
+              "startTime": 402.3,
+              "endTime": 26917.1
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 2103.8,
+              "endTime": 27103.8
+            },
+            {
+              "name": "hexgate_warpcd",
+              "stacks": 1,
+              "startTime": 1098.7,
+              "endTime": 26098.7
+            },
+            {
+              "name": "3877HudCountdown",
+              "stacks": 1,
+              "startTime": 2109,
+              "endTime": 2110.5
+            },
+            {
+              "name": "_globalchampiontrinketcooldownmanager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641wardplacementcounter",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "4641insideshopbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "3877Buff",
+              "stacks": 1,
+              "startTime": 2082.1,
+              "endTime": 2092.1
+            },
+            {
+              "name": "challengeschampiontrackerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "nautiluspiercinggazeshield",
+              "stacks": 1,
+              "startTime": 2086.8,
+              "endTime": 2092.8
+            },
+            {
+              "name": "nunupbloodboiltarget",
+              "stacks": 1,
+              "startTime": 1917.1,
+              "endTime": 1921.6
+            },
+            {
+              "name": "emotecontrollerbuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "characterscriptstats",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "plantsatchelknockback",
+              "stacks": 1,
+              "startTime": 2074,
+              "endTime": 2075.5
+            },
+            {
+              "name": "NautilusPassive",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "NautilusRunCycleManager",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "S6Test_RegionRules",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "SRChampionBuff",
+              "stacks": 1,
+              "startTime": 0,
+              "endTime": 25000
+            },
+            {
+              "name": "srhomeguard",
+              "stacks": 1,
+              "startTime": 0.3,
+              "endTime": 25000.3
+            },
+            {
+              "name": "itemrocksolidunique",
+              "stacks": 1,
+              "startTime": 555.8,
+              "endTime": 25555.8
+            },
+            {
+              "name": "2422",
+              "stacks": 1,
+              "startTime": 585.2,
+              "endTime": 25585.2
+            },
+            {
+              "name": "vayneestun",
+              "stacks": 1,
+              "startTime": 1986.1,
+              "endTime": 1987.1
+            },
+            {
+              "name": "dragonbuffchemtech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonBuffChemTech",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "sr_2023_ingamecoms_manager",
+              "stacks": 1,
+              "startTime": 3,
+              "endTime": 25003
+            },
+            {
+              "name": "LevelScriptDragonPreloadBuff",
+              "stacks": 1,
+              "startTime": 5,
+              "endTime": 25005
+            },
+            {
+              "name": "SRX_DragonSoulPreviewManager",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "SRX_DragonSoulBuffHextech_Preview",
+              "stacks": 1,
+              "startTime": 1090.6,
+              "endTime": 26090.6
+            },
+            {
+              "name": "4646damagebuff",
+              "stacks": 1,
+              "startTime": 1987,
+              "endTime": 1989
+            },
+            {
+              "name": "MilioPBurn",
+              "stacks": 1,
+              "startTime": 1986,
+              "endTime": 1987.5
+            },
+            {
+              "name": "slow",
+              "stacks": 1,
+              "startTime": 1985.6,
+              "endTime": 1986.3
+            },
+            {
+              "name": "Stun",
+              "stacks": 1,
+              "startTime": 1986.1,
+              "endTime": 1987.1
+            },
+            {
+              "name": "VayneSilveredDebuff",
+              "stacks": 2,
+              "startTime": 1987.2,
+              "endTime": 1990.7
+            },
+            {
+              "name": "item3153botrkstacks",
+              "stacks": 1,
+              "startTime": 1985,
+              "endTime": 1991
+            },
+            {
+              "name": "nunuestackmarker",
+              "stacks": 1,
+              "startTime": 1987,
+              "endTime": 1992
+            },
+            {
+              "name": "?",
+              "stacks": 1,
+              "startTime": 1987.1,
+              "endTime": 1991.1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "objectives": {
+    "dragon": {
+      "type": "Hextech",
+      "alive": true,
+      "nextSpawnAt": 2119,
+      "inSeconds": -3,
+      "taken": {
+        "blue": {
+          "count": 1,
+          "types": [
+            "Infernal"
+          ],
+          "soul": null
+        },
+        "red": {
+          "count": 1,
+          "types": [
+            "Chemtech"
+          ],
+          "soul": null
+        }
+      }
+    },
+    "baron": {
+      "occupant": "baron",
+      "alive": true,
+      "nextSpawnAt": null,
+      "inSeconds": null
+    },
+    "camps": [
+      {
+        "name": "wolves",
+        "jungle": "red",
+        "pit": "jungle",
+        "position": {
+          "x": 11000,
+          "z": 8357
+        },
+        "nextSpawnAt": 2060,
+        "inSeconds": -61
+      },
+      {
+        "name": "gromp",
+        "jungle": "red",
+        "pit": "jungle",
+        "position": {
+          "x": 12626,
+          "z": 6434
+        },
+        "nextSpawnAt": 2069,
+        "inSeconds": -53
+      },
+      {
+        "name": "raptors",
+        "jungle": "red",
+        "pit": "jungle",
+        "position": {
+          "x": 7811,
+          "z": 9575
+        },
+        "nextSpawnAt": 2074,
+        "inSeconds": -48
+      },
+      {
+        "name": "redBuff",
+        "jungle": "red",
+        "pit": "jungle",
+        "position": {
+          "x": 7082,
+          "z": 10901
+        },
+        "nextSpawnAt": 2269,
+        "inSeconds": 148
+      },
+      {
+        "name": "blueBuff",
+        "jungle": "red",
+        "pit": "jungle",
+        "position": {
+          "x": 11052,
+          "z": 6891
+        },
+        "nextSpawnAt": 2288,
+        "inSeconds": 166
+      }
+    ]
+  },
+  "buildings": {
+    "turrets": [
+      {
+        "side": "blue",
+        "netId": 66660,
+        "alive": true,
+        "hp": 1478,
+        "maxHp": 5000,
+        "position": {
+          "x": 6919,
+          "z": 1483
+        },
+        "platesTaken": 4
+      },
+      {
+        "side": "blue",
+        "netId": 66666,
+        "alive": true,
+        "hp": 4750,
+        "maxHp": 4750,
+        "position": {
+          "x": 4281,
+          "z": 1253
+        },
+        "platesTaken": 0
+      },
+      {
+        "side": "blue",
+        "netId": 66669,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 981,
+          "z": 10441
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66672,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5000,
+        "position": {
+          "x": 5048,
+          "z": 4812
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66675,
+        "alive": true,
+        "hp": 2735,
+        "maxHp": 4750,
+        "position": {
+          "x": 3651,
+          "z": 3696
+        },
+        "platesTaken": 2
+      },
+      {
+        "side": "red",
+        "netId": 66685,
+        "alive": true,
+        "hp": 1400,
+        "maxHp": 3500,
+        "position": {
+          "x": 13052,
+          "z": 12612
+        },
+        "platesTaken": 3
+      },
+      {
+        "side": "red",
+        "netId": 66690,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5000,
+        "position": {
+          "x": 9767,
+          "z": 10113
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66695,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 3500,
+        "position": {
+          "x": 2177,
+          "z": 1807
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66699,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 4750,
+        "position": {
+          "x": 10481,
+          "z": 13650
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66704,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5000,
+        "position": {
+          "x": 7943,
+          "z": 13411
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66709,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 4750,
+        "position": {
+          "x": 13624,
+          "z": 10572
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66715,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 3500,
+        "position": {
+          "x": 1748,
+          "z": 2270
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66718,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5000,
+        "position": {
+          "x": 13327,
+          "z": 8226
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66723,
+        "alive": true,
+        "hp": 9999,
+        "maxHp": 9999,
+        "position": {
+          "x": 105,
+          "z": 134
+        },
+        "platesTaken": 0
+      },
+      {
+        "side": "red",
+        "netId": 66732,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 8955,
+          "z": 8510
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66738,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 4318,
+          "z": 13875
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66743,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 4750,
+        "position": {
+          "x": 1169,
+          "z": 4287
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66746,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 5846,
+          "z": 6396
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66749,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 13866,
+          "z": 4505
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66754,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 4750,
+        "position": {
+          "x": 11134,
+          "z": 11207
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "blue",
+        "netId": 66759,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 9000,
+        "position": {
+          "x": 10504,
+          "z": 1029
+        },
+        "platesTaken": 5
+      },
+      {
+        "side": "red",
+        "netId": 66762,
+        "alive": true,
+        "hp": 1400,
+        "maxHp": 3500,
+        "position": {
+          "x": 12611,
+          "z": 13084
+        },
+        "platesTaken": 3
+      },
+      {
+        "side": "red",
+        "netId": 66768,
+        "alive": true,
+        "hp": 9999,
+        "maxHp": 9999,
+        "position": {
+          "x": 14576,
+          "z": 14693
+        },
+        "platesTaken": 0
+      },
+      {
+        "side": "blue",
+        "netId": 66770,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5000,
+        "position": {
+          "x": 1512,
+          "z": 6699
+        },
+        "platesTaken": 5
+      }
+    ],
+    "inhibitors": [
+      {
+        "side": "blue",
+        "netId": 66663,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 2034,
+          "z": 1171
+        },
+        "lane": "bot",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      },
+      {
+        "side": "blue",
+        "netId": 66681,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 1109,
+          "z": 2091
+        },
+        "lane": "top",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      },
+      {
+        "side": "red",
+        "netId": 66698,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 12776,
+          "z": 12784
+        },
+        "lane": "mid",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      },
+      {
+        "side": "blue",
+        "netId": 66714,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 2008,
+          "z": 2079
+        },
+        "lane": "mid",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      },
+      {
+        "side": "red",
+        "netId": 66769,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 12800,
+          "z": 13745
+        },
+        "lane": "top",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      },
+      {
+        "side": "red",
+        "netId": 66774,
+        "alive": true,
+        "hp": 1,
+        "maxHp": 1,
+        "position": {
+          "x": 13719,
+          "z": 12845
+        },
+        "lane": "bot",
+        "nextSpawnAt": null,
+        "inSeconds": null
+      }
+    ],
+    "nexus": [
+      {
+        "side": "red",
+        "netId": 66767,
+        "alive": true,
+        "hp": 5500,
+        "maxHp": 5500,
+        "position": {
+          "x": 13243,
+          "z": 13235
+        }
+      },
+      {
+        "side": "blue",
+        "netId": 66773,
+        "alive": false,
+        "hp": 0,
+        "maxHp": 5500,
+        "position": {
+          "x": 1551,
+          "z": 1660
+        }
+      }
+    ]
+  },
+  "map": {
+    "minions": [
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 1572,
+          "z": 2226
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13113,
+          "z": 10678
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1884,
+          "z": 2582
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 2024,
+          "z": 2311
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 2048,
+          "z": 2008
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1939,
+          "z": 1611
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13296,
+          "z": 10899
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13377,
+          "z": 10600
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1618,
+          "z": 2588
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13672,
+          "z": 10706
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1802,
+          "z": 2669
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 1914,
+          "z": 2124
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 2015,
+          "z": 1713
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13475,
+          "z": 10855
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1718,
+          "z": 2396
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 2008,
+          "z": 2432
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13496,
+          "z": 10594
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1808,
+          "z": 2778
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 13228,
+          "z": 11016
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 1504,
+          "z": 3410
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 13798,
+          "z": 10722
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "melee",
+        "position": {
+          "x": 3762,
+          "z": 3911
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1498,
+          "z": 3904
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13336,
+          "z": 10378
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "siege",
+        "position": {
+          "x": 3979,
+          "z": 3935
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1492,
+          "z": 4250
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13196,
+          "z": 10216
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "caster",
+        "position": {
+          "x": 4086,
+          "z": 4160
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1424,
+          "z": 4516
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 13390,
+          "z": 9850
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "caster",
+        "position": {
+          "x": 3950,
+          "z": 4230
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 1392,
+          "z": 4846
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 13008,
+          "z": 2726
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "melee",
+        "position": {
+          "x": 4580,
+          "z": 4852
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 1904,
+          "z": 12124
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 12788,
+          "z": 2460
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "melee",
+        "position": {
+          "x": 4818,
+          "z": 5074
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 2142,
+          "z": 12460
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 12506,
+          "z": 2234
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "siege",
+        "position": {
+          "x": 5172,
+          "z": 5412
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 2316,
+          "z": 12682
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 12198,
+          "z": 2006
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "caster",
+        "position": {
+          "x": 5390,
+          "z": 5594
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 2598,
+          "z": 12892
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "caster",
+        "position": {
+          "x": 11932,
+          "z": 1774
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "caster",
+        "position": {
+          "x": 5684,
+          "z": 5834
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "caster",
+        "position": {
+          "x": 2898,
+          "z": 13088
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "siege",
+        "position": {
+          "x": 11044,
+          "z": 10828
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "super",
+        "position": {
+          "x": 10230,
+          "z": 13434
+        }
+      },
+      {
+        "side": "red",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13304,
+          "z": 11084
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 2086,
+          "z": 1622
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "siege",
+        "position": {
+          "x": 11312,
+          "z": 11054
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 10618,
+          "z": 13388
+        }
+      },
+      {
+        "side": "red",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13152,
+          "z": 11114
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 2047,
+          "z": 1456
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 1500,
+          "z": 2107
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "siege",
+        "position": {
+          "x": 11640,
+          "z": 11280
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "siege",
+        "position": {
+          "x": 10926,
+          "z": 13420
+        }
+      },
+      {
+        "side": "red",
+        "lane": "bot",
+        "type": "siege",
+        "position": {
+          "x": 13118,
+          "z": 11228
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 2163,
+          "z": 1209
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1166,
+          "z": 2306
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "melee",
+        "position": {
+          "x": 11824,
+          "z": 11556
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 11268,
+          "z": 13416
+        }
+      },
+      {
+        "side": "red",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 13232,
+          "z": 11490
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 2102,
+          "z": 1114
+        }
+      },
+      {
+        "side": "blue",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 1212,
+          "z": 2194
+        }
+      },
+      {
+        "side": "red",
+        "lane": "mid",
+        "type": "melee",
+        "position": {
+          "x": 12040,
+          "z": 11784
+        }
+      },
+      {
+        "side": "red",
+        "lane": "top",
+        "type": "melee",
+        "position": {
+          "x": 11600,
+          "z": 13436
+        }
+      },
+      {
+        "side": "red",
+        "lane": "bot",
+        "type": "melee",
+        "position": {
+          "x": 13316,
+          "z": 11724
+        }
+      }
+    ],
+    "wards": [
+      {
+        "side": "blue",
+        "type": "control",
+        "expiresAt": null,
+        "position": {
+          "x": 4910,
+          "z": 8606
+        }
+      },
+      {
+        "side": "red",
+        "type": "control",
+        "expiresAt": null,
+        "position": {
+          "x": 8282,
+          "z": 10258
+        }
+      },
+      {
+        "side": "red",
+        "type": "stealth",
+        "expiresAt": 2145,
+        "position": {
+          "x": 7312,
+          "z": 14034
+        }
+      },
+      {
+        "side": "red",
+        "type": "stealth",
+        "expiresAt": 2173,
+        "position": {
+          "x": 12064,
+          "z": 4702
+        }
+      },
+      {
+        "side": "red",
+        "type": "stealth",
+        "expiresAt": 2214,
+        "position": {
+          "x": 11502,
+          "z": 3904
+        }
+      },
+      {
+        "side": "red",
+        "type": "stealth",
+        "expiresAt": 2218,
+        "position": {
+          "x": 10298,
+          "z": 3070
+        }
+      },
+      {
+        "side": "red",
+        "type": "stealth",
+        "expiresAt": 2231,
+        "position": {
+          "x": 6564,
+          "z": 4682
+        }
+      }
+    ]
+  },
+  "ultimates": [],
+  "timeline": [
+    {
+      "t": 1920.7,
+      "type": "GameStart"
+    },
+    {
+      "t": 1987.2,
+      "type": "ChampionKill",
+      "team": "blue",
+      "detail": {
+        "killer": "Player4#TEST",
+        "killerChampion": "Vayne",
+        "victim": "Player9#TEST",
+        "victimChampion": "Nautilus",
+        "assists": [
+          {
+            "name": "Player2#TEST",
+            "champion": "Nunu & Willump"
+          },
+          {
+            "name": "Player3#TEST",
+            "champion": "Lucian"
+          },
+          {
+            "name": "Player5#TEST",
+            "champion": "Milio"
+          }
+        ]
+      }
+    },
+    {
+      "t": 1991.9,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player8#TEST",
+        "killerChampion": "Samira",
+        "victim": "Player3#TEST",
+        "victimChampion": "Lucian",
+        "assists": [
+          {
+            "name": "Aurora",
+            "champion": "Aurora"
+          },
+          {
+            "name": "Player9#TEST",
+            "champion": "Nautilus"
+          }
+        ]
+      }
+    },
+    {
+      "t": 1992.9,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player8#TEST",
+        "killerChampion": "Samira",
+        "victim": "Player2#TEST",
+        "victimChampion": "Nunu & Willump",
+        "assists": [
+          {
+            "name": "Aurora",
+            "champion": "Aurora"
+          },
+          {
+            "name": "Player9#TEST",
+            "champion": "Nautilus"
+          }
+        ]
+      }
+    },
+    {
+      "t": 1992.9,
+      "type": "Multikill",
+      "team": "red",
+      "detail": {
+        "by": "Player8#TEST",
+        "champion": "Samira",
+        "streak": 2
+      }
+    },
+    {
+      "t": 1992.9,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Aurora",
+        "killerChampion": "Aurora",
+        "victim": "Player4#TEST",
+        "victimChampion": "Vayne",
+        "assists": [
+          {
+            "name": "Player6#TEST",
+            "champion": "Varus"
+          },
+          {
+            "name": "Player8#TEST",
+            "champion": "Samira"
+          },
+          {
+            "name": "Player9#TEST",
+            "champion": "Nautilus"
+          }
+        ]
+      }
+    },
+    {
+      "t": 1994.2,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player8#TEST",
+        "killerChampion": "Samira",
+        "victim": "Player5#TEST",
+        "victimChampion": "Milio",
+        "assists": [
+          {
+            "name": "Aurora",
+            "champion": "Aurora"
+          }
+        ]
+      }
+    },
+    {
+      "t": 1994.2,
+      "type": "Multikill",
+      "team": "red",
+      "detail": {
+        "by": "Player8#TEST",
+        "champion": "Samira",
+        "streak": 3
+      }
+    },
+    {
+      "t": 2065.8,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player7#TEST",
+        "killerChampion": "Briar",
+        "victim": "Player1#TEST",
+        "victimChampion": "Garen",
+        "assists": [
+          {
+            "name": "Aurora",
+            "champion": "Aurora"
+          }
+        ]
+      }
+    },
+    {
+      "t": 2073.3,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player8#TEST",
+        "killerChampion": "Samira",
+        "victim": "Player4#TEST",
+        "victimChampion": "Vayne",
+        "assists": [
+          {
+            "name": "Player6#TEST",
+            "champion": "Varus"
+          }
+        ]
+      }
+    },
+    {
+      "t": 2079.5,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Aurora",
+        "killerChampion": "Aurora",
+        "victim": "Player3#TEST",
+        "victimChampion": "Lucian",
+        "assists": [
+          {
+            "name": "Player8#TEST",
+            "champion": "Samira"
+          },
+          {
+            "name": "Player9#TEST",
+            "champion": "Nautilus"
+          }
+        ]
+      }
+    },
+    {
+      "t": 2080.3,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Player8#TEST",
+        "killerChampion": "Samira",
+        "victim": "Player2#TEST",
+        "victimChampion": "Nunu & Willump",
+        "assists": [
+          {
+            "name": "Player6#TEST",
+            "champion": "Varus"
+          },
+          {
+            "name": "Player7#TEST",
+            "champion": "Briar"
+          }
+        ]
+      }
+    },
+    {
+      "t": 2080.3,
+      "type": "Multikill",
+      "team": "red",
+      "detail": {
+        "by": "Player8#TEST",
+        "champion": "Samira",
+        "streak": 2
+      }
+    },
+    {
+      "t": 2083.6,
+      "type": "ChampionKill",
+      "team": "red",
+      "detail": {
+        "killer": "Aurora",
+        "killerChampion": "Aurora",
+        "victim": "Player5#TEST",
+        "victimChampion": "Milio",
+        "assists": [
+          {
+            "name": "Player8#TEST",
+            "champion": "Samira"
+          }
+        ]
+      }
+    },
+    {
+      "t": 2083.6,
+      "type": "Multikill",
+      "team": "red",
+      "detail": {
+        "by": "Aurora",
+        "champion": "Aurora",
+        "streak": 2
+      }
+    },
+    {
+      "t": 2083.6,
+      "type": "Ace",
+      "detail": {
+        "by": "Aurora",
+        "champion": "Aurora",
+        "team": "CHAOS"
+      }
+    },
+    {
+      "t": 2103.2,
+      "type": "TurretKilled",
+      "team": "red",
+      "detail": {
+        "losing": "blue",
+        "lane": "mid",
+        "tier": "outer"
+      }
+    },
+    {
+      "t": 2108.3,
+      "type": "TurretKilled",
+      "team": "blue",
+      "detail": {
+        "losing": "red",
+        "lane": "bot",
+        "tier": "inner"
+      }
+    },
+    {
+      "t": 2110.4,
+      "type": "TurretKilled",
+      "team": "red",
+      "detail": {
+        "losing": "blue",
+        "lane": "mid",
+        "tier": "nexus"
+      }
+    },
+    {
+      "t": 2114.5,
+      "type": "TurretKilled",
+      "team": "red",
+      "detail": {
+        "losing": "blue",
+        "lane": "mid",
+        "tier": "nexus"
+      }
+    }
+  ]
+}
