@@ -5,7 +5,10 @@ const repo = createRepository();
 const [backup] = await repo.query(`SELECT now() AS captured_at,
   (SELECT row_to_json(s) FROM published_state s WHERE id=1) AS state,
   (SELECT coalesce(jsonb_agg(h),'[]') FROM published_history h) AS history,
-  (SELECT coalesce(jsonb_agg(p),'[]') FROM viewer_predictions p) AS predictions`);
+  (SELECT coalesce(jsonb_agg(p),'[]') FROM viewer_predictions p) AS predictions,
+  (SELECT coalesce(jsonb_agg(k),'[]') FROM access_keys k) AS access_keys,
+  (SELECT coalesce(jsonb_agg(d),'[]') FROM access_devices d) AS access_devices,
+  (SELECT coalesce(jsonb_agg(a),'[]') FROM access_audit a) AS access_audit`);
 const directory = new URL('../../server/data/backups/',import.meta.url);
 mkdirSync(directory,{recursive:true});
 const path = new URL('cloud-'+new Date().toISOString().replaceAll(':','-')+'.json',directory);

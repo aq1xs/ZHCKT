@@ -1,0 +1,8 @@
+{
+  "origin": "https://zhckt-api.vercel.app",
+  "publicJwk": {
+    "crv": "Ed25519",
+    "x": "246OK0gYUPIag6fM8boRlcZLDa1rBN1ERR10bj1W3gM",
+    "kty": "OKP"
+  }
+}

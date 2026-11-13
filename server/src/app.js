@@ -15,6 +15,7 @@ import { registerSecurity, limits } from './security.js';
 import { registerStudio } from './studio.js';
 import { STREAMKIT_CSS_LIMIT } from './streamkit-camera.js';
 import { createCloudPublisher } from './cloud-sync.js';
+import { createCloudAuth } from './cloud-auth.js';
 import { text, choice, object, id, revision, tournamentParams, fail } from './schema.js';
 
 const username = { type: 'string', pattern: '^[a-zA-Z0-9_.-]{3,40}$' };
@@ -39,12 +40,12 @@ export async function createApp({ dbPath, logger = false,
   origins = (process.env.ZHCKT_CORS_ORIGINS ?? '').split(',').map(value => value.trim()).filter(Boolean),
   docs = process.env.ZHCKT_ENABLE_DOCS === '1' || (process.env.NODE_ENV !== 'production' && process.env.ZHCKT_ENABLE_DOCS !== '0'),
   trustedProxies = (process.env.ZHCKT_TRUSTED_PROXIES ?? '').split(',').map(value => value.trim()).filter(Boolean),
-  cloudSync = false,
+  cloudSync = false, cloudAuth = false,
 } = {}) {
   const app = Fastify({
     logger: logger ? { ...(logger === true ? {} : logger), redact: [
       'req.headers.authorization', 'req.headers["x-prediction-token"]', 'req.body.password',
-      'res.headers["set-cookie"]', 'req.url',
+      'res.headers["set-cookie"]', 'req.url', 'req.body.key', 'req.body.lease',
     ] } : false,
     trustProxy: trustedProxies.length ? trustedProxies : false,
     bodyLimit: 128 * 1024, requestTimeout: 15_000,
@@ -58,6 +59,7 @@ export async function createApp({ dbPath, logger = false,
     ingestKey = '';
   }
   const db = openDatabase(dbPath);
+  const access = cloudAuth ? await createCloudAuth({db,...(cloudAuth===true?{}:cloudAuth)}) : null;
   const sockets = new Set();
   app.addHook('onClose', async () => db.close());
   app.setErrorHandler((error, request, reply) => {
@@ -73,6 +75,11 @@ export async function createApp({ dbPath, logger = false,
   app.decorateRequest('actor', null);
   app.addHook('onRequest', async (request, reply) => {
     const origin = request.headers.origin;
+    if (access) {
+      const host=request.headers.host ?? '';
+      if(!/^(127\.0\.0\.1|localhost|\[::1\])(?::\d+)?$/i.test(host)) fail(403,'Local server host required.');
+      if(request.url.startsWith('/api/') && origin && ![`http://${host}`,`https://${host}`,'tauri://localhost','http://tauri.localhost','https://tauri.localhost'].includes(origin)) fail(403,'Cross-origin access denied.');
+    }
     if (!origin || !origins.includes(origin)) return;
     reply.header('Access-Control-Allow-Origin', origin).header('Vary', 'Origin');
     reply.header('Access-Control-Expose-Headers', 'Retry-After');
@@ -94,9 +101,10 @@ export async function createApp({ dbPath, logger = false,
   } });
   if (docs) await app.register(swaggerUi, { routePrefix: '/docs' });
 
-  function requireUser(request) {
+  async function requireUser(request) {
     const match = /^Bearer ([A-Za-z0-9_-]{43})$/i.exec(request.headers.authorization ?? '');
     if (!match) fail(401, 'Organizer login required.');
+    if (access) { request.actor=await access.authorize(match[1]); return; }
     request.actor = db.prepare(`
       SELECT u.id, u.username, u.role FROM sessions s JOIN users u ON s.user_id = u.id
       WHERE s.token_hash = ? AND s.expires_at > ?
@@ -181,6 +189,7 @@ export async function createApp({ dbPath, logger = false,
     return { status: 'ok', service: 'zhckt', studio: 1 };
   });
   route('POST', '/api/auth/login', 'Получить токен организатора', async request => {
+    if(access) fail(403,'Вход по паролю отключён. Используйте облачный ключ доступа.');
     const { username, password } = request.body;
     const user = db.prepare('SELECT * FROM users WHERE username = ?').get(username);
     if (!await validPassword(password, user?.password_hash) || !user) fail(401, 'Invalid credentials.');
@@ -190,12 +199,29 @@ export async function createApp({ dbPath, logger = false,
     db.prepare('INSERT INTO sessions VALUES (?, ?, ?)').run(tokenHash(token), user.id, expiresAt);
     return { token, expiresAt, user: { id: user.id, username: user.username, role: user.role } };
   }, { rateLimit: limits.login, body: object({ username, password: text(200) }) });
+  route('GET','/api/auth/method','Способ входа',()=>({method:access?'key':'password',offlineHours:access?24:0}));
+  if(access) {
+    route('POST','/api/auth/key','Вход по облачному ключу',request=>access.login(request.body.key),{
+      rateLimit:limits.login,body:object({key:{type:'string',pattern:'^zhckt_[A-Za-z0-9_-]{43}$'}}),
+    });
+    route('POST','/api/auth/resume','Восстановить подтверждённый вход',()=>access.resume(),{rateLimit:limits.login,body:object({})});
+    route('GET','/api/access/keys','Ключи доступа',()=>access.admin('/api/admin/access-keys'),{secured:true});
+    route('POST','/api/access/keys','Создать ключ доступа',request=>access.admin('/api/admin/access-keys',request.body),{
+      secured:true,rateLimit:limits.organizer,body:object({label:text(80),role:choice('admin','operator'),
+        maxDevices:{type:'integer',minimum:1,maximum:20},expiresAt:{anyOf:[{type:'string',format:'date-time'},{type:'null'}]}}),
+    });
+    for(const operation of ['revoke','reset-devices']) route('POST','/api/access/keys/:keyId/'+operation,'Изменить доступ',
+      request=>access.admin('/api/admin/access-keys/'+request.params.keyId+'/'+operation,{}),
+      {secured:true,rateLimit:limits.organizer,params:object({keyId:id}),body:object({})});
+  }
   route('GET', '/api/auth/me', 'Проверить сессию организатора', request => request.actor, { secured: true });
-  route('POST', '/api/auth/logout', 'Завершить текущую сессию', (request, reply) => {
+  route('POST', '/api/auth/logout', 'Завершить текущую сессию', async (request, reply) => {
+    if(access) await access.logout();
     db.prepare('DELETE FROM sessions WHERE token_hash = ?').run(tokenHash(request.headers.authorization.split(' ')[1]));
     return reply.code(204).send();
   }, { secured: true, success: 204 });
   route('POST', '/api/organizers', 'Создать аккаунт организатора', async (request, reply) => {
+    if(access) fail(403,'Создавайте облачные ключи в разделе «Доступ».');
     if (request.actor.role !== 'owner') fail(403, 'Owner access required.');
     const { username, password } = request.body;
     if (db.prepare('SELECT 1 FROM users WHERE username = ?').get(username)) fail(409, 'Username already exists.');

@@ -1,0 +1,52 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { randomBytes, randomUUID } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { exportJWK, generateKeyPair, jwtVerify } from 'jose';
+import { createRepository } from '../src/repository.js';
+import { createCloudApp } from '../src/api.js';
+import { accessHash, newAccessKey } from '../src/access.js';
+
+test('real Postgres access: hashes, admin roles, device race, revocation, expiry, reset and audit',{timeout:120_000},async t=> {
+  const schema='qa_'+randomBytes(8).toString('hex'),root=createRepository(),repo=createRepository(undefined,{testSchema:schema});
+  await root.query('CREATE SCHEMA '+schema);t.after(()=>root.query('DROP SCHEMA '+schema+' CASCADE'));
+  await repo.transaction(readFileSync(new URL('../src/schema.sql',import.meta.url),'utf8').match(/(?:\$\$[\s\S]*?\$\$|'(?:''|[^'])*'|--[^\n]*|[^;])+;/g));
+  const pair=await generateKeyPair('EdDSA',{extractable:true}),publishToken=randomBytes(32).toString('base64url');
+  const app=createCloudApp({repository:repo,publishToken,signingJwk:await exportJWK(pair.privateKey)});t.after(()=>app.close());
+  async function call(method,url,payload,status=200,token) {
+    const r=await app.inject({method,url,payload,headers:token?{authorization:'Bearer '+token}:{}});
+    assert.equal(r.statusCode,status,`${method} ${url}: ${r.statusCode}`);assert.equal(r.headers['vercel-cdn-cache-control'],'no-store');return r.json();
+  }
+  const ownerId=randomUUID(),ownerKey=newAccessKey(),deviceId=randomUUID();
+  await repo.query('SELECT access_bootstrap($1,$2,$3,$4)',[ownerId,accessHash(ownerKey),ownerKey.slice(0,14),'QA Owner']);
+  await assert.rejects(repo.query('SELECT access_bootstrap($1,$2,$3,$4)',[randomUUID(),accessHash(newAccessKey()),'prefix','Other']),{code:'Z0409'});
+  await call('POST','/api/access/login',{key:newAccessKey(),deviceId,deviceName:'QA'},401);
+  const owner=await call('POST','/api/access/login',{key:ownerKey,deviceId,deviceName:'QA'}),base='/api/admin/access-keys';
+  const {payload}=await jwtVerify(owner.lease,pair.publicKey,{algorithms:['EdDSA']});assert.equal(payload.exp-payload.iat,86400);
+  await call('GET',base,undefined,401,publishToken);
+  const created=await call('POST',base,{label:'QA Operator',role:'operator',maxDevices:1,expiresAt:null},201,owner.lease);
+  const devices=[randomUUID(),randomUUID()],results=await Promise.all(devices.map(deviceId=>app.inject({method:'POST',url:'/api/access/login',payload:{key:created.key,deviceId,deviceName:'QA'}})));
+  assert.deepEqual(results.map(r=>r.statusCode).sort(),[200,403]);
+  const operator=results.find(r=>r.statusCode===200).json(),winningDevice=devices[results.findIndex(r=>r.statusCode===200)];
+  await call('GET',base,undefined,403,operator.lease);
+  await call('POST',base,{label:'Escalation',role:'admin',maxDevices:1,expiresAt:null},403,operator.lease);
+  const listed=await call('GET',base,undefined,200,owner.lease);
+  assert.equal(listed.keys.length,2);assert.doesNotMatch(JSON.stringify(listed),/token_hash|session_id/);assert.ok(!JSON.stringify(listed).includes(created.key));
+  assert.equal((await repo.query('SELECT token_hash FROM access_keys WHERE id=$1',[created.id]))[0].token_hash,accessHash(created.key));
+  await call('POST',base+'/'+created.id+'/reset-devices',{},200,owner.lease);
+  await call('POST','/api/access/refresh',{},401,operator.lease);
+  const operator2=await call('POST','/api/access/login',{key:created.key,deviceId:winningDevice,deviceName:'QA'});
+  await call('POST',base+'/'+created.id+'/revoke',{},200,owner.lease);
+  await call('POST','/api/access/refresh',{},401,operator2.lease);
+  await call('POST','/api/access/login',{key:created.key,deviceId:winningDevice,deviceName:'QA'},401);
+  await call('POST',base+'/'+ownerId+'/revoke',{},409,owner.lease);
+  const expiring=await call('POST',base,{label:'Expiring',role:'operator',maxDevices:1,expiresAt:new Date(Date.now()+3600_000).toISOString()},201,owner.lease);
+  const short=await call('POST','/api/access/login',{key:expiring.key,deviceId:randomUUID(),deviceName:'QA'});
+  const shortClaims=(await jwtVerify(short.lease,pair.publicKey)).payload;assert.ok(shortClaims.exp-shortClaims.iat<=3600);
+  await repo.query("UPDATE access_keys SET expires_at=now()-interval '1 second' WHERE id=$1",[expiring.id]);
+  await call('POST','/api/access/refresh',{},401,short.lease);
+  assert.ok(Number((await repo.query('SELECT count(*) AS n FROM access_audit'))[0].n)>=8);
+  const replay=await call('POST','/api/access/login',{key:ownerKey,deviceId,deviceName:'QA'});
+  await call('POST','/api/access/refresh',{},401,owner.lease);
+  await call('POST','/api/access/refresh',{},200,replay.lease);
+});

@@ -3,11 +3,14 @@ import { esc, active, team, score, locks, champion, crest, connect, catalog, por
 import { setupCompetition, competitionBracket, statisticsPage, matchDialog, roundFields, roundPayload, updateRoundFields } from './competition.js';
 import './competition.css';
 import { livePlayerKey, duelPlayer } from './live-presentation.js';
+import { accessUi } from './access.js';
 const data = await catalog();
 let state, revision = 0, snapshot, status = {}, draftFeed = {}, page = location.hash.slice(1) || 'studio', connected = false;
 const main = document.querySelector('#main'), modal = document.querySelector('#modal');
 let stopConnection, dirty = false, draftRevision, modalRevision, reloadEditor, actor, renderHeld = false;
 let cloudStatus, cloudLoading = false;
+let authMethod={method:'key'},authPoll;
+const access=accessUi({actor:()=>actor,dialog,modal,render:()=>{if(page==='access')render();},toast});
 function cloudPanel() {
   if (!cloudStatus && !cloudLoading) {
     cloudLoading = true;
@@ -23,12 +26,13 @@ function downloadJson(value,name) {
   const link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
 async function login() {
-  stopConnection?.(); connected = false; state = null;
+  stopConnection?.(); clearInterval(authPoll); connected = false; state = null; actor=null;dirty=false;modal.close();access.reset();cloudStatus=null;
   $('#nav').innerHTML = '';
-  main.innerHTML = '<section class="panel login-panel"><div class="eyebrow">ZHCKT BROADCAST STUDIO</div><h1>Organizer sign in</h1><p>Use your existing ZHCKT server account.</p><form id="login-form"><label class="field">Username<input name="username" autocomplete="username" required autofocus></label><label class="field">Password<input type="password" name="password" autocomplete="current-password" required></label><p id="login-error" role="alert"></p><button class="primary full">Sign in</button></form></section>';
+  const key=authMethod.method==='key';
+  main.innerHTML = '<section class="panel login-panel"><div class="eyebrow">ZHCKT BROADCAST STUDIO</div><h1>'+(key?'Вход по ключу':'Organizer sign in')+'</h1><p>'+(key?'Введите ключ, полученный от администратора. Для первого входа нужен интернет.':'Use your existing ZHCKT server account.')+'</p><form id="login-form">'+(key?'<label class="field">Ключ доступа<input type="password" name="key" autocomplete="off" spellcheck="false" required autofocus placeholder="zhckt_…"></label><p class="helper">Подтверждённый вход сохраняется до 24 часов офлайн.</p>':'<label class="field">Username<input name="username" autocomplete="username" required autofocus></label><label class="field">Password<input type="password" name="password" autocomplete="current-password" required></label>')+'<p id="login-error" role="alert"></p><button class="primary full">'+(key?'Войти':'Sign in')+'</button></form></section>';
   $('#login-form').onsubmit = async e => {
     e.preventDefault(); e.submitter.disabled = true;
-    try { const result = await api('/api/auth/login', 'POST', Object.fromEntries(new FormData(e.target))); setToken(result.token); await boot(); }
+    try { const values=Object.fromEntries(new FormData(e.target));if(key)values.key=values.key.trim();const result = await api(key?'/api/auth/key':'/api/auth/login', 'POST', values); e.target.reset();setToken(result.token); await boot(); }
     catch (error) { $('#login-error').textContent = error.message; }
     finally { e.submitter.disabled = false; }
   };
@@ -36,6 +40,8 @@ async function login() {
 async function boot() {
   try {
     actor = await api('/api/auth/me'); receive(await api('/api/studio/state'));
+    clearInterval(authPoll);
+    if(actor.access) authPoll=setInterval(async()=>{try{actor=await api('/api/auth/me');const el=$('#access-state');if(el)el.textContent=(actor.access.online?'Доступ подтверждён сервером':'Офлайн-доступ')+' · до '+new Date(actor.access.expiresAt).toLocaleString();}catch(error){if(error.status===401 || error.status===403){setToken(null);await login();$('#login-error').textContent=error.message;}}},60_000);
     stopConnection?.();
     stopConnection = connect(async msg => {
       try { receive(msg.state ? await api('/api/studio/state') : msg); }
@@ -164,10 +170,10 @@ function connectionPage() {
 function render() {
   if (!state || dirty || renderHeld) return; if (!pages[page]) page = 'studio';
   document.documentElement.style.setProperty('--blue', state.settings.blue); document.documentElement.style.setProperty('--red', state.settings.red);
-  $('#nav').innerHTML = Object.entries(pages).map(([key, [name, path]], i) => `<button data-command="page:${key}" class="${key === page ? 'active' : ''}"><svg viewBox="0 0 24 24"><path d="${path}"/></svg>${name}${key === page ? `<span class="nav-number">0${i + 1}</span>` : ''}</button>`).join('');
+  $('#nav').innerHTML = Object.entries(pages).filter(([key])=>key!=='access'||actor?.access).map(([key, [name, path]], i) => `<button data-command="page:${key}" class="${key === page ? 'active' : ''}"><svg viewBox="0 0 24 24"><path d="${path}"/></svg>${name}${key === page ? `<span class="nav-number">0${i + 1}</span>` : ''}</button>`).join('');
   $('#nav').insertAdjacentHTML('beforeend', '<button data-command="logout">Sign out · ' + esc(actor?.username || '') + '</button>');
   $('#breadcrumb').textContent = pages[page][0];
-  main.innerHTML = (page === 'teams' ? participantsPanel() : '') + ({ statistics: statisticsPage, studio, tournaments, teams: teamsPage, bracket: bracketPage, draft: draftPage, settings: settingsPage, connection: connectionPage })[page](); updateDraftFeed();
+  main.innerHTML = (page === 'teams' ? participantsPanel() : '') + ({ statistics: statisticsPage, studio, tournaments, teams: teamsPage, bracket: bracketPage, draft: draftPage, settings: settingsPage, connection: connectionPage,access:()=>access.page() })[page](); updateDraftFeed();
   updateStatus();
 }
 const field = (name, title, value = '', attrs = '') => `<label class="field">${title}<input name="${name}" value="${esc(value)}" ${attrs}></label>`;
@@ -255,6 +261,7 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-command]'); if (!b || b.disabled) return; const [cmd, arg] = b.dataset.command.split(':');
   try {
     if (cmd === 'page') { dirty = false; page = arg; location.hash = arg; render(); }
+    else if(cmd.startsWith('keys-')) await access.command(cmd,arg);
     else if (cmd === 'close-modal') modal.close();
     else if (cmd === 'reload-editor') reloadEditor?.();
     else if (cmd === 'reload-form') { dirty = false; render(); }
@@ -323,4 +330,7 @@ setupCompetition({ state: () => state, actor: () => actor, data, modal, dialog, 
   page: value => { dirty = false; page = value; location.hash = value; render(); },
   editTournament: id => entityModal('tournament', id),
 });
+pages.access=['Доступ','M7 11V7a5 5 0 0 1 10 0v4 M5 11h14v10H5z'];
+authMethod=await api('/api/auth/method').catch(()=>({method:'key'}));
+if(authMethod.method==='key')try{setToken((await api('/api/auth/resume','POST',{})).token);}catch{setToken(null);}
 await (session.token ? boot() : login());

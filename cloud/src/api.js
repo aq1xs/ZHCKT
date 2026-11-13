@@ -3,13 +3,14 @@ import { createHash, createHmac, randomBytes, randomUUID, timingSafeEqual } from
 import { createRepository } from './repository.js';
 import { fail, statistics, championStatistics, predictionSummary, points, predictionsOpen } from './model.js';
 import { publishSchema, paramsSchema, pickSchema, editSchema, normalizeDocument } from './validation.js';
+import { registerAccess } from './access.js';
 
 const digest = token => createHash('sha256').update(token).digest('hex');
 export function createCloudApp({ repository = createRepository(), publishToken = process.env.PUBLISH_TOKEN,
   origins = (process.env.CORS_ORIGINS ?? '').split(',').map(s => s.trim()).filter(Boolean), logger = false,
-  vercel = process.env.VERCEL === '1', fastifyFactory = Fastify } = {}) {
+  vercel = process.env.VERCEL === '1', fastifyFactory = Fastify, signingJwk } = {}) {
   if (!/^[A-Za-z0-9_-]{43}$/.test(publishToken ?? '')) throw new Error('PUBLISH_TOKEN must be a 32-byte base64url secret');
-  const app = fastifyFactory({ logger, bodyLimit: 2*1024*1024, requestTimeout: 20_000,
+  const app = fastifyFactory({ logger: logger ? { ...(logger===true?{}:logger), redact:['req.headers.authorization','req.body.key','req.body.lease','req.url'] } : false, bodyLimit: 2*1024*1024, requestTimeout: 20_000,
     ajv: { customOptions: { removeAdditional: false, coerceTypes: false } } });
   const authorize = async request => {
     const value = request.headers.authorization?.replace(/^Bearer /,'') ?? '';
@@ -39,12 +40,12 @@ export function createCloudApp({ repository = createRepository(), publishToken =
     reply.header('X-Content-Type-Options','nosniff').header('Referrer-Policy','no-referrer')
       .header('Cache-Control','no-store').header('Vercel-CDN-Cache-Control','no-store');
     const origin=request.headers.origin;
-    const publicRead=['GET','HEAD'].includes(request.method) && !request.url.includes('/mine') && !request.url.startsWith('/api/admin') && !request.url.startsWith('/api/sync');
+    const publicRead=['GET','HEAD'].includes(request.method) && !request.url.includes('/mine') && !request.url.startsWith('/api/admin') && !request.url.startsWith('/api/access') && !request.url.startsWith('/api/sync');
     if (publicRead) reply.header('Access-Control-Allow-Origin','*');
     else if (origin && (origins.includes(origin) || origin === 'https://' + request.headers.host)) reply.header('Access-Control-Allow-Origin',origin).header('Vary','Origin');
     else if (origin) fail(403,'Origin is not allowed.');
     if (request.method==='OPTIONS') return reply.header('Access-Control-Allow-Methods','GET,POST,PUT,OPTIONS')
-      .header('Access-Control-Allow-Headers','Content-Type,X-Prediction-Token').header('Access-Control-Max-Age','600').code(204).send();
+      .header('Access-Control-Allow-Headers','Authorization,Content-Type,X-Prediction-Token').header('Access-Control-Max-Age','600').code(204).send();
   });
   function cached(reply, value, seconds=30) { return reply.header('Cache-Control','public, max-age=0, must-revalidate')
     .header('Vercel-CDN-Cache-Control',`public, s-maxage=${seconds}, stale-while-revalidate=60`).send(value); }
@@ -82,5 +83,6 @@ export function createCloudApp({ repository = createRepository(), publishToken =
     return {tournamentId:t.id,tournament:t.name,exportedAt:new Date().toISOString(),...predictionSummary(t,rows),
       predictions:rows.map(r=>({...r,points:t.status==='completed'&&t.format==='double'?points(r.playerIds,t.standings):null}))};
   });
+  registerAccess(app,{repository,rate,signingJwk});
   return app;
 }
