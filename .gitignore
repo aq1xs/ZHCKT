@@ -31,3 +31,4 @@ server/src/imports/
 server/rift/docs/references/
 cloud/coverage/
 cloud/backups/
+website/dist/

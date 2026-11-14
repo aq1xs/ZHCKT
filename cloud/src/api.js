@@ -1,7 +1,7 @@
 import Fastify from 'fastify';
 import { createHash, createHmac, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { createRepository } from './repository.js';
-import { fail, statistics, championStatistics, predictionSummary, points, predictionsOpen } from './model.js';
+import { fail, statistics, championStatistics, predictionSummary, points, predictionsOpen, ranks } from './model.js';
 import { publishSchema, paramsSchema, pickSchema, editSchema, normalizeDocument } from './validation.js';
 import { registerAccess } from './access.js';
 
@@ -47,10 +47,15 @@ export function createCloudApp({ repository = createRepository(), publishToken =
     if (request.method==='OPTIONS') return reply.header('Access-Control-Allow-Methods','GET,POST,PUT,OPTIONS')
       .header('Access-Control-Allow-Headers','Authorization,Content-Type,X-Prediction-Token').header('Access-Control-Max-Age','600').code(204).send();
   });
-  function cached(reply, value, seconds=30) { return reply.header('Cache-Control','public, max-age=0, must-revalidate')
-    .header('Vercel-CDN-Cache-Control',`public, s-maxage=${seconds}, stale-while-revalidate=60`).send(value); }
+  function cached(reply, value, seconds=30, stale=60) { return reply.header('Cache-Control','public, max-age=0, must-revalidate')
+    .header('Vercel-CDN-Cache-Control',`public, s-maxage=${seconds}, stale-while-revalidate=${stale}`).send(value); }
   app.get('/',async()=>({service:'zhckt-cloud',version:1,links:{health:'/health',tournaments:'/api/tournaments',statistics:'/api/stats/players'}}));
   app.get('/health',async()=>({status:(await state())?'ok':'unavailable',service:'zhckt-cloud'}));
+  app.get('/api/site',async(request,reply)=>{
+    const row=await state(),doc=row.document;
+    return cached(reply,{...doc,version:Number(row.version),updatedAt:row.updated_at,
+      featuredTournamentId:doc.featuredTournamentId ?? doc.tournaments[0]?.id ?? null},10,0);
+  });
   app.get('/api/tournaments',async(request,reply)=>cached(reply,(await state()).document.tournaments.map(t=>({id:t.id,name:t.name,format:t.format,status:t.status,revision:t.revision,eventDate:t.eventDate}))));
   app.get('/api/tournaments/:tournamentId',{schema:{params:paramsSchema}},async(request,reply)=>cached(reply,await tournament(request.params.tournamentId)));
   app.get('/api/stats/players',async(request,reply)=> { const doc=(await state()).document; return cached(reply,statistics(doc.players,doc.tournaments.flatMap(t=>t.games),doc.tournaments.flatMap(t=>t.matches))); });
@@ -80,8 +85,9 @@ export function createCloudApp({ repository = createRepository(), publishToken =
     repository.save(request.params.tournamentId,null,privatePick(request),request.body,request.body.revision));
   app.get('/api/admin/tournaments/:tournamentId/predictions/export',{onRequest:authorize,schema:{params:paramsSchema}},async request=> {
     const t=await tournament(request.params.tournamentId),rows=await repository.predictions(t.id);
-    return {tournamentId:t.id,tournament:t.name,exportedAt:new Date().toISOString(),...predictionSummary(t,rows),
-      predictions:rows.map(r=>({...r,points:t.status==='completed'&&t.format==='double'?points(r.playerIds,t.standings):null}))};
+    const names=new Map(t.participants.map(p=>[p.id,p.nickname]));
+    return {tournamentId:t.id,tournament:t.name,format:t.format,exportedAt:new Date().toISOString(),participants:t.participants.map(p=>({id:p.id,nickname:p.nickname})),...predictionSummary(t,rows),
+      predictions:rows.map(r=>({...r,ranking:r.playerIds.map((id,index)=>({position:index+1,place:ranks[t.format][index],playerId:id,nickname:names.get(id)??id})),points:t.status==='completed'&&t.format==='double'?points(r.playerIds,t.standings):null}))};
   });
   registerAccess(app,{repository,rate,signingJwk});
   return app;

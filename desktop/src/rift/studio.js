@@ -4,30 +4,39 @@ import { setupCompetition, competitionBracket, statisticsPage, matchDialog, roun
 import './competition.css';
 import { livePlayerKey, duelPlayer } from './live-presentation.js';
 import { accessUi } from './access.js';
+import { predictionNames, predictionsCsv } from './prediction-export.js';
 const data = await catalog();
 let state, revision = 0, snapshot, status = {}, draftFeed = {}, page = location.hash.slice(1) || 'studio', connected = false;
 const main = document.querySelector('#main'), modal = document.querySelector('#modal');
 let stopConnection, dirty = false, draftRevision, modalRevision, reloadEditor, actor, renderHeld = false;
-let cloudStatus, cloudLoading = false;
-let authMethod={method:'key'},authPoll;
+let cloudStatus, cloudLoading = false, predictionExport;
+let authMethod={method:'key'},authPoll,cloudPoll;
 const access=accessUi({actor:()=>actor,dialog,modal,render:()=>{if(page==='access')render();},toast});
 function cloudPanel() {
   if (!cloudStatus && !cloudLoading) {
     cloudLoading = true;
-    api('/api/cloud/status').then(value => { cloudStatus=value; if(page==='connection') render(); })
-      .catch(error => { cloudStatus={error:error.message}; if(page==='connection') render(); }).finally(()=>{cloudLoading=false;});
+    api('/api/cloud/status').then(value => { cloudStatus=value; if(['connection','tournaments'].includes(page)) render(); })
+      .catch(error => { cloudStatus={error:error.message}; if(['connection','tournaments'].includes(page)) render(); }).finally(()=>{cloudLoading=false;});
   }
   const c=cloudStatus;
   return panel('Cloud publication', !c ? '<p>Checking cloud connection…</p>' :
-    `<div class="kv"><span>Public API</span><code>${esc(c.origin || 'Not configured')}</code></div><p>${esc(c.error || (c.enabled ? c.pending ? 'Changes waiting to upload' : 'Published · version ' + c.version : 'Disabled'))}</p><p class="helper">Last successful upload: ${esc(c.lastSuccess ? new Date(c.lastSuccess).toLocaleString() : '—')}. BlueBottle, HUD and cameras run locally. Only allowlisted ZHCKT tournaments are published.</p><div class="row wrap">${button('Refresh status','cloud-status')}${actor?.role==='owner'&&c.enabled ? button('Publish changes','cloud-sync')+button('Download predictions JSON','cloud-predictions') : ''}</div>`);
+    `<div class="kv"><span>Public API</span><code>${esc(c.origin || 'Not configured')}</code></div><p>${esc(c.error || (c.enabled ? c.pending ? 'Ожидает отправки в облако' : 'Опубликовано · версия ' + c.version : 'Отключено'))}</p><p class="helper">Последняя публикация: ${esc(c.lastSuccess ? new Date(c.lastSuccess).toLocaleString() : '—')}. Турнир для главной выбирается кнопкой в разделе Tournaments. Предыдущие публикации сохраняются в архиве.</p><div class="row wrap">${button('Обновить статус','cloud-status')}${actor?.role==='owner'&&c.enabled ? button('Отправить изменения','cloud-sync')+button('Посмотреть пикемы','cloud-predictions') : ''}</div>`);
 }
 function downloadJson(value,name) {
   const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));
   const link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
+async function showPredictions(id) {
+  const t=state.tournaments.find(t=>t.id===(id||state.tournamentId));
+  if(!t||t.origin!=='zhckt')throw new Error('Выберите опубликованный турнир ЖЦКТ.');
+  predictionExport=await api('/api/cloud/tournaments/'+t.id+'/predictions/export');
+  const data=predictionExport;
+  dialog('Пикемы · '+esc(t.name),`<p>Прогнозов: <b>${data.predictions.length}</b>. В каждой строке — ник зрителя и его расстановка.</p><div class="row wrap">${button('Скачать CSV (Excel)','prediction-csv','','type="button"')}${button('Скачать JSON','prediction-json','','type="button"')}</div>${data.predictions.length?`<div class="table-scroll"><table><thead><tr><th>Зритель</th>${(data.format==='single'?['1','2','3–4','3–4','5–8','5–8','5–8','5–8']:['1','2','3','4','5–6','5–6','7–8','7–8']).map(p=>'<th>'+p+'</th>').join('')}<th>Очки</th></tr></thead><tbody>${data.predictions.map(p=>'<tr><td>'+esc(p.nickname)+'</td>'+predictionNames(p,data.participants).map(name=>'<td>'+esc(name)+'</td>').join('')+'<td>'+esc(p.points??'—')+'</td></tr>').join('')}</tbody></table></div>`:'<p class="helper">Зрители ещё не оставили прогнозов.</p>'}`,'Закрыть');
+  $('#modal-form').onsubmit=e=>{e.preventDefault();modal.close();};
+}
 async function login() {
-  stopConnection?.(); clearInterval(authPoll); connected = false; state = null; actor=null;dirty=false;modal.close();access.reset();cloudStatus=null;
-  $('#nav').innerHTML = '';
+  stopConnection?.(); clearInterval(authPoll);clearInterval(cloudPoll); connected = false; state = null; actor=null;dirty=false;modal.close();access.reset();cloudStatus=null;
+  $('#nav').innerHTML = '';predictionExport=null;
   const key=authMethod.method==='key';
   main.innerHTML = '<section class="panel login-panel"><div class="eyebrow">ZHCKT BROADCAST STUDIO</div><h1>'+(key?'Вход по ключу':'Organizer sign in')+'</h1><p>'+(key?'Введите ключ, полученный от администратора. Для первого входа нужен интернет.':'Use your existing ZHCKT server account.')+'</p><form id="login-form">'+(key?'<label class="field">Ключ доступа<input type="password" name="key" autocomplete="off" spellcheck="false" required autofocus placeholder="zhckt_…"></label><p class="helper">Подтверждённый вход сохраняется до 24 часов офлайн.</p>':'<label class="field">Username<input name="username" autocomplete="username" required autofocus></label><label class="field">Password<input type="password" name="password" autocomplete="current-password" required></label>')+'<p id="login-error" role="alert"></p><button class="primary full">'+(key?'Войти':'Sign in')+'</button></form></section>';
   $('#login-form').onsubmit = async e => {
@@ -41,6 +50,8 @@ async function boot() {
   try {
     actor = await api('/api/auth/me'); receive(await api('/api/studio/state'));
     clearInterval(authPoll);
+    clearInterval(cloudPoll);
+    cloudPoll=setInterval(async()=>{if(!cloudStatus?.pending||cloudLoading)return;cloudLoading=true;try{cloudStatus=await api('/api/cloud/status');if(['connection','tournaments'].includes(page))render();}catch{}finally{cloudLoading=false;}},10_000);
     if(actor.access) authPoll=setInterval(async()=>{try{actor=await api('/api/auth/me');const el=$('#access-state');if(el)el.textContent=(actor.access.online?'Доступ подтверждён сервером':'Офлайн-доступ')+' · до '+new Date(actor.access.expiresAt).toLocaleString();}catch(error){if(error.status===401 || error.status===403){setToken(null);await login();$('#login-error').textContent=error.message;}}},60_000);
     stopConnection?.();
     stopConnection = connect(async msg => {
@@ -119,7 +130,16 @@ function studio() {
   `<div class="stat-row"><div class="stat"><div class="stat-label">TOURNAMENT</div><strong>${esc(t?.name || 'Not selected')}</strong><small>${t ? format(t) : 'Create a tournament'}</small></div><div class="stat"><div class="stat-label">CURRENT SERIES</div><strong>${m ? `${esc(team(state, m.teamIds[0]).tag)} <span class="muted">vs</span> ${esc(team(state, m.teamIds[1]).tag)}` : 'No series'}</strong><small>${m ? `${m.games.length} games recorded · BO${m.bestOf}` : 'Select participants'}</small></div><div class="stat"><div class="stat-label">BROADCAST SOURCE</div><strong>${state.settings.source === 'demo' ? '<span style="color:#f5c542">Demo mode</span>' : 'Live telemetry'}</strong><small>${state.settings.source === 'demo' ? 'Synthetic data · DEMO label on HUD' : 'BlueBottle → ZHCKT → OBS'}</small></div></div>` +
   `<div class="studio-grid"><div><section class="panel"><div class="panel-head"><div class="row"><h2>Broadcast preview</h2><span class="badge">${state.settings.source === 'demo' ? 'DEMO' : 'PROGRAM'}</span></div>${sceneButtons()}</div><div class="preview-wrap"><iframe title="HUD preview" src="${serverOrigin}/overlay.html?preview=1"></iframe></div><div class="preview-toolbar"><span>↳ OBS output follows this preview</span><span>16:9 / 1080P</span></div></section><div class="grid two" style="margin-top:18px">${panel('Data source', `<div class="row spread"><span class="helper">Broadcast mode</span>${sourceButtons()}</div><div class="source-card ${status.connected ? 'connected' : ''}"><div class="row"><span class="dot"></span>BlueBottle spectator</div><p id="feed-detail"></p></div><div id="duel-focus"></div>`, '<span class="mini-label">INPUT 01</span>')}${panel('OBS browser source', `<div class="helper">Add a Browser source at 1920 × 1080.</div><div class="obs-link"><code>${overlayUrl()}</code>${button('Copy', 'copy-overlay', 'small')}</div>`, '<span class="mini-label">OUTPUT 01</span>')}</div></div><div class="studio-aside">${cameraPanel()}${panel('On-air match', matchCard(), '<span class="status-dot" style="background:var(--accent)"></span>')}${panel('Quick actions', `<div class="stack">${button('＋ New series', 'new-series', 'ghost full')}${button('⇄ Swap sides', 'swap', 'ghost full', !m || m.resolved ? 'disabled' : '')}${button('Customize overlay →', 'page:settings', 'ghost full')}</div><div class="divider"></div><div class="helper">Picks, Fearless history and series scores are saved automatically.</div>`)}</div></div>`;
 }
-function tournaments() { return heading('COMPETITION', 'Tournaments', 'From ARAM duels to team playoffs.', button('+ Create tournament', 'new-tournament', 'primary')) + `<div class="cards">${state.tournaments.map(t => `<article class="entity-card">${crest({ name: t.name, tag: t.mode, logo: t.logo })}<h2>${esc(t.name)}</h2><p>${format(t)}</p><div class="kv"><span>Series</span><span>${t.matches.length}</span></div><div class="actions">${button(t.id === state.tournamentId ? '✓ Active' : 'Select', 'select-tournament:' + t.id, t.id === state.tournamentId ? 'primary small' : 'small')}${button('Edit', 'edit-tournament:' + t.id, 'small ghost')}</div></article>`).join('')}</div>`; }
+function tournaments() {
+  if(!cloudStatus&&!cloudLoading)cloudPanel();
+  const c=cloudStatus,published=new Set(c?.tournamentIds??[]);
+  return heading('COMPETITION', 'Tournaments', 'Турнир для эфира и главный турнир сайта выбираются отдельно.', button('+ Create tournament', 'new-tournament', 'primary'))+
+    (c?.error?`<p class="notice" role="status">${esc(c.error)} ${button('Обновить статус','cloud-status','small')}</p>`:'')+
+    `<div class="cards">${state.tournaments.map(t=>{
+      const queued=c?.pending&&c.requestedFeaturedTournamentId===t.id,featured=c?.featuredTournamentId===t.id;
+      return `<article class="entity-card">${crest({name:t.name,tag:t.mode,logo:t.logo})}<h2>${esc(t.name)}</h2><p>${format(t)}</p><div class="kv"><span>Series</span><span>${t.matches.length}</span></div>${queued?'<p class="badge gold">Ожидает публикации на главной</p>':featured?'<p class="badge green">Главный турнир сайта</p>':published.has(t.id)?'<p class="badge">В архиве сайта</p>':''}<div class="actions">${button(t.id===state.tournamentId?'✓ Для эфира':'Выбрать для эфира','select-tournament:'+t.id,t.id===state.tournamentId?'primary small':'small')}${button('Edit','edit-tournament:'+t.id,'small ghost')}${actor?.role==='owner'&&t.origin==='zhckt'?button('Опубликовать и сделать главным на сайте','cloud-publish:'+t.id,'small full',!c?.enabled?'disabled':'')+(published.has(t.id)?button('Посмотреть / выгрузить пикемы','cloud-predictions:'+t.id,'small full'):''):''}</div></article>`;
+    }).join('')}</div>`;
+}
 function teamsPage() { return heading('ROSTER MANAGEMENT', 'Teams & players', 'Shared player and team library. Register participants in the tournament panel above.', button('+ Player', 'new-player') + button('+ Team', 'new-team', 'primary')) + `<div class="cards">${state.teams.map(t => `<article class="entity-card"><div class="row spread">${crest(t)}<span class="badge">${state.players.filter(p => p.teamId === t.id).length} PLAYERS</span></div><h2>${esc(t.name)}</h2><p>${esc(t.tag)}</p>${button('Edit', 'edit-team:' + t.id, 'small ghost')}</article>`).join('')}</div><section class="panel" style="margin-top:24px"><div class="panel-head"><h2>Player library</h2><span class="badge">${state.players.length} PLAYERS</span></div>${state.players.length ? `<div class="table-scroll"><table><thead><tr><th>PLAYER</th><th>TEAM</th><th>ROLE</th><th>RIOT ID</th><th>REGION</th><th></th></tr></thead><tbody>${state.players.map(p => `<tr><td><b>${esc(p.name)}</b></td><td>${esc(state.teams.find(t => t.id === p.teamId)?.name || 'No team')}</td><td>${esc(p.role || '—')}</td><td>${esc(p.riotId || '—')}</td><td>${esc(p.region)}</td><td>${button('Edit', 'edit-player:' + p.id, 'small')}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">Add players to show their broadcast names in the HUD.</div>'}</section>`; }
 function participantsPanel() {
   if (!active(state).tournament) return '';
@@ -267,8 +287,11 @@ document.addEventListener('click', async e => {
     else if (cmd === 'reload-form') { dirty = false; render(); }
     else if (cmd === 'start') await action('start');
     else if (cmd === 'logout') { await api('/api/auth/logout', 'POST'); setToken(null); await login(); }
-    else if (cmd === 'cloud-status' || cmd === 'cloud-sync') { cloudStatus=await api(cmd==='cloud-sync'?'/api/cloud/sync':'/api/cloud/status',cmd==='cloud-sync'?'POST':'GET'); if(page==='connection') render(); }
-    else if (cmd === 'cloud-predictions') { const t=active(state).tournament; if(!t || t.origin!=='zhckt') throw new Error('Select a published ZHCKT tournament first.'); downloadJson(await api('/api/cloud/tournaments/'+t.id+'/predictions/export'),'zhckt-predictions-'+t.id+'.json'); }
+    else if (cmd === 'cloud-status' || cmd === 'cloud-sync') { cloudStatus=await api(cmd==='cloud-sync'?'/api/cloud/sync':'/api/cloud/status',cmd==='cloud-sync'?'POST':'GET'); if(['connection','tournaments'].includes(page)) render(); }
+    else if (cmd === 'cloud-publish') { b.disabled=true;try{cloudStatus=await api('/api/cloud/tournaments/'+arg+'/publish','POST');render();toast(cloudStatus.pending?'Публикация сохранена в очереди. '+(cloudStatus.error||'Ждём соединения с облаком.'):'Турнир опубликован и назначен главным на сайте.',Boolean(cloudStatus.error));}finally{b.disabled=false;} }
+    else if (cmd === 'cloud-predictions') await showPredictions(arg);
+    else if (cmd === 'prediction-json' && predictionExport) downloadJson(predictionExport,'zhckt-pickems-'+predictionExport.tournamentId+'.json');
+    else if (cmd === 'prediction-csv' && predictionExport) { const url=URL.createObjectURL(new Blob([predictionsCsv(predictionExport)],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='zhckt-pickems-'+predictionExport.tournamentId+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),30000); }
     else if (cmd === 'export') { const state = await api('/api/studio/export'); const url = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' })); const link = document.createElement('a'); link.href = url; link.download = 'zhckt-studio.json'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 30000); }
     else if (cmd === 'inspect-draft') { const result = await api('/api/studio/draft'); dialog(draftFeed.source==='bluebottle'?'BlueBottle draft':'Companion draft', '<pre class="json-view">' + esc(JSON.stringify(result, null, 2)) + '</pre>', 'Close'); bindModal(async () => {}); }
     else if (cmd === 'new-tournament' || cmd === 'edit-tournament') await entityModal('tournament', arg);

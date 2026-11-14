@@ -24,8 +24,14 @@ BEGIN
   SELECT * INTO current_row FROM published_state WHERE id=1 FOR UPDATE;
   IF current_row.content_hash=new_hash THEN RETURN jsonb_build_object('version',current_row.version,'contentHash',new_hash); END IF;
   IF current_row.version<>base_version THEN RAISE EXCEPTION 'Publication conflict. Reload before publishing.' USING ERRCODE='Z0409'; END IF;
+  IF current_row.document->>'featuredTournamentId' IS NOT NULL AND new_document->>'featuredTournamentId' IS NULL THEN
+    RAISE EXCEPTION 'A featured tournament must remain selected. Update the publishing application.' USING ERRCODE='Z0409';
+  END IF;
   FOR old_t IN SELECT value FROM jsonb_array_elements(current_row.document->'tournaments') LOOP
     SELECT value INTO new_t FROM jsonb_array_elements(new_document->'tournaments') WHERE value->>'id'=old_t->>'id';
+    IF new_t IS NULL THEN
+      RAISE EXCEPTION 'Published tournaments must be retained in the archive.' USING ERRCODE='Z0409';
+    END IF;
     IF EXISTS (SELECT 1 FROM viewer_predictions WHERE tournament_id=(old_t->>'id')::uuid) THEN
       IF new_t IS NULL OR new_t->>'format'<>old_t->>'format' OR
         (SELECT jsonb_agg(x->>'id' ORDER BY x->>'id') FROM jsonb_array_elements(new_t->'participants') x) <>

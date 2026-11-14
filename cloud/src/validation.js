@@ -20,17 +20,18 @@ export const tournamentSchema = object({ id: uuid, name: str(120), format: { enu
   startedAt: { anyOf: [{ type: 'string', format: 'date-time' }, { type: 'string', format: 'date' }, { type: 'null' }] },
   participants: { type: 'array', minItems: 8, maxItems: 8, items: participant },
   games: { type: 'array', maxItems: 75, items: game } });
-export const documentSchema = object({ schemaVersion: { const: 1 }, players: { type: 'array', maxItems: 2048,
-  items: object({ id: uuid, nickname: str(80) }) }, tournaments: { type: 'array', maxItems: 200, items: tournamentSchema } });
+export const documentSchema = object({ schemaVersion: { const: 1 }, featuredTournamentId: nullable(uuid), players: { type: 'array', maxItems: 2048,
+  items: object({ id: uuid, nickname: str(80) }) }, tournaments: { type: 'array', maxItems: 200, items: tournamentSchema } }, ['schemaVersion','players','tournaments']);
 export const publishSchema = object({ expectedVersion: int(Number.MAX_SAFE_INTEGER), document: documentSchema });
 export const pickSchema = object({ nickname: str(80), playerIds: { type: 'array', minItems: 8, maxItems: 8, uniqueItems: true, items: uuid } });
 export const editSchema = object({ ...pickSchema.properties, revision: int(Number.MAX_SAFE_INTEGER) });
 export const paramsSchema = object({ tournamentId: uuid });
 export function wireDocument(document) {
-  return { schemaVersion: 1, players: document.players.map(p => ({ id: p.id, nickname: p.nickname })),
+  return { schemaVersion: 1, ...(Object.hasOwn(document,'featuredTournamentId') ? {featuredTournamentId:document.featuredTournamentId} : {}), players: document.players.map(p => ({ id: p.id, nickname: p.nickname })),
     tournaments: document.tournaments.map(t => Object.fromEntries(Object.keys(tournamentSchema.properties).map(k => [k, t[k]]))) };
 }
 export function normalizeDocument(doc) {
+  if (doc.featuredTournamentId != null && !doc.tournaments.some(t=>t.id===doc.featuredTournamentId)) fail(400,'Featured tournament must be published.');
   const players = new Map(doc.players.map(p => [p.id, p.nickname]));
   if (players.size !== doc.players.length || new Set(doc.tournaments.map(t => t.id)).size !== doc.tournaments.length) fail(400, 'Duplicate IDs.');
   const tournaments = doc.tournaments.map(t => {
@@ -53,6 +54,6 @@ export function normalizeDocument(doc) {
     }
     return result;
   });
-  const document = { schemaVersion: 1, players: doc.players, tournaments };
+  const document = { schemaVersion: 1, ...(Object.hasOwn(doc,'featuredTournamentId') ? {featuredTournamentId:doc.featuredTournamentId} : {}), players: doc.players, tournaments };
   return { document, contentHash: hash(wireDocument(document)) };
 }

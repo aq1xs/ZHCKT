@@ -1,0 +1,5 @@
+.env*
+.vercel
+dist
+test
+README.md

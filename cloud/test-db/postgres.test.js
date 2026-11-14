@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { randomBytes } from 'node:crypto';
+import { randomBytes, randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { createRepository } from '../src/repository.js';
 import { createCloudApp } from '../src/api.js';
@@ -49,4 +49,15 @@ test('real Postgres: publish CAS, vote tokens, races, privacy and distributed li
   assert.equal(privateResponse.headers['vercel-cdn-cache-control'],'no-store');
   const publicResponse=await app.inject('/api/tournaments');assert.match(publicResponse.headers['vercel-cdn-cache-control'],/s-maxage/);
   assert.equal(Number((await admin.query('SELECT version FROM public.published_state WHERE id=1'))[0].version),originalVersion,'Test must not touch production state');
+  const second={...doc.tournaments[0],id:randomUUID(),name:'Next tournament'};
+  const switched={...changed,featuredTournamentId:second.id,tournaments:[...changed.tournaments,second]};
+  await call('PUT','/api/sync/snapshot',{expectedVersion:3,document:switched},200,auth);
+  assert.equal((await call('GET','/api/site')).featuredTournamentId,second.id);
+  assert.equal((await call('GET',path)).total,1);
+  switched.featuredTournamentId=id;
+  await call('PUT','/api/sync/snapshot',{expectedVersion:4,document:switched},200,auth);
+  await call('PUT','/api/sync/snapshot',{expectedVersion:5,document:{...switched,tournaments:[switched.tournaments[0]]}},409,auth);
+  await call('PUT','/api/sync/snapshot',{expectedVersion:5,document:{...switched,featuredTournamentId:null}},409,auth);
+  assert.equal((await call('GET','/api/site')).tournaments.length,2);
+  assert.equal(Number((await admin.query('SELECT version FROM public.published_state WHERE id=1'))[0].version),originalVersion);
 });

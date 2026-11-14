@@ -2,12 +2,26 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fixture } from './fixture.js';
-import { normalizeDocument } from '../src/validation.js';
+import { normalizeDocument, wireDocument } from '../src/validation.js';
 import { hash, championStatistics, points } from '../src/model.js';
 import { createCloudApp } from '../src/api.js';
 
 test('cloud and local bracket implementations stay identical',()=> {
   assert.equal(readFileSync(new URL('../src/bracket.js',import.meta.url),'utf8'),readFileSync(new URL('../../server/src/bracket.js',import.meta.url),'utf8'));
+});
+
+test('featured tournament is validated, publicly readable and forecast exports identify selections',async t=>{
+  const doc=fixture(),id=doc.tournaments[0].id;doc.featuredTournamentId=id;
+  const normalized=normalizeDocument(doc);assert.equal(wireDocument(normalized.document).featuredTournamentId,id);
+  assert.throws(()=>normalizeDocument({...doc,featuredTournamentId:doc.players[0].id}),/must be published/);
+  const token='a'.repeat(43),prediction={id:'fixture-prediction',nickname:'Viewer',playerIds:doc.players.map(p=>p.id),revision:0};
+  const app=createCloudApp({publishToken:token,repository:{state:async()=>({document:normalized.document,version:7}),predictions:async()=>[prediction]}});t.after(()=>app.close());
+  const site=await app.inject('/api/site');assert.equal(site.statusCode,200);assert.equal(site.json().featuredTournamentId,id);assert.equal(site.json().version,7);
+  assert.match(site.headers['vercel-cdn-cache-control'],/stale-while-revalidate=0/);
+  const path='/api/admin/tournaments/'+id+'/predictions/export';assert.equal((await app.inject(path)).statusCode,401);
+  const exported=await app.inject({url:path,headers:{authorization:'Bearer '+token}});
+  assert.equal(exported.json().predictions[0].ranking[0].nickname,'Fixture 1');assert.equal(exported.json().predictions[0].ranking[4].place,'5–6');
+  assert.doesNotMatch(exported.body,/editToken|token_hash/);assert.equal(exported.headers['cache-control'],'no-store');
 });
 test('canonical hashes, mirror picks and forecast scoring',()=> {
   assert.equal(hash({a:1,b:2}),hash({b:2,a:1}));

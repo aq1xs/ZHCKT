@@ -59,6 +59,7 @@ export async function createApp({ dbPath, logger = false,
     ingestKey = '';
   }
   const db = openDatabase(dbPath);
+  let cloudPublisher;
   const access = cloudAuth ? await createCloudAuth({db,...(cloudAuth===true?{}:cloudAuth)}) : null;
   const sockets = new Set();
   app.addHook('onClose', async () => db.close());
@@ -368,6 +369,7 @@ export async function createApp({ dbPath, logger = false,
   route('DELETE', '/api/tournaments/:tournamentId', 'Удалить турнир и связанные результаты', (request, reply) => {
     if (request.actor.role !== 'owner') fail(403, 'Owner access required.');
     const { tournamentId } = request.params;
+    if (cloudPublisher?.status().queuedTournamentIds.includes(tournamentId)) fail(409,'Published tournaments are kept in the website archive and cannot be deleted locally.');
     transaction(db, () => {
       getTournament(tournamentId);
       for (const table of ['broadcast_state', 'game_proposals', 'game_corrections', 'predictions',
@@ -468,12 +470,19 @@ export async function createApp({ dbPath, logger = false,
   registerBroadcast(context);
   await registerStudio({ app, db, requireUser, getTournament, snapshot, seed: studioSeed, fixture: studioFixture, ingestKey, bluebottleUrl, bluebottleDraftUrl });
   if (cloudSync) {
-    const publisher = createCloudPublisher({ db });
+    const publisher = cloudPublisher = createCloudPublisher({ db, ...(cloudSync===true?{}:cloudSync) });
     route('GET', '/api/cloud/status', 'Состояние публикации в облако', () => publisher.status(), { secured: true });
     route('POST', '/api/cloud/sync', 'Опубликовать изменения', async request => {
       if (request.actor.role !== 'owner') fail(403, 'Owner access required.');
       await publisher.tick(); return publisher.status();
     }, { secured: true });
+    route('POST', '/api/cloud/tournaments/:tournamentId/publish', 'Опубликовать и сделать главным на сайте', async (request,reply) => {
+      if (request.actor.role !== 'owner') fail(403, 'Owner access required.');
+      getTournament(request.params.tournamentId);
+      const status=await publisher.publishTournament(request.params.tournamentId);
+      if(status.pending)reply.code(202);
+      return status;
+    }, { secured: true, params: tournamentParams });
     route('GET', '/api/cloud/tournaments/:tournamentId/predictions/export', 'Выгрузить облачные прогнозы', async request => {
       if (request.actor.role !== 'owner') fail(403, 'Owner access required.');
       if (!publisher.status().enabled) fail(503, 'Cloud publication is disabled.');
